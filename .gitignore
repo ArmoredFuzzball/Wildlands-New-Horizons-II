@@ -1,5 +1,11 @@
+.cache/
+.mixin.out/
+cache/
 crash-reports/
+data/
 downloads/
+dynamic-resource-pack-cache/
+lightspeed-cache/
 logs/
 saves/
 screenshots/

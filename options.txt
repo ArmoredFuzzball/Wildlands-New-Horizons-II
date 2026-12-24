@@ -132,6 +132,10 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_dsurround.text.keybind.modConfigurationMenu:key.keyboard.unknown
+key_dsurround.text.keybind.individualSoundConfig:key.keyboard.unknown
+key_dsurround.text.keybind.diagnosticHud:key.keyboard.unknown
+key_dsurround.text.keybind.lightLevelHud:key.keyboard.unknown
 key_cos.key.opencosarmorinventory:key.keyboard.unknown
 key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.unknown
 key_key.do_a_barrel_roll.toggle_thrust:key.keyboard.unknown
@@ -145,6 +149,8 @@ key_key.do_a_barrel_roll.roll_right:key.keyboard.unknown
 key_key.do_a_barrel_roll.thrust_forward:key.keyboard.w
 key_key.do_a_barrel_roll.thrust_backward:key.keyboard.unknown
 key_key.better_modlist.open_menu:key.keyboard.unknown
+key_key.cavedust.toggle:key.keyboard.unknown
+key_key.cavedust.reload:key.keyboard.unknown
 key_betterstats.key_binding.toggle_hud_screen:key.keyboard.unknown
 key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift
 key_gui.xaero_minimap_settings:key.keyboard.y

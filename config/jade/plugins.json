@@ -52,6 +52,9 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "kaleidoscope_world_liquor": {
+    "freezer": true
+  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -65,6 +68,17 @@
   "jadeaddons.lootr": {
     "info": true
   },
+  "kaleidoscope_cookery": {
+    "chopping_board": true,
+    "shawarma_spit": true,
+    "recipe_block": true,
+    "food_bite_block": true,
+    "millstone": true,
+    "enamel_basin": true
+  },
+  "kaleidoscope_chinesefood": {
+    "pickle_jar": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -75,6 +89,9 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
+  },
+  "kaleidoscope_tavern": {
+    "barrel": true
   },
   "corpse": {
     "corpse": true

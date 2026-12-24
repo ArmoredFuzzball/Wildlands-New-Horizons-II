@@ -20,7 +20,7 @@ guiScale:4
 maxFps:260
 mipmapLevels:4
 narrator:0
-particles:0
+particles:1
 reducedDebugInfo:false
 renderClouds:"false"
 renderDistance:6
@@ -49,7 +49,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","continuity:default","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/Os\u0027 Colorful Grasses (Tall).zip","file/Enchantment Outlines.zip","file/Better-Leaves-9.6.zip","file/enchant icons 1.21 v1.3.zip","moonlight:merged_pack"]
+resourcePacks:["vanilla","fabric","mod_resources","continuity:default","mod/meadow:resourcepacks/connectedtexturesupport","file/Os\u0027 Colorful Grasses (Tall).zip","file/Enchantment Outlines.zip","file/Better-Leaves-9.6.zip","mod/meadow:resourcepacks/betterleaves","vinery:bushy_leaves","file/enchant icons 1.21 v1.3.zip","moonlight:merged_pack","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FreshAnimations_v1.11.2_1.20+.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -129,6 +129,7 @@ key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.corpse.death_history:key.keyboard.u
+key_key.curios.open.desc:key.keyboard.g
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
@@ -255,7 +256,7 @@ key_key.do_a_barrel_roll.roll_left:key.keyboard.unknown
 key_key.do_a_barrel_roll.roll_right:key.keyboard.unknown
 key_key.do_a_barrel_roll.thrust_forward:key.keyboard.w
 key_key.do_a_barrel_roll.thrust_backward:key.keyboard.unknown
-key_key.crawl:key.keyboard.unknown
+key_key.crawl:key.keyboard.left.alt
 key_key.jade.config:key.keyboard.unknown
 key_key.jade.show_overlay:key.keyboard.unknown
 key_key.jade.toggle_liquid:key.keyboard.unknown

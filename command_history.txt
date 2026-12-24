@@ -1,0 +1,2 @@
+/locate biome minecraft:snowy_taiga
+/tp @s -1420 69 724

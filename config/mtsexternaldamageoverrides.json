@@ -1,0 +1,13 @@
+{
+  "comment1": "The following section is used for overriding the default 1:1 damage values applied to vehicles in packs from external sources.",
+  "comment2": "This is useful for modpack creators that wish to include MTS in packs with other weapons that don't know about the various hitbox and armor systems.",
+  "comment3": "The entries in here are first indexed by the pack, then the vehicle ID.",
+  "comment4": "If you need the full listing of items, set dumpDamageConfig to true in the general config section.",
+  "comment5": "This will overwrite this file with all vehicles in all packs.",
+  "overrides": {
+    "automotives": {
+      "biplane": 1.0,
+      "boilerbox": 1.0
+    }
+  }
+}

@@ -4,6 +4,7 @@ cache/
 crash-reports/
 data/
 downloads/
+dynamic-data-pack-cache/
 dynamic-resource-pack-cache/
 lightspeed-cache/
 logs/
@@ -11,5 +12,7 @@ saves/
 screenshots/
 xaero/
 XaeroWaypoints_BACKUP*/
+command_history.txt
+ponders_watched_azimuth.json
 usercache.json
 usernamecache.json

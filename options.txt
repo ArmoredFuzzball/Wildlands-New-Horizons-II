@@ -175,6 +175,8 @@ key_key.voice_chat_settings:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.unknown
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
+key_talkingheads.keybinding.modToggle:key.keyboard.unknown
+key_talkingheads.keybinding.config:key.keyboard.h
 key_key.trade_cycling.cycle_trades:key.keyboard.c
 key_key.jade.config:key.keyboard.unknown
 key_key.jade.show_overlay:key.keyboard.unknown

@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"simplymore:mimicry_longsword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simplymore:the_blood_harvester"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,2 +1,7 @@
 /locate biome minecraft:snowy_taiga
 /tp @s -1420 69 724
+/difficulty peaceful
+/time set 3000
+/gamemode spectator
+/locate biome alexscaves:forlorn_hollows
+/gamemode creative

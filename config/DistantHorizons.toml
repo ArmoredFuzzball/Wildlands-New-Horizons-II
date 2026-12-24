@@ -575,7 +575,8 @@ _version = 6
 			# If true several keys can be used to toggle debug states. 
 			# F6 - enable/disable LOD rendering 
 			# F7 - enable/disable LOD only rendering 
-			# F8 - cycle through the different debug rendering modes
+			# F8 - cycle through the different debug rendering modes 
+			# F3+U - also capture the LOD culling frustum (Shift+F3+U to release)
 			enableDebugKeybindings = false
 			#
 			# If true OpenGL Buffer garbage collection will be logged 
@@ -669,6 +670,9 @@ _version = 6
 				#
 				# Only show levels that DH is actively rendering.
 				onlyShowRenderingLevels = true
+				#
+				# Shows general information about the renderer.
+				showRendererInfo = true
 
 			[client.advanced.debugging.exampleConfigScreen]
 				boolTest = false
@@ -685,53 +689,72 @@ _version = 6
 
 	[common.worldGenerator]
 		#
-		# Defines how LODs will be generated 
-		# outside the vanilla render distance. 
-		# In multiplayer, this may be overridden by the server. 
+		# Configuration for how Distant Horizons generates chunks outside the vanilla render distance. 
+		# This setting doesn't change how Minecraft generates chunks 
+		# or how Distant Horizons will convert chunks to LODs within your vanilla render distance. 
+		# 
+		# This setting may be overridden by the server when connected
+		# to a Distant Horizons supported server.
+		# 
 		# 
 		# SURFACE_THEN_CHUNKS 
-		# The rough surface will be generated first 
-		# then chunks will be generated to fill in 
-		# missing features (ie trees and villages). 
+		# The rough surface (without features or structures, ie trees and villages) 
+		# will be generated first for the full lodChunkRenderDistance 
+		# then a second more accurate pass of LODs generation 
+		# will be performed according to generatorPlan. 
 		# 
-		# Recommended for modded or vanilla worlds. 
+		# Recommended for both modded and vanilla worlds.
 		# 
 		# SURFACE_ONLY 
 		# Only the rough surface will be generated. 
-		# Chunk features like trees and villages 
-		# won't be generated. 
+		# Chunk features like trees and villages won't be generated 
+		# unless you load them within your vanilla render distance. 
 		# 
 		# Recommended for computers that don't have 
 		# enough CPU power or RAM space to handle 
-		# the chunk generator. 
+		#  the chunk generator. 
 		# 
 		# CHUNKS_ONLY 
 		# Slower than either surface options, 
-		# but provides more accurate terrain. 
+		# but provides more accurate terrain by generating 
+		# chunks as set by the chunkGeneratorMode config. 
 		# 
 		# Recommended for custom worlds 
 		# where the surface generator would 
 		# generate incorrect terrain. 
 		# 
 		# DISABLED 
-		# No distant terrain will be generated.
+		# No distant terrain will be generated. 
+		# LODs will only be created when you load chunks 
+		# in your vanilla render distance.
 		generatorPlan = "SURFACE_THEN_CHUNKS"
 		#
-		# How detailed should LODs be generated outside the vanilla render distance? 
+		# How accurate should LODs be generated outside the vanilla render distance? 
 		# 
 		# PRE_EXISTING_ONLY 
-		# Only create LOD data for already generated chunks. 
+		# Only create LOD data based on already generated chunks. 
+		# For chunks not already generated LODs won't generate 
+		# within the lodChunkRenderDistance.
+		# Full accuracy.
 		# 
 		# FEATURES 
-		# Generate everything except structures. 
-		# Note: This may cause world generator bugs or instability when paired with certain world generator mods. 
+		# Generates everything within the lodChunkRenderDistance 
+		# but doesn't save any chunks to Minecraft's region files. 
+		# Structures and Features (ie villages, trees, etc) may generate 
+		# inaccurately, especially if they cross chunk borders. 
+		# Inaccurate structures/features can be fixed by traveling 
+		# to the problematic chunks. 
+		# 
+		# For already generated chunks PRE_EXISTING_ONLY accuracy is used. 
+		# 
+		# Note: This may cause world generator bugs when paired with 
+		# certain world generator mods or chunks generated in very old MInecraft versions. 
 		# 
 		# INTERNAL_SERVER 
-		# Ask the local server to generate/load each chunk. 
-		# This is the most compatible and will generate structures correctly, 
-		# but may cause server/simulation lag. 
-		# Note: unlike other modes this option DOES save generated chunks to 
-		# Minecraft's region files.
+		# Asks the local server to generate/load each chunk. 
+		# This is the most compatible, will save chunks to Minecraft's region files 
+		# and will always generate structures correctly; 
+		# but may cause server/simulation lag.
 		chunkGeneratorMode = "FEATURES"
 		#
 		# If the Minecraft server thread is taking too long 
@@ -1009,3 +1032,7 @@ _version = 6
 	# If true, DH will automatically adjust transfer rate to minimize connection lag.
 	# If false, transfer speed will remain fixed.
 	enableAdaptiveTransferSpeed = false
+	#
+	# Send only the LODs that are already saved by the mod.
+	# Note: Generator Plan must be enabled to allow requests.
+	savedLodsOnly = false

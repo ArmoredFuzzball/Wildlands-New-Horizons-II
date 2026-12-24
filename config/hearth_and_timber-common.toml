@@ -1,0 +1,15 @@
+#How thatch ages over time.
+[Thatch]
+	#Thatch slowly ages from fresh to weathered, drying and aged.
+	enableThatchWeathering = true
+	#On average, one in how many random ticks a thatch block ages one step. Higher numbers make thatch age slower.
+	# Default: 18000
+	# Range: 1 ~ 100000
+	thatchWeatheringRarity = 18000
+
+#Sliding barn, stable and hayloft doors.
+[Doors]
+	#How fast sliding doors open and close. 1.0 = normal speed, 2.0 = twice as fast.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	slidingDoorSpeedMultiplier = 1.0

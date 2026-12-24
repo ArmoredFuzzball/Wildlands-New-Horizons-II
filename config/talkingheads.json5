@@ -1,0 +1,19 @@
+{
+  "jawSplitHeight": 1.0,
+  "liftSplitHeight": 1.5,
+  "splitAngle": 30.0,
+  "splitLift": 2.5,
+  "nodAngle": 25.0,
+  "bounceHeight": 0.15,
+  "squishAmount": 0.3,
+  "helmetHideWhileTalking": false,
+  "helmetShowDelay": 0.15,
+  "scaleX": 0.3,
+  "scaleY": 0.3,
+  "scaleZ": 0.3,
+  "useSimpleVoiceChat": true,
+  "fadeTime": 0.35,
+  "animation": "NOD",
+  "enableMod": true,
+  "usePlasmoVoice": true
+}

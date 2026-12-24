@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
+resourcePacks:["fabric"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -121,6 +121,12 @@ key_key.hotbar.6:key.keyboard.6
 key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
+key_key.dungeonconfig.open:key.keyboard.k
+key_key.modernfix.config:key.keyboard.unknown
+key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
+key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
+key_gnetum.config.keyMapping:key.keyboard.end
+key_key.entityculling.toggle:key.keyboard.unknown
 soundCategory_master:0.5037251655629139
 soundCategory_music:0.5017605633802817
 soundCategory_record:1.0

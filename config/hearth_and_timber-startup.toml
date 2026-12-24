@@ -1,0 +1,9 @@
+#What generates in new chunks. Changes need a game restart.
+["World Generation"]
+	#Groutless rubblestone generates as ore veins underground in the Overworld.
+	enableRubblestoneGeneration = true
+
+#Blocks made from the woods of other Let's Do mods. Changes need a game restart.
+[Compat]
+	#Adds shingles, beams, supports, pillars, railings, window casings and boards for the woods of other Let's Do mods when they are installed. Server and players must use the same setting. Turning it off removes these blocks from existing worlds.
+	enableCompat = true

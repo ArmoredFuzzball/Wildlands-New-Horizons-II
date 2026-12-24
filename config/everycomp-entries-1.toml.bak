@@ -2,6 +2,17 @@
 			chocolate_cake = true
 			honey_cake = true
 
+		[types.cake.mysticsbiomes]
+			strawberry_cake = true
+			vanilla_cake = true
+			chocolate_cake = true
+			pink_frosted_cake = true
+			orange_frosted_cake = true
+			yellow_frosted_cake = true
+			lime_frosted_cake = true
+			cyan_frosted_cake = true
+			purple_frosted_cake = true
+
 		[types.lantern.chipped]
 			blue_paper_lantern = true
 			burning_coal_lantern = true
@@ -31,14 +42,6 @@
 
 		[types.lantern.supplementaries]
 			redstone_lantern = true
-
-		[types.lantern.twigs]
-			paper_lantern = true
-			allium_paper_lantern = true
-			blue_orchid_paper_lantern = true
-			crimson_roots_paper_lantern = true
-			dandelion_paper_lantern = true
-			torchflower_paper_lantern = true
 
 		[types.lantern.candlelight]
 			lamp = true
@@ -89,6 +92,31 @@
 
 		[types.wood_type.vinery]
 			dark_cherry = true
+
+		[types.wood_type.biomesoplenty]
+			fir = true
+			pine = true
+			maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.wood_type.mysticsbiomes]
+			strawberry = true
+			black_cherry = true
+			lavender = true
+			peach = true
+			maple = true
+			sea_foam = true
+			tropical = true
+			vanilla = true
 
 		[types.leaves_type.alexscaves]
 			ancient = true
@@ -193,6 +221,40 @@
 			grapevine = true
 			dark_cherry = true
 			apple = true
+
+		[types.leaves_type.biomesoplenty]
+			null = true
+			origin = true
+			flowering_oak = true
+			cypress = true
+			snowblossom = true
+			rainbow_birch = true
+			fir = true
+			pine = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.leaves_type.mysticsbiomes]
+			peach = true
+			maple = true
+			orange_maple = true
+			yellow_maple = true
+			sea_shrub = true
+			tropical = true
+			vanilla = true
+			peony = true
+			hydrangea = true
 
 		[entries.wood_type.another_furniture]
 			flower_box = true
@@ -377,6 +439,24 @@
 		[entries.wood_type.dramaticdoors]
 			short_door = true
 			tall_door = true
+			tall_macaw_glass_door = true
+			tall_macaw_classic_door = true
+			tall_macaw_cottage_door = true
+			tall_macaw_japanese2_door = true
+			tall_macaw_modern_door = true
+			tall_macaw_barn_glass_door = true
+			tall_macaw_nether_door = true
+			tall_macaw_barn_door = true
+			tall_macaw_stable_head_door = true
+			tall_macaw_beach_door = true
+			tall_macaw_swamp_door = true
+			tall_macaw_japanese_door = true
+			tall_macaw_mystic_door = true
+			tall_macaw_tropical_door = true
+			tall_macaw_four_panel_door = true
+			tall_macaw_stable_door = true
+			tall_macaw_bark_glass_door = true
+			tall_macaw_paper_door = true
 
 		[entries.wood_type.friendsandfoes]
 			beehive = true
@@ -397,9 +477,6 @@
 			bench = true
 			pillar_trim = true
 			nightstand = true
-
-		[entries.wood_type.twigs]
-			table = true
 
 		[entries.wood_type.vanillabackport]
 			shelf = true
@@ -428,6 +505,67 @@
 			bookshelf_with_door = true
 			drawer_with_door = true
 
+		[entries.wood_type.mcwbridges]
+			bridge_pier = true
+			rope_bridge = true
+			log_bridge_middle = true
+			log_bridge_stair = true
+			rope_bridge_stair = true
+			rail_bridge = true
+
+		[entries.wood_type.mcwdoors]
+			japanese2_door = true
+			tropical_door = true
+			barn_glass_door = true
+			four_panel_door = true
+			waffle_door = true
+			cottage_door = true
+			swamp_door = true
+			barn_door = true
+			classic_door = true
+			beach_door = true
+			japanese_door = true
+			stable_door = true
+			modern_door = true
+			nether_door = true
+			stable_head_door = true
+			western_door = true
+			paper_door = true
+			bamboo_door = true
+			glass_door = true
+			mystic_door = true
+			whispering_door = true
+			bark_glass_door = true
+
+		[entries.wood_type.mcwfences]
+			picket_fence = true
+			wired_fence = true
+			curved_gate = true
+			pyramid_gate = true
+			highley_gate = true
+			stockade_fence = true
+			horse_fence = true
+
+		[entries.wood_type.mcwwindows]
+			curtain_rod = true
+			plank_four_window = true
+			window2 = true
+			stripped_log_window = true
+			plank_window2 = true
+			louvered_shutter = true
+			plank_pane_window = true
+			stripped_log_window2 = true
+			log_parapet = true
+			stripped_log_four_window = true
+			plank_window = true
+			pane_window = true
+			stripped_pane_window = true
+			four_window = true
+			plank_parapet = true
+			blinds = true
+			window = true
+			shutter = true
+
 		[entries.leaves_type.chipped]
 			frosted_leaves = true
 			orange_leaves = true
@@ -440,3 +578,6 @@
 			apple_leaves = true
 			golden_apple_leaves = true
 			white_flower_leaves = true
+
+		[entries.leaves_type.mcwfences]
+			hedge = true

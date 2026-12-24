@@ -5,3 +5,12 @@
 /gamemode spectator
 /locate biome alexscaves:forlorn_hollows
 /gamemode creative
+/gamemode spectator
+/effect give ghast10 minecraft:night_vision infinite
+/gamemode spectator
+/gamemode creative
+/gamemode survival
+/tp ~ ~20 ~
+/effect give ghast10 minecraft:night_vision infinite
+/weather2 summon tornado_f4
+/effect clear

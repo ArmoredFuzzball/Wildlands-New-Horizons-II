@@ -2,6 +2,17 @@
 			chocolate_cake = true
 			honey_cake = true
 
+		[types.cake.mysticsbiomes]
+			strawberry_cake = true
+			vanilla_cake = true
+			chocolate_cake = true
+			pink_frosted_cake = true
+			orange_frosted_cake = true
+			yellow_frosted_cake = true
+			lime_frosted_cake = true
+			cyan_frosted_cake = true
+			purple_frosted_cake = true
+
 		[types.lantern.chipped]
 			blue_paper_lantern = true
 			burning_coal_lantern = true
@@ -32,19 +43,20 @@
 		[types.lantern.supplementaries]
 			redstone_lantern = true
 
-		[types.lantern.twigs]
-			paper_lantern = true
-			allium_paper_lantern = true
-			blue_orchid_paper_lantern = true
-			crimson_roots_paper_lantern = true
-			dandelion_paper_lantern = true
-			torchflower_paper_lantern = true
-
 		[types.lantern.candlelight]
 			lamp = true
 
 		[types.lantern.meadow]
 			oil_lantern = true
+
+		[types.lantern.mcwlights]
+			striped_lantern = true
+			covered_lantern = true
+			chain_lantern = true
+			tavern_lantern = true
+			festive_lantern = true
+			cross_lantern = true
+			bell_lantern = true
 
 		[types.wood_type.alexscaves]
 			pewen = true
@@ -89,6 +101,31 @@
 
 		[types.wood_type.vinery]
 			dark_cherry = true
+
+		[types.wood_type.biomesoplenty]
+			fir = true
+			pine = true
+			maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.wood_type.mysticsbiomes]
+			strawberry = true
+			black_cherry = true
+			lavender = true
+			peach = true
+			maple = true
+			sea_foam = true
+			tropical = true
+			vanilla = true
 
 		[types.leaves_type.alexscaves]
 			ancient = true
@@ -193,6 +230,49 @@
 			grapevine = true
 			dark_cherry = true
 			apple = true
+
+		[types.leaves_type.biomesoplenty]
+			null = true
+			origin = true
+			flowering_oak = true
+			cypress = true
+			snowblossom = true
+			rainbow_birch = true
+			fir = true
+			pine = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.leaves_type.mysticsbiomes]
+			peach = true
+			maple = true
+			orange_maple = true
+			yellow_maple = true
+			sea_shrub = true
+			tropical = true
+			vanilla = true
+			peony = true
+			hydrangea = true
+
+		[types.leaves_type.mcwholidays]
+			yellow_oak = true
+			orange_oak = true
+			red_oak = true
+			brown_oak = true
+			mixed_oak = true
+			snowy_oak = true
+			snowy_spruce = true
 
 		[entries.wood_type.another_furniture]
 			flower_box = true
@@ -416,9 +496,6 @@
 			pillar_trim = true
 			nightstand = true
 
-		[entries.wood_type.twigs]
-			table = true
-
 		[entries.wood_type.vanillabackport]
 			shelf = true
 
@@ -506,6 +583,33 @@
 			blinds = true
 			window = true
 			shutter = true
+
+		[entries.wood_type.mcwlights]
+			soul_tiki_torch = true
+			ceiling_fan_light = true
+			tiki_torch = true
+
+		[entries.wood_type.mcwpaths]
+			planks_path = true
+
+		[entries.wood_type.mcwtrpdoors]
+			swamp_trapdoor = true
+			cottage_trapdoor = true
+			classic_trapdoor = true
+			bamboo_trapdoor = true
+			barn_trapdoor = true
+			four_panel_trapdoor = true
+			barred_trapdoor = true
+			ranch_trapdoor = true
+			beach_trapdoor = true
+			glass_trapdoor = true
+			whispering_trapdoor = true
+			blossom_trapdoor = true
+			tropical_trapdoor = true
+			paper_trapdoor = true
+			bark_trapdoor = true
+			mystic_trapdoor = true
+			barrel_trapdoor = true
 
 		[entries.leaves_type.chipped]
 			frosted_leaves = true

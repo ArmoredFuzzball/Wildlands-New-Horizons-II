@@ -3,6 +3,7 @@
 cache/
 crash-reports/
 data/
+Distant_Horizons_server_data/
 downloads/
 dynamic-data-pack-cache/
 dynamic-resource-pack-cache/
@@ -13,6 +14,7 @@ particular_cache/
 saves/
 screenshots/
 streamsreflowing/
+vinurl/
 xaero/
 XaeroWaypoints_BACKUP*/
 command_history.txt

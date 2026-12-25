@@ -1,0 +1,23 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"fmfeconomy:till"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fmfeconomy:coinage"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fmfeconomy:bank_note"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fmfeconomy:coin_stamp_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fmfeconomy:note_stamp_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fmfeconomy:wallet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:thorium_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:thorium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:uranium_powder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:thorium_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:deepslate_nitrate_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:nitrate_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:uranium_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:lead_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:nitrogen"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:cooled_nitrogen_concentrate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:nitrogen_concentrate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:nitrate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:autunite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:cut_autunite"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "ghast10",
+      "uniqueId": "17e4c6d0-83ee-4e68-a479-9df73afbfcfb"
+    },
+    "time": 1798158158700,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/YTEtcyawnN"
+    }
+  }
+]

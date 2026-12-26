@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"minecraft:bamboo_slab"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"fmfeconomy:till"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"fmfeconomy:coinage"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"fmfeconomy:bank_note"},"type":"item_stack","bookmarkType":"INGREDIENT"},

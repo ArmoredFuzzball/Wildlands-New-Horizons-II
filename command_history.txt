@@ -14,3 +14,34 @@
 /effect give ghast10 minecraft:night_vision infinite
 /weather2 summon tornado_f4
 /effect clear
+/locate biome mysticsbiomes:strawberry_fields
+/tp @s -4336 157 -964
+/sparkc profiler start
+/sparkc profiler stop
+/gamemode creative Solevren
+/op Solevren
+/tp Solevren
+/op KingKnightly
+/gamemode creative KingKnightly
+/op Yamiyamigoops
+/gamemode creative Yamiyamigoops
+/time set day
+/effect give ghast10 minecraft:glowing infinite
+/effect give @p minecraft:speed infinite 2
+/effect give @p minecraft:speed infinite 1
+/effect clear @p
+/effect give @p minecraft:speed infinite 1
+/effect clear @p
+/effect give @p minecraft:speed infinite
+/effect give @p minecraft:glowing
+/effect give @p minecraft:glowing infinite
+/effect give @a minecraft:glowing infinite
+/fill -704 80 -60
+/tp KingKnightly
+/fill -704 80 -60 ~ ~ ~ minecraft:dirt
+/deop KingKnightly
+/deop Yamiyamigoops
+/deop Solevren
+/time set 0
+/gamerule playersSleepingPercentage 1
+/op halo93_

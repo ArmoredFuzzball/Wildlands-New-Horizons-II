@@ -89,6 +89,9 @@
   "balm": {
     "jade": true
   },
+  "neoorigins": {
+    "origin": true
+  },
   "jadeaddons": {
     "equipment_requirement": ""
   },

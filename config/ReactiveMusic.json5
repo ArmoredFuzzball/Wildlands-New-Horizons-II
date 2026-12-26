@@ -4,7 +4,13 @@
   "debugModeEnabled": false,
   "loadedUserSongpack": "",
   "blacklistedDimensions": [],
-  "savedHomePositions": {},
+  "savedHomePositions": {
+    "saved": {
+      "x": 850.5,
+      "y": 93.5845040649393,
+      "z": 260.5
+    }
+  },
   "soundsMuteMusic": [],
   "soundsMuteMusicIgnoreDistance": [],
   "hasForcedInitialVolume": true

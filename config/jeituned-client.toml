@@ -1,0 +1,40 @@
+[startup]
+	#Load JEI's ingredients and recipes on a background thread so joining a world or server is not held.
+	#JEI appears a few seconds after you join. Falls back to JEI's normal start if the background load fails.
+	backgroundLoad = true
+	#While JEI loads in the background, show "Loading JEI..." and the current step on inventory screens.
+	loadingBanner = true
+	#Build the creative tabs once, for JEI and the creative inventory, so the first creative inventory does not freeze.
+	shareCreativeTabs = true
+	#JEI plugins (by plugin id) whose recipe, catalyst and advanced registration runs on the background thread
+	#instead of the client thread. These calls can each freeze a frame for a second or more; list only plugins
+	#known to work off the client thread. Remove one if its recipes go missing or JEI fails to load.
+	loaderThreadPlugins = ["create:jei_plugin", "irons_spellbooks:jei_plugin", "farmersdelight:jei_plugin", "tconstruct:jei_plugin", "silentgear:plugin/main", "twilightforest:jei_plugin", "jeresources:minecraft", "industrialforegoing:default", "extendedterminal:jei_plugin"]
+
+[search]
+	#Replace JEI's Lucene ingredient search storage with an n-gram index. Restart required.
+	gramIndex = true
+	#Build the @mod, #tag, %creative tab, ^colour and other prefixed search indexes over the frames
+	#after JEI starts instead of all at once. Searching before one is done finishes it on the spot.
+	deferPrefixIndexes = true
+
+[brewing]
+	#Look up duplicate potion recipes through a hash index while JEI builds brewing recipes.
+	index = true
+
+[anvil]
+	#Skip slot syncing on the fake anvil JEI uses to compute enchanting recipes; nobody observes it.
+	skipFakeMenuSync = true
+
+[tooltips]
+	#Build JEI's tooltip search index over the frames after joining a world instead of while joining.
+	#Searching before it is done finishes it on the spot, so results are the same.
+	deferIndex = true
+
+[debug]
+	#Restart JEI once while it loads in the background, as a datapack reload would. For testing.
+	restartDuringLoad = false
+	#Open the inventory this many seconds after JEI is ready and log the frame times (0 = off). For testing.
+	# Default: 0
+	# Range: 0 ~ 600
+	openInventoryAfterReadySeconds = 0

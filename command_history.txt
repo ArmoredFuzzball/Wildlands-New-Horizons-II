@@ -45,3 +45,4 @@
 /time set 0
 /gamerule playersSleepingPercentage 1
 /op halo93_
+/difficulty peaceful

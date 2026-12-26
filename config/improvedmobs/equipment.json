@@ -1,0 +1,2910 @@
+{
+  "version": 2,
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "Value is the item. It also accepts item components. The default config has an example with a harming potion",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": [
+    {
+      "value": "minecraft:copper_axe",
+      "weight": 1619.0,
+      "quality": 1.8344770669937134
+    },
+    {
+      "value": "minecraft:copper_sword",
+      "weight": 1619.0,
+      "quality": 1.8344637155532837
+    },
+    {
+      "value": "minecraft:crossbow",
+      "weight": 309.0,
+      "quality": 3.184748649597168
+    },
+    {
+      "value": "minecraft:diamond_axe",
+      "weight": 668.0,
+      "quality": 2.464506149291992
+    },
+    {
+      "value": "minecraft:diamond_sword",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "minecraft:enchanted_book",
+      "weight": 200.0,
+      "quality": 3.6840314865112305
+    },
+    {
+      "value": "minecraft:fishing_rod",
+      "weight": 613.0,
+      "quality": 2.5351791381835938
+    },
+    {
+      "value": "minecraft:golden_axe",
+      "weight": 2380.0,
+      "quality": 1.6134415864944458
+    },
+    {
+      "value": "minecraft:golden_sword",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "minecraft:iron_axe",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "minecraft:iron_sword",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "minecraft:lava_bucket",
+      "weight": 247.0,
+      "quality": 3.432752847671509
+    },
+    {
+      "value": "minecraft:netherite_axe",
+      "weight": 573.0,
+      "quality": 2.592963218688965
+    },
+    {
+      "value": "minecraft:netherite_sword",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "minecraft:stone_axe",
+      "weight": 2199.0,
+      "quality": 1.6566652059555054
+    },
+    {
+      "value": "minecraft:stone_sword",
+      "weight": 2199.0,
+      "quality": 1.656648874282837
+    },
+    {
+      "value": "minecraft:trident",
+      "weight": 676.0,
+      "quality": 2.454176902770996
+    },
+    {
+      "value": "minecraft:wooden_axe",
+      "weight": 2372.0,
+      "quality": 1.6154488325119019
+    },
+    {
+      "value": "minecraft:wooden_sword",
+      "weight": 2372.0,
+      "quality": 1.6154391765594482
+    },
+    {
+      "value": "alexscaves:desolate_dagger",
+      "weight": 668.0,
+      "quality": 2.4644978046417236
+    },
+    {
+      "value": "alexsmobs:skelewag_sword",
+      "weight": 1430.0,
+      "quality": 1.9120384454727173
+    },
+    {
+      "value": "alexsmobs:tendon_whip",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "aquaculture:diamond_fillet_knife",
+      "weight": 668.0,
+      "quality": 2.4644994735717773
+    },
+    {
+      "value": "aquaculture:diamond_fishing_rod",
+      "weight": 504.0,
+      "quality": 2.706151008605957
+    },
+    {
+      "value": "aquaculture:gold_fillet_knife",
+      "weight": 2380.0,
+      "quality": 1.6134285926818848
+    },
+    {
+      "value": "aquaculture:gold_fishing_rod",
+      "weight": 547.0,
+      "quality": 2.63407826423645
+    },
+    {
+      "value": "aquaculture:iron_fillet_knife",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "aquaculture:iron_fishing_rod",
+      "weight": 548.0,
+      "quality": 2.6319851875305176
+    },
+    {
+      "value": "aquaculture:neptunium_axe",
+      "weight": 610.0,
+      "quality": 2.5398170948028564
+    },
+    {
+      "value": "aquaculture:neptunium_fillet_knife",
+      "weight": 7142.0,
+      "quality": 1.118688941001892
+    },
+    {
+      "value": "aquaculture:neptunium_fishing_rod",
+      "weight": 449.0,
+      "quality": 2.8116044998168945
+    },
+    {
+      "value": "aquaculture:neptunium_sword",
+      "weight": 610.0,
+      "quality": 2.5398128032684326
+    },
+    {
+      "value": "aquaculture:stone_fillet_knife",
+      "weight": 2199.0,
+      "quality": 1.6566441059112549
+    },
+    {
+      "value": "aquaculture:wooden_fillet_knife",
+      "weight": 2372.0,
+      "quality": 1.6154359579086304
+    },
+    {
+      "value": "aquaculturedelight:neptunium_knife",
+      "weight": 588.0,
+      "quality": 2.5704429149627686
+    },
+    {
+      "value": "bakery:bread_knife",
+      "weight": 1430.0,
+      "quality": 1.912035584449768
+    },
+    {
+      "value": "bakery:rolling_pin",
+      "weight": 2372.0,
+      "quality": 1.6154359579086304
+    },
+    {
+      "value": "beachparty:pool_noodle",
+      "weight": 2372.0,
+      "quality": 1.6154359579086304
+    },
+    {
+      "value": "born_in_chaos_v1:birch_branches",
+      "weight": 1294.0,
+      "quality": 1.9767076969146729
+    },
+    {
+      "value": "born_in_chaos_v1:carrot_sword",
+      "weight": 888.0,
+      "quality": 2.2413885593414307
+    },
+    {
+      "value": "born_in_chaos_v1:dark_ritual_dagger",
+      "weight": 880.0,
+      "quality": 2.2476000785827637
+    },
+    {
+      "value": "born_in_chaos_v1:darkwarblade",
+      "weight": 415.0,
+      "quality": 2.8869686126708984
+    },
+    {
+      "value": "born_in_chaos_v1:frostbitten_blade",
+      "weight": 744.0,
+      "quality": 2.3767495155334473
+    },
+    {
+      "value": "born_in_chaos_v1:great_reaper_axe",
+      "weight": 744.0,
+      "quality": 2.376758575439453
+    },
+    {
+      "value": "born_in_chaos_v1:icy_sweetness",
+      "weight": 571.0,
+      "quality": 2.596813678741455
+    },
+    {
+      "value": "born_in_chaos_v1:intoxicating_dagger",
+      "weight": 744.0,
+      "quality": 2.3767495155334473
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_scythe",
+      "weight": 904.0,
+      "quality": 2.227635145187378
+    },
+    {
+      "value": "born_in_chaos_v1:nut_hammer",
+      "weight": 1410.0,
+      "quality": 1.9211139678955078
+    },
+    {
+      "value": "born_in_chaos_v1:sharpened_dark_metal_sword",
+      "weight": 744.0,
+      "quality": 2.376751184463501
+    },
+    {
+      "value": "born_in_chaos_v1:shell_mace",
+      "weight": 1102.0,
+      "quality": 2.085555076599121
+    },
+    {
+      "value": "born_in_chaos_v1:skullbreaker_hammer",
+      "weight": 614.0,
+      "quality": 2.534334897994995
+    },
+    {
+      "value": "born_in_chaos_v1:soul_cutlass",
+      "weight": 904.0,
+      "quality": 2.227627754211426
+    },
+    {
+      "value": "born_in_chaos_v1:soulbane",
+      "weight": 463.0,
+      "quality": 2.783459186553955
+    },
+    {
+      "value": "born_in_chaos_v1:spider_bite_sword",
+      "weight": 728.0,
+      "quality": 2.3943216800689697
+    },
+    {
+      "value": "born_in_chaos_v1:spiritual_sword",
+      "weight": 1063.0,
+      "quality": 2.1108837127685547
+    },
+    {
+      "value": "born_in_chaos_v1:supreme_measure",
+      "weight": 100.0,
+      "quality": 4.6415886878967285
+    },
+    {
+      "value": "born_in_chaos_v1:sweet_axe",
+      "weight": 888.0,
+      "quality": 2.2413947582244873
+    },
+    {
+      "value": "born_in_chaos_v1:sweet_sword",
+      "weight": 888.0,
+      "quality": 2.2413885593414307
+    },
+    {
+      "value": "born_in_chaos_v1:trident_hayfork",
+      "weight": 1560.0,
+      "quality": 1.857568621635437
+    },
+    {
+      "value": "born_in_chaos_v1:wood_splitter_axe",
+      "weight": 1331.0,
+      "quality": 1.9582774639129639
+    },
+    {
+      "value": "cataclysm:athame",
+      "weight": 2199.0,
+      "quality": 1.656648874282837
+    },
+    {
+      "value": "cataclysm:black_steel_axe",
+      "weight": 820.0,
+      "quality": 2.3009848594665527
+    },
+    {
+      "value": "cataclysm:black_steel_sword",
+      "weight": 820.0,
+      "quality": 2.300977945327759
+    },
+    {
+      "value": "cataclysm:khopesh",
+      "weight": 820.0,
+      "quality": 2.300977945327759
+    },
+    {
+      "value": "celestisynth:aquaflora",
+      "weight": 516.0,
+      "quality": 2.6848526000976562
+    },
+    {
+      "value": "celestisynth:breezebreaker",
+      "weight": 516.0,
+      "quality": 2.6848554611206055
+    },
+    {
+      "value": "celestisynth:crescentia",
+      "weight": 516.0,
+      "quality": 2.6848604679107666
+    },
+    {
+      "value": "celestisynth:frostbound",
+      "weight": 516.0,
+      "quality": 2.6848626136779785
+    },
+    {
+      "value": "celestisynth:keres",
+      "weight": 516.0,
+      "quality": 2.6848649978637695
+    },
+    {
+      "value": "celestisynth:poltergeist",
+      "weight": 516.0,
+      "quality": 2.6848649978637695
+    },
+    {
+      "value": "celestisynth:solaris",
+      "weight": 516.0,
+      "quality": 2.684858560562134
+    },
+    {
+      "value": "create:cardboard_sword",
+      "weight": 398.0,
+      "quality": 2.9279139041900635
+    },
+    {
+      "value": "epicfight:bokken",
+      "weight": 2372.0,
+      "quality": 1.6154391765594482
+    },
+    {
+      "value": "epicfight:diamond_dagger",
+      "weight": 668.0,
+      "quality": 2.46449875831604
+    },
+    {
+      "value": "epicfight:diamond_greatsword",
+      "weight": 668.0,
+      "quality": 2.464526414871216
+    },
+    {
+      "value": "epicfight:diamond_longsword",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "epicfight:diamond_spear",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "epicfight:diamond_tachi",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "epicfight:golden_dagger",
+      "weight": 2380.0,
+      "quality": 1.6134289503097534
+    },
+    {
+      "value": "epicfight:golden_greatsword",
+      "weight": 2380.0,
+      "quality": 1.6134721040725708
+    },
+    {
+      "value": "epicfight:golden_longsword",
+      "weight": 2380.0,
+      "quality": 1.6134344339370728
+    },
+    {
+      "value": "epicfight:golden_spear",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "epicfight:golden_tachi",
+      "weight": 2380.0,
+      "quality": 1.6134344339370728
+    },
+    {
+      "value": "epicfight:iron_dagger",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "epicfight:iron_greatsword",
+      "weight": 1430.0,
+      "quality": 1.9120784997940063
+    },
+    {
+      "value": "epicfight:iron_longsword",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "epicfight:iron_spear",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "epicfight:iron_tachi",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "epicfight:netherite_dagger",
+      "weight": 573.0,
+      "quality": 2.5929555892944336
+    },
+    {
+      "value": "epicfight:netherite_greatsword",
+      "weight": 573.0,
+      "quality": 2.5929832458496094
+    },
+    {
+      "value": "epicfight:netherite_longsword",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "epicfight:netherite_spear",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "epicfight:netherite_tachi",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "epicfight:stone_dagger",
+      "weight": 2199.0,
+      "quality": 1.6566447019577026
+    },
+    {
+      "value": "epicfight:stone_greatsword",
+      "weight": 2199.0,
+      "quality": 1.656692385673523
+    },
+    {
+      "value": "epicfight:stone_longsword",
+      "weight": 2199.0,
+      "quality": 1.6566518545150757
+    },
+    {
+      "value": "epicfight:stone_spear",
+      "weight": 2199.0,
+      "quality": 1.656648874282837
+    },
+    {
+      "value": "epicfight:stone_tachi",
+      "weight": 2199.0,
+      "quality": 1.6566518545150757
+    },
+    {
+      "value": "epicfight:wooden_dagger",
+      "weight": 2372.0,
+      "quality": 1.615436315536499
+    },
+    {
+      "value": "epicfight:wooden_greatsword",
+      "weight": 2371.0,
+      "quality": 1.6154792308807373
+    },
+    {
+      "value": "epicfight:wooden_longsword",
+      "weight": 2372.0,
+      "quality": 1.6154416799545288
+    },
+    {
+      "value": "epicfight:wooden_spear",
+      "weight": 2372.0,
+      "quality": 1.6154391765594482
+    },
+    {
+      "value": "epicfight:wooden_tachi",
+      "weight": 2372.0,
+      "quality": 1.6154416799545288
+    },
+    {
+      "value": "farm_and_charm:diamond_cleaver",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "farm_and_charm:iron_cleaver",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "farm_and_charm:netherite_cleaver",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "hybrid_aquatic:coral_axe",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "hybrid_aquatic:coral_blade",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "hybrid_aquatic:seashell_axe",
+      "weight": 1600.0,
+      "quality": 1.8416996002197266
+    },
+    {
+      "value": "hybrid_aquatic:seashell_spear",
+      "weight": 1600.0,
+      "quality": 1.8416844606399536
+    },
+    {
+      "value": "kaleidoscope_cookery:diamond_kitchen_knife",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "kaleidoscope_cookery:gold_kitchen_knife",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "kaleidoscope_cookery:iron_kitchen_knife",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "kaleidoscope_cookery:netherite_kitchen_knife",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "kaleidoscope_cookery:sickle",
+      "weight": 613.0,
+      "quality": 2.536083936691284
+    },
+    {
+      "value": "kaleidoscope_end:dragon_tooth_knife",
+      "weight": 443.0,
+      "quality": 2.8248677253723145
+    },
+    {
+      "value": "kaleidoscope_end:dragon_tooth_sickle",
+      "weight": 443.0,
+      "quality": 2.824847936630249
+    },
+    {
+      "value": "kaleidoscope_nether:primitive_machete",
+      "weight": 573.0,
+      "quality": 2.592966079711914
+    },
+    {
+      "value": "simplymore:black_pearl",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:blade_of_the_grotesque",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplymore:boas_fang",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplymore:brassturn",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:cindergorge",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:culterex",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:deaths_eyrie",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplymore:diamond_backhand_blade",
+      "weight": 668.0,
+      "quality": 2.46449875831604
+    },
+    {
+      "value": "simplymore:diamond_dagger",
+      "weight": 668.0,
+      "quality": 2.46449875831604
+    },
+    {
+      "value": "simplymore:diamond_deer_horns",
+      "weight": 668.0,
+      "quality": 2.4645001888275146
+    },
+    {
+      "value": "simplymore:diamond_grandsword",
+      "weight": 668.0,
+      "quality": 2.4645185470581055
+    },
+    {
+      "value": "simplymore:diamond_great_katana",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "simplymore:diamond_great_spear",
+      "weight": 668.0,
+      "quality": 2.4645087718963623
+    },
+    {
+      "value": "simplymore:diamond_khopesh",
+      "weight": 668.0,
+      "quality": 2.4645001888275146
+    },
+    {
+      "value": "simplymore:diamond_lance",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplymore:diamond_pernach",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "simplymore:diamond_quarterstaff",
+      "weight": 668.0,
+      "quality": 2.46449875831604
+    },
+    {
+      "value": "simplymore:earthshatter",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplymore:glimmerstep",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:gold_backhand_blade",
+      "weight": 2380.0,
+      "quality": 1.6134289503097534
+    },
+    {
+      "value": "simplymore:gold_dagger",
+      "weight": 2380.0,
+      "quality": 1.6134289503097534
+    },
+    {
+      "value": "simplymore:gold_deer_horns",
+      "weight": 2380.0,
+      "quality": 1.6134300231933594
+    },
+    {
+      "value": "simplymore:gold_grandsword",
+      "weight": 2380.0,
+      "quality": 1.6134576797485352
+    },
+    {
+      "value": "simplymore:gold_great_katana",
+      "weight": 2380.0,
+      "quality": 1.6134344339370728
+    },
+    {
+      "value": "simplymore:gold_great_spear",
+      "weight": 2380.0,
+      "quality": 1.6134415864944458
+    },
+    {
+      "value": "simplymore:gold_khopesh",
+      "weight": 2380.0,
+      "quality": 1.6134300231933594
+    },
+    {
+      "value": "simplymore:gold_lance",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplymore:gold_pernach",
+      "weight": 2380.0,
+      "quality": 1.6134344339370728
+    },
+    {
+      "value": "simplymore:gold_quarterstaff",
+      "weight": 2380.0,
+      "quality": 1.6134289503097534
+    },
+    {
+      "value": "simplymore:grandfrost",
+      "weight": 430.0,
+      "quality": 2.852825403213501
+    },
+    {
+      "value": "simplymore:great_slither",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:iron_backhand_blade",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "simplymore:iron_dagger",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "simplymore:iron_deer_horns",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "simplymore:iron_grandsword",
+      "weight": 1430.0,
+      "quality": 1.9120662212371826
+    },
+    {
+      "value": "simplymore:iron_great_katana",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "simplymore:iron_great_spear",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "simplymore:iron_khopesh",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "simplymore:iron_lance",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplymore:iron_pernach",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "simplymore:iron_quarterstaff",
+      "weight": 1430.0,
+      "quality": 1.9120376110076904
+    },
+    {
+      "value": "simplymore:jester_penetrate",
+      "weight": 3109.0,
+      "quality": 1.476028561592102
+    },
+    {
+      "value": "simplymore:lustrous_moxie",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:magmaseep",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplymore:matterbane",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:mimicry_backhand_blade",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:mimicry_chakram",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:mimicry_claymore",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplymore:mimicry_cutlass",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_dagger",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:mimicry_deer_horns",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:mimicry_glaive",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_grandsword",
+      "weight": 430.0,
+      "quality": 2.8528318405151367
+    },
+    {
+      "value": "simplymore:mimicry_great_katana",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:mimicry_great_spear",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplymore:mimicry_greataxe",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplymore:mimicry_greathammer",
+      "weight": 430.0,
+      "quality": 2.852825403213501
+    },
+    {
+      "value": "simplymore:mimicry_halberd",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplymore:mimicry_katana",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_khopesh",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:mimicry_lance",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_longsword",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_pernach",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:mimicry_quarterstaff",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:mimicry_rapier",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:mimicry_sai",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplymore:mimicry_scythe",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:mimicry_spear",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_twinblade",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:mimicry_warglaive",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:moundshifter",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:myrmedge",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:netherite_backhand_blade",
+      "weight": 573.0,
+      "quality": 2.5929555892944336
+    },
+    {
+      "value": "simplymore:netherite_dagger",
+      "weight": 573.0,
+      "quality": 2.5929555892944336
+    },
+    {
+      "value": "simplymore:netherite_deer_horns",
+      "weight": 573.0,
+      "quality": 2.592957019805908
+    },
+    {
+      "value": "simplymore:netherite_grandsword",
+      "weight": 573.0,
+      "quality": 2.592975616455078
+    },
+    {
+      "value": "simplymore:netherite_great_katana",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "simplymore:netherite_great_spear",
+      "weight": 573.0,
+      "quality": 2.592966079711914
+    },
+    {
+      "value": "simplymore:netherite_khopesh",
+      "weight": 573.0,
+      "quality": 2.592957019805908
+    },
+    {
+      "value": "simplymore:netherite_lance",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplymore:netherite_pernach",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "simplymore:netherite_quarterstaff",
+      "weight": 573.0,
+      "quality": 2.5929555892944336
+    },
+    {
+      "value": "simplymore:perforiscus",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:revvengine",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:runic_backhand_blade",
+      "weight": 542.0,
+      "quality": 2.641616106033325
+    },
+    {
+      "value": "simplymore:runic_dagger",
+      "weight": 542.0,
+      "quality": 2.641616106033325
+    },
+    {
+      "value": "simplymore:runic_deer_horns",
+      "weight": 542.0,
+      "quality": 2.641617774963379
+    },
+    {
+      "value": "simplymore:runic_grandsword",
+      "weight": 542.0,
+      "quality": 2.6416375637054443
+    },
+    {
+      "value": "simplymore:runic_great_katana",
+      "weight": 542.0,
+      "quality": 2.6416220664978027
+    },
+    {
+      "value": "simplymore:runic_great_spear",
+      "weight": 542.0,
+      "quality": 2.641627550125122
+    },
+    {
+      "value": "simplymore:runic_khopesh",
+      "weight": 542.0,
+      "quality": 2.641617774963379
+    },
+    {
+      "value": "simplymore:runic_lance",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplymore:runic_pernach",
+      "weight": 542.0,
+      "quality": 2.6416220664978027
+    },
+    {
+      "value": "simplymore:runic_quarterstaff",
+      "weight": 542.0,
+      "quality": 2.641616106033325
+    },
+    {
+      "value": "simplymore:ruptured_idol",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplymore:ruyi_jingu_bang",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:serpentine_valour",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplymore:smouldering_ruin",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplymore:soulfracture",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:stasis",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:the_blood_harvester",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:the_pan",
+      "weight": 3109.0,
+      "quality": 1.4760217666625977
+    },
+    {
+      "value": "simplymore:the_vessel_breach",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplymore:tidebreaker",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplymore:timekeeper",
+      "weight": 430.0,
+      "quality": 2.852811574935913
+    },
+    {
+      "value": "simplymore:vipers_call",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:arcanethyst",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:awakened_lichblade",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:bloodwake",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplyswords:bramblethorn",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:brimstone_claymore",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:caelestis",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:chompolotl",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:dawnquiver",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:decaying_relic",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:diamond_chakram",
+      "weight": 668.0,
+      "quality": 2.4645001888275146
+    },
+    {
+      "value": "simplyswords:diamond_claymore",
+      "weight": 668.0,
+      "quality": 2.464506149291992
+    },
+    {
+      "value": "simplyswords:diamond_cutlass",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_glaive",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_greataxe",
+      "weight": 668.0,
+      "quality": 2.4645087718963623
+    },
+    {
+      "value": "simplyswords:diamond_greathammer",
+      "weight": 668.0,
+      "quality": 2.4645116329193115
+    },
+    {
+      "value": "simplyswords:diamond_halberd",
+      "weight": 668.0,
+      "quality": 2.4645087718963623
+    },
+    {
+      "value": "simplyswords:diamond_katana",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_longsword",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_rapier",
+      "weight": 668.0,
+      "quality": 2.4645001888275146
+    },
+    {
+      "value": "simplyswords:diamond_sai",
+      "weight": 668.0,
+      "quality": 2.4644978046417236
+    },
+    {
+      "value": "simplyswords:diamond_scythe",
+      "weight": 668.0,
+      "quality": 2.464503765106201
+    },
+    {
+      "value": "simplyswords:diamond_spear",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_twinblade",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:diamond_warglaive",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "simplyswords:dormant_relic",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:dreadwhisper",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:emberblade",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:emberlash",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:enigma",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:flamewind",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:frostfall",
+      "weight": 430.0,
+      "quality": 2.8528175354003906
+    },
+    {
+      "value": "simplyswords:gloampiercer",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:gold_chakram",
+      "weight": 2380.0,
+      "quality": 1.6134300231933594
+    },
+    {
+      "value": "simplyswords:gold_claymore",
+      "weight": 2380.0,
+      "quality": 1.6134376525878906
+    },
+    {
+      "value": "simplyswords:gold_cutlass",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_glaive",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_greataxe",
+      "weight": 2380.0,
+      "quality": 1.6134415864944458
+    },
+    {
+      "value": "simplyswords:gold_greathammer",
+      "weight": 2380.0,
+      "quality": 1.6134462356567383
+    },
+    {
+      "value": "simplyswords:gold_halberd",
+      "weight": 2380.0,
+      "quality": 1.6134415864944458
+    },
+    {
+      "value": "simplyswords:gold_katana",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_longsword",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_rapier",
+      "weight": 2380.0,
+      "quality": 1.6134300231933594
+    },
+    {
+      "value": "simplyswords:gold_sai",
+      "weight": 2380.0,
+      "quality": 1.6134285926818848
+    },
+    {
+      "value": "simplyswords:gold_scythe",
+      "weight": 2380.0,
+      "quality": 1.6134344339370728
+    },
+    {
+      "value": "simplyswords:gold_spear",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_twinblade",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:gold_warglaive",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "simplyswords:harbinger",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:hearthflame",
+      "weight": 430.0,
+      "quality": 2.852825403213501
+    },
+    {
+      "value": "simplyswords:hiveheart",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:icewhisper",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:ionbound_stormscale",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:iron_chakram",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "simplyswords:iron_claymore",
+      "weight": 1430.0,
+      "quality": 1.9120478630065918
+    },
+    {
+      "value": "simplyswords:iron_cutlass",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_glaive",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_greataxe",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "simplyswords:iron_greathammer",
+      "weight": 1430.0,
+      "quality": 1.9120559692382812
+    },
+    {
+      "value": "simplyswords:iron_halberd",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "simplyswords:iron_katana",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_longsword",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_rapier",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "simplyswords:iron_sai",
+      "weight": 1430.0,
+      "quality": 1.9120362997055054
+    },
+    {
+      "value": "simplyswords:iron_scythe",
+      "weight": 1430.0,
+      "quality": 1.9120445251464844
+    },
+    {
+      "value": "simplyswords:iron_spear",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_twinblade",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:iron_warglaive",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "simplyswords:livyatan",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:magiblade",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:magiscythe",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:magispear",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:mjolnir",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:molten_edge",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:netherite_chakram",
+      "weight": 573.0,
+      "quality": 2.592957019805908
+    },
+    {
+      "value": "simplyswords:netherite_claymore",
+      "weight": 573.0,
+      "quality": 2.592963218688965
+    },
+    {
+      "value": "simplyswords:netherite_cutlass",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_glaive",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_greataxe",
+      "weight": 573.0,
+      "quality": 2.592966079711914
+    },
+    {
+      "value": "simplyswords:netherite_greathammer",
+      "weight": 573.0,
+      "quality": 2.5929689407348633
+    },
+    {
+      "value": "simplyswords:netherite_halberd",
+      "weight": 573.0,
+      "quality": 2.592966079711914
+    },
+    {
+      "value": "simplyswords:netherite_katana",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_longsword",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_rapier",
+      "weight": 573.0,
+      "quality": 2.592957019805908
+    },
+    {
+      "value": "simplyswords:netherite_sai",
+      "weight": 573.0,
+      "quality": 2.592954397201538
+    },
+    {
+      "value": "simplyswords:netherite_scythe",
+      "weight": 573.0,
+      "quality": 2.592961072921753
+    },
+    {
+      "value": "simplyswords:netherite_spear",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_twinblade",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:netherite_warglaive",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "simplyswords:ribboncleaver",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:riftmane",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:righteous_relic",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:runic_chakram",
+      "weight": 542.0,
+      "quality": 2.641617774963379
+    },
+    {
+      "value": "simplyswords:runic_claymore",
+      "weight": 542.0,
+      "quality": 2.641624689102173
+    },
+    {
+      "value": "simplyswords:runic_cutlass",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_glaive",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_greataxe",
+      "weight": 542.0,
+      "quality": 2.641627550125122
+    },
+    {
+      "value": "simplyswords:runic_greathammer",
+      "weight": 542.0,
+      "quality": 2.6416306495666504
+    },
+    {
+      "value": "simplyswords:runic_halberd",
+      "weight": 542.0,
+      "quality": 2.641627550125122
+    },
+    {
+      "value": "simplyswords:runic_katana",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_longsword",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_rapier",
+      "weight": 542.0,
+      "quality": 2.641617774963379
+    },
+    {
+      "value": "simplyswords:runic_sai",
+      "weight": 542.0,
+      "quality": 2.6416146755218506
+    },
+    {
+      "value": "simplyswords:runic_scythe",
+      "weight": 542.0,
+      "quality": 2.6416220664978027
+    },
+    {
+      "value": "simplyswords:runic_spear",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_twinblade",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:runic_warglaive",
+      "weight": 542.0,
+      "quality": 2.641619920730591
+    },
+    {
+      "value": "simplyswords:shadowsting",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplyswords:slumbering_lichblade",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:soulkeeper",
+      "weight": 430.0,
+      "quality": 2.852825403213501
+    },
+    {
+      "value": "simplyswords:soulpyre",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:soulrender",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:soulstalker",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:soulstealer",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:stars_edge",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:stormbringer",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:storms_edge",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:stormscale",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:sunfire",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:sword_on_a_stick",
+      "weight": 2372.0,
+      "quality": 1.6154448986053467
+    },
+    {
+      "value": "simplyswords:tainted_relic",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:tempest",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:the_devourer",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:thunderbrand",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:toxic_longsword",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:twisted_blade",
+      "weight": 430.0,
+      "quality": 2.852808713912964
+    },
+    {
+      "value": "simplyswords:waking_lichblade",
+      "weight": 430.0,
+      "quality": 2.8528225421905518
+    },
+    {
+      "value": "simplyswords:watcher_claymore",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:watching_warglaive",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:waxweaver",
+      "weight": 430.0,
+      "quality": 2.8528199195861816
+    },
+    {
+      "value": "simplyswords:whisperwind",
+      "weight": 430.0,
+      "quality": 2.852813243865967
+    },
+    {
+      "value": "simplyswords:wickpiercer",
+      "weight": 430.0,
+      "quality": 2.8528151512145996
+    },
+    {
+      "value": "simplyswords:wraithfang",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    },
+    {
+      "value": "simplyswords:wraithmaw",
+      "weight": 430.0,
+      "quality": 2.8528101444244385
+    }
+  ],
+  "OFFHAND": [
+    {
+      "value": "minecraft:bow",
+      "weight": 619.0,
+      "quality": 2.5276408195495605
+    },
+    {
+      "value": "minecraft:ender_pearl",
+      "weight": 276.0,
+      "quality": 3.306199789047241
+    },
+    {
+      "value": "minecraft:flint_and_steel",
+      "weight": 517.0,
+      "quality": 2.6826233863830566
+    },
+    {
+      "value": {
+        "id": "minecraft:lingering_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 309.0,
+      "quality": 3.1857259273529053
+    },
+    {
+      "value": "minecraft:shield",
+      "weight": 568.0,
+      "quality": 2.6005663871765137
+    },
+    {
+      "value": "minecraft:snowball",
+      "weight": 792.0,
+      "quality": 2.3283779621124268
+    },
+    {
+      "value": {
+        "id": "minecraft:splash_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 309.0,
+      "quality": 3.1857259273529053
+    },
+    {
+      "value": "minecraft:tnt",
+      "weight": 142.0,
+      "quality": 4.1240763664245605
+    },
+    {
+      "value": "minecraft:wind_charge",
+      "weight": 233.0,
+      "quality": 3.4988064765930176
+    },
+    {
+      "value": "alexscaves:resistor_shield",
+      "weight": 347.0,
+      "quality": 3.063039541244507
+    },
+    {
+      "value": "aquaculture:neptunium_bow",
+      "weight": 333.0,
+      "quality": 3.1072325706481934
+    },
+    {
+      "value": "cataclysm:azure_sea_shield",
+      "weight": 510.0,
+      "quality": 2.696053981781006
+    },
+    {
+      "value": "cataclysm:black_steel_targe",
+      "weight": 444.0,
+      "quality": 2.8238160610198975
+    },
+    {
+      "value": "celestisynth:rainfall_serenity",
+      "weight": 434.0,
+      "quality": 2.844231367111206
+    },
+    {
+      "value": "kaleidoscope_cookery:stockpot_lid",
+      "weight": 705.0,
+      "quality": 2.4199914932250977
+    },
+    {
+      "value": "supplementaries:bomb",
+      "weight": 105.0,
+      "quality": 4.559698581695557
+    },
+    {
+      "value": "supplementaries:bomb_blue",
+      "weight": 85.0,
+      "quality": 4.890991687774658
+    }
+  ],
+  "FEET": [
+    {
+      "value": "minecraft:chainmail_boots",
+      "weight": 1670.0,
+      "quality": 1.815881371498108
+    },
+    {
+      "value": "minecraft:copper_boots",
+      "weight": 1900.0,
+      "quality": 1.7393126487731934
+    },
+    {
+      "value": "minecraft:diamond_boots",
+      "weight": 398.0,
+      "quality": 2.9280154705047607
+    },
+    {
+      "value": "minecraft:golden_boots",
+      "weight": 1606.0,
+      "quality": 1.8396999835968018
+    },
+    {
+      "value": "minecraft:iron_boots",
+      "weight": 1198.0,
+      "quality": 2.02852725982666
+    },
+    {
+      "value": "minecraft:leather_boots",
+      "weight": 2307.0,
+      "quality": 1.630462408065796
+    },
+    {
+      "value": "minecraft:netherite_boots",
+      "weight": 326.0,
+      "quality": 3.1302616596221924
+    },
+    {
+      "value": "alexscaves:diving_boots",
+      "weight": 829.0,
+      "quality": 2.2930338382720947
+    },
+    {
+      "value": "alexscaves:gingerbread_boots",
+      "weight": 964.0,
+      "quality": 2.1804916858673096
+    },
+    {
+      "value": "alexscaves:hazmat_boots",
+      "weight": 729.0,
+      "quality": 2.3931972980499268
+    },
+    {
+      "value": "alexscaves:rainbounce_boots",
+      "weight": 937.0,
+      "quality": 2.2016708850860596
+    },
+    {
+      "value": "alexsmobs:flying_fish_boots",
+      "weight": 2075.0,
+      "quality": 1.688948154449463
+    },
+    {
+      "value": "alexsmobs:roadrunner_boots",
+      "weight": 482.0,
+      "quality": 2.7463247776031494
+    },
+    {
+      "value": "aquaculture:neptunium_boots",
+      "weight": 347.0,
+      "quality": 3.0632314682006836
+    },
+    {
+      "value": "beachparty:crocs",
+      "weight": 5950.0,
+      "quality": 1.1889153718948364
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_boots",
+      "weight": 233.0,
+      "quality": 3.498767137527466
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_boots",
+      "weight": 605.0,
+      "quality": 2.546067237854004
+    },
+    {
+      "value": "brewery:brewfest_boots",
+      "weight": 5950.0,
+      "quality": 1.1889153718948364
+    },
+    {
+      "value": "brewery:brewfest_shoes",
+      "weight": 5950.0,
+      "quality": 1.1889153718948364
+    },
+    {
+      "value": "candlelight:chefs_boots",
+      "weight": 5950.0,
+      "quality": 1.1889153718948364
+    },
+    {
+      "value": "cataclysm:cursium_boots",
+      "weight": 123.0,
+      "quality": 4.331693172454834
+    },
+    {
+      "value": "cataclysm:ignitium_boots",
+      "weight": 90.0,
+      "quality": 4.800809860229492
+    },
+    {
+      "value": "celestisynth:lunar_stone_boots",
+      "weight": 174.0,
+      "quality": 3.855966567993164
+    },
+    {
+      "value": "celestisynth:solar_crystal_boots",
+      "weight": 714.0,
+      "quality": 2.4102721214294434
+    },
+    {
+      "value": "create:cardboard_boots",
+      "weight": 3565.0,
+      "quality": 1.4102078676223755
+    },
+    {
+      "value": "create:copper_diving_boots",
+      "weight": 2399.0,
+      "quality": 1.609357476234436
+    },
+    {
+      "value": "create:netherite_diving_boots",
+      "weight": 326.0,
+      "quality": 3.1302616596221924
+    },
+    {
+      "value": "createnuclear:default_anti_radiation_boots",
+      "weight": 1503.0,
+      "quality": 1.8807885646820068
+    },
+    {
+      "value": "hybrid_aquatic:diving_boots",
+      "weight": 1078.0,
+      "quality": 2.1010353565216064
+    },
+    {
+      "value": "hybrid_aquatic:glowing_diving_boots",
+      "weight": 1078.0,
+      "quality": 2.1010353565216064
+    },
+    {
+      "value": "hybrid_aquatic:reinforced_diving_boots",
+      "weight": 273.0,
+      "quality": 3.3200204372406006
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_boots",
+      "weight": 314.0,
+      "quality": 3.168247938156128
+    },
+    {
+      "value": "meadow:fur_boots",
+      "weight": 981.0,
+      "quality": 2.168091058731079
+    },
+    {
+      "value": "vinery:winemaker_boots",
+      "weight": 2307.0,
+      "quality": 1.630462408065796
+    }
+  ],
+  "LEGS": [
+    {
+      "value": "minecraft:chainmail_leggings",
+      "weight": 592.0,
+      "quality": 2.5652828216552734
+    },
+    {
+      "value": "minecraft:copper_leggings",
+      "weight": 921.0,
+      "quality": 2.2142152786254883
+    },
+    {
+      "value": "minecraft:diamond_leggings",
+      "weight": 236.0,
+      "quality": 3.481865406036377
+    },
+    {
+      "value": "minecraft:golden_leggings",
+      "weight": 777.0,
+      "quality": 2.343341112136841
+    },
+    {
+      "value": "minecraft:iron_leggings",
+      "weight": 420.0,
+      "quality": 2.874603509902954
+    },
+    {
+      "value": "minecraft:leather_leggings",
+      "weight": 1490.0,
+      "quality": 1.8858518600463867
+    },
+    {
+      "value": "minecraft:netherite_leggings",
+      "weight": 207.0,
+      "quality": 3.6418983936309814
+    },
+    {
+      "value": "alexscaves:diving_leggings",
+      "weight": 315.0,
+      "quality": 3.1650829315185547
+    },
+    {
+      "value": "alexscaves:gingerbread_leggings",
+      "weight": 337.0,
+      "quality": 3.0957746505737305
+    },
+    {
+      "value": "alexscaves:hazmat_leggings",
+      "weight": 299.0,
+      "quality": 3.219059705734253
+    },
+    {
+      "value": "alexscaves:primordial_pants",
+      "weight": 579.0,
+      "quality": 2.5847983360290527
+    },
+    {
+      "value": "alexsmobs:centipede_leggings",
+      "weight": 231.0,
+      "quality": 3.508239269256592
+    },
+    {
+      "value": "alexsmobs:emu_leggings",
+      "weight": 471.0,
+      "quality": 2.7671027183532715
+    },
+    {
+      "value": "aquaculture:neptunium_leggings",
+      "weight": 207.0,
+      "quality": 3.6394879817962646
+    },
+    {
+      "value": "beachparty:trunks",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_leggings",
+      "weight": 131.0,
+      "quality": 4.241457939147949
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_leggings",
+      "weight": 218.0,
+      "quality": 3.578331708908081
+    },
+    {
+      "value": "brewery:brewfest_dress",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "brewery:brewfest_trousers",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "candlelight:chefs_pants",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "candlelight:trousers_and_vest",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "cataclysm:cursium_leggings",
+      "weight": 107.0,
+      "quality": 4.536492824554443
+    },
+    {
+      "value": "cataclysm:ignitium_leggings",
+      "weight": 88.0,
+      "quality": 4.8353986740112305
+    },
+    {
+      "value": "celestisynth:lunar_stone_leggings",
+      "weight": 164.0,
+      "quality": 3.9297544956207275
+    },
+    {
+      "value": "celestisynth:solar_crystal_leggings",
+      "weight": 321.0,
+      "quality": 3.1457254886627197
+    },
+    {
+      "value": "create:cardboard_leggings",
+      "weight": 3319.0,
+      "quality": 1.4442458152770996
+    },
+    {
+      "value": "createnuclear:default_anti_radiation_leggings",
+      "weight": 784.0,
+      "quality": 2.335637092590332
+    },
+    {
+      "value": "epicfight:stray_pants",
+      "weight": 316.0,
+      "quality": 3.160987138748169
+    },
+    {
+      "value": "farm_and_charm:dungarees",
+      "weight": 3471.0,
+      "quality": 1.4229141473770142
+    },
+    {
+      "value": "hybrid_aquatic:diving_leggings",
+      "weight": 556.0,
+      "quality": 2.619346857070923
+    },
+    {
+      "value": "hybrid_aquatic:glowing_diving_leggings",
+      "weight": 556.0,
+      "quality": 2.619346857070923
+    },
+    {
+      "value": "hybrid_aquatic:reinforced_diving_leggings",
+      "weight": 224.0,
+      "quality": 3.546076774597168
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_leggings",
+      "weight": 204.0,
+      "quality": 3.655449151992798
+    },
+    {
+      "value": "meadow:fur_leggings",
+      "weight": 511.0,
+      "quality": 2.6935698986053467
+    },
+    {
+      "value": "vinery:winemaker_leggings",
+      "weight": 1490.0,
+      "quality": 1.8858518600463867
+    }
+  ],
+  "CHEST": [
+    {
+      "value": "minecraft:chainmail_chestplate",
+      "weight": 471.0,
+      "quality": 2.768770217895508
+    },
+    {
+      "value": "minecraft:copper_chestplate",
+      "weight": 608.0,
+      "quality": 2.542797803878784
+    },
+    {
+      "value": "minecraft:diamond_chestplate",
+      "weight": 192.0,
+      "quality": 3.7295141220092773
+    },
+    {
+      "value": "minecraft:elytra",
+      "weight": 1360.0,
+      "quality": 1.944161295890808
+    },
+    {
+      "value": "minecraft:golden_chestplate",
+      "weight": 473.0,
+      "quality": 2.7640023231506348
+    },
+    {
+      "value": "minecraft:iron_chestplate",
+      "weight": 368.0,
+      "quality": 3.005707025527954
+    },
+    {
+      "value": "minecraft:leather_chestplate",
+      "weight": 986.0,
+      "quality": 2.1645452976226807
+    },
+    {
+      "value": "minecraft:netherite_chestplate",
+      "weight": 174.0,
+      "quality": 3.8579773902893066
+    },
+    {
+      "value": "alexscaves:cloak_of_darkness",
+      "weight": 346.0,
+      "quality": 3.068523645401001
+    },
+    {
+      "value": "alexscaves:diving_chestplate",
+      "weight": 302.0,
+      "quality": 3.2102110385894775
+    },
+    {
+      "value": "alexscaves:gingerbread_chestplate",
+      "weight": 543.0,
+      "quality": 2.6391730308532715
+    },
+    {
+      "value": "alexscaves:hazmat_chestplate",
+      "weight": 454.0,
+      "quality": 2.802269220352173
+    },
+    {
+      "value": "alexscaves:primordial_tunic",
+      "weight": 491.0,
+      "quality": 2.7304024696350098
+    },
+    {
+      "value": "alexsmobs:crocodile_chestplate",
+      "weight": 333.0,
+      "quality": 3.105268955230713
+    },
+    {
+      "value": "alexsmobs:rocky_chestplate",
+      "weight": 386.0,
+      "quality": 2.9583542346954346
+    },
+    {
+      "value": "alexsmobs:tarantula_hawk_elytra",
+      "weight": 631.0,
+      "quality": 2.5109710693359375
+    },
+    {
+      "value": "alexsmobs:unsettling_kimono",
+      "weight": 820.0,
+      "quality": 2.30143404006958
+    },
+    {
+      "value": "aquaculture:neptunium_chestplate",
+      "weight": 171.0,
+      "quality": 3.880984306335449
+    },
+    {
+      "value": "beachparty:bikini",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:rubber_ring_axolotl",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:rubber_ring_blue",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:rubber_ring_pelican",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:rubber_ring_pink",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:rubber_ring_stripped",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "beachparty:swim_wings",
+      "weight": 3705.0,
+      "quality": 1.3922812938690186
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_chestplate",
+      "weight": 104.0,
+      "quality": 4.571473598480225
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate",
+      "weight": 218.0,
+      "quality": 3.5766069889068604
+    },
+    {
+      "value": "born_in_chaos_v1:spiny_shell_armor_chestplate",
+      "weight": 233.0,
+      "quality": 3.4983346462249756
+    },
+    {
+      "value": "brewery:brewfest_blouse",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "brewery:brewfest_regalia",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "candlelight:chefs_jacket",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "candlelight:dress",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "candlelight:formal_shirt",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "candlelight:shirt",
+      "weight": 311.0,
+      "quality": 3.178368330001831
+    },
+    {
+      "value": "cataclysm:bloom_stone_pauldrons",
+      "weight": 139.0,
+      "quality": 4.155415058135986
+    },
+    {
+      "value": "cataclysm:bone_reptile_chestplate",
+      "weight": 101.0,
+      "quality": 4.625921249389648
+    },
+    {
+      "value": "cataclysm:cursium_chestplate",
+      "weight": 102.0,
+      "quality": 4.6072773933410645
+    },
+    {
+      "value": "cataclysm:ignitium_chestplate",
+      "weight": 88.0,
+      "quality": 4.831910610198975
+    },
+    {
+      "value": "cataclysm:ignitium_elytra_chestplate",
+      "weight": 88.0,
+      "quality": 4.831910610198975
+    },
+    {
+      "value": "celestisynth:lunar_stone_chestplate",
+      "weight": 161.0,
+      "quality": 3.9602131843566895
+    },
+    {
+      "value": "celestisynth:solar_crystal_chestplate",
+      "weight": 230.0,
+      "quality": 3.5131475925445557
+    },
+    {
+      "value": "create:cardboard_chestplate",
+      "weight": 2326.0,
+      "quality": 1.6258349418640137
+    },
+    {
+      "value": "create:copper_backtank",
+      "weight": 258.0,
+      "quality": 3.3808705806732178
+    },
+    {
+      "value": "create:netherite_backtank",
+      "weight": 135.0,
+      "quality": 4.191816806793213
+    },
+    {
+      "value": "create_jetpack:jetpack",
+      "weight": 258.0,
+      "quality": 3.3808705806732178
+    },
+    {
+      "value": "create_jetpack:netherite_jetpack",
+      "weight": 135.0,
+      "quality": 4.191816806793213
+    },
+    {
+      "value": "createnuclear:default_anti_radiation_chestplate",
+      "weight": 560.0,
+      "quality": 2.613771438598633
+    },
+    {
+      "value": "epicfight:stray_robe",
+      "weight": 283.0,
+      "quality": 3.280068874359131
+    },
+    {
+      "value": "hybrid_aquatic:diving_suit",
+      "weight": 431.0,
+      "quality": 2.850919485092163
+    },
+    {
+      "value": "hybrid_aquatic:eel_scarf",
+      "weight": 1146.0,
+      "quality": 2.058584690093994
+    },
+    {
+      "value": "hybrid_aquatic:glowing_diving_suit",
+      "weight": 431.0,
+      "quality": 2.850919485092163
+    },
+    {
+      "value": "hybrid_aquatic:manglerfish_fin",
+      "weight": 1146.0,
+      "quality": 2.058584690093994
+    },
+    {
+      "value": "hybrid_aquatic:nautilus_pauldrons",
+      "weight": 519.0,
+      "quality": 2.6792078018188477
+    },
+    {
+      "value": "hybrid_aquatic:reinforced_diving_suit",
+      "weight": 176.0,
+      "quality": 3.8416807651519775
+    },
+    {
+      "value": "hybrid_aquatic:striped_eel_scarf",
+      "weight": 1146.0,
+      "quality": 2.058584690093994
+    },
+    {
+      "value": "hybrid_aquatic:turtle_chestplate",
+      "weight": 558.0,
+      "quality": 2.615978479385376
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_chest_plate",
+      "weight": 254.0,
+      "quality": 3.40080189704895
+    },
+    {
+      "value": "kaleidoscope_nether:ghast_pendant",
+      "weight": 314.0,
+      "quality": 3.1668715476989746
+    },
+    {
+      "value": "meadow:fur_chestplate",
+      "weight": 547.0,
+      "quality": 2.633744955062866
+    },
+    {
+      "value": "vinery:winemaker_apron",
+      "weight": 986.0,
+      "quality": 2.1645452976226807
+    },
+    {
+      "value": "wildernature:fur_cloak",
+      "weight": 16329.0,
+      "quality": 0.8491906523704529
+    }
+  ],
+  "HEAD": [
+    {
+      "value": "minecraft:chainmail_helmet",
+      "weight": 730.0,
+      "quality": 2.3916993141174316
+    },
+    {
+      "value": "minecraft:copper_helmet",
+      "weight": 717.0,
+      "quality": 2.406323194503784
+    },
+    {
+      "value": "minecraft:diamond_helmet",
+      "weight": 320.0,
+      "quality": 3.1471540927886963
+    },
+    {
+      "value": "minecraft:golden_helmet",
+      "weight": 721.0,
+      "quality": 2.402378559112549
+    },
+    {
+      "value": "minecraft:iron_helmet",
+      "weight": 751.0,
+      "quality": 2.3698668479919434
+    },
+    {
+      "value": "minecraft:leather_helmet",
+      "weight": 1568.0,
+      "quality": 1.8544137477874756
+    },
+    {
+      "value": "minecraft:netherite_helmet",
+      "weight": 272.0,
+      "quality": 3.3213067054748535
+    },
+    {
+      "value": "minecraft:shulker_shell",
+      "weight": 1666.0,
+      "quality": 1.8171205520629883
+    },
+    {
+      "value": "minecraft:turtle_helmet",
+      "weight": 684.0,
+      "quality": 2.4451041221618652
+    },
+    {
+      "value": "alexscaves:diving_helmet",
+      "weight": 547.0,
+      "quality": 2.6334927082061768
+    },
+    {
+      "value": "alexscaves:gingerbread_helmet",
+      "weight": 608.0,
+      "quality": 2.54207706451416
+    },
+    {
+      "value": "alexscaves:hazmat_mask",
+      "weight": 502.0,
+      "quality": 2.710522174835205
+    },
+    {
+      "value": "alexscaves:hood_of_darkness",
+      "weight": 213.0,
+      "quality": 3.6037778854370117
+    },
+    {
+      "value": "alexscaves:primordial_helmet",
+      "weight": 345.0,
+      "quality": 3.0708494186401367
+    },
+    {
+      "value": "alexsmobs:fedora",
+      "weight": 543.0,
+      "quality": 2.6404647827148438
+    },
+    {
+      "value": "alexsmobs:frontier_cap",
+      "weight": 280.0,
+      "quality": 3.2929062843322754
+    },
+    {
+      "value": "alexsmobs:froststalker_helmet",
+      "weight": 409.0,
+      "quality": 2.900151014328003
+    },
+    {
+      "value": "alexsmobs:moose_headgear",
+      "weight": 340.0,
+      "quality": 3.086724042892456
+    },
+    {
+      "value": "alexsmobs:novelty_hat",
+      "weight": 596.0,
+      "quality": 2.5590968132019043
+    },
+    {
+      "value": "alexsmobs:sombrero",
+      "weight": 522.0,
+      "quality": 2.6757214069366455
+    },
+    {
+      "value": "alexsmobs:spiked_turtle_shell",
+      "weight": 265.0,
+      "quality": 3.350313901901245
+    },
+    {
+      "value": "aquaculture:neptunium_helmet",
+      "weight": 282.0,
+      "quality": 3.2836639881134033
+    },
+    {
+      "value": "beachparty:beach_hat",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "beachparty:sunglasses",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "born_in_chaos_v1:damned_demomans_hat_helmet",
+      "weight": 565.0,
+      "quality": 2.605262279510498
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_helmet",
+      "weight": 155.0,
+      "quality": 4.005054950714111
+    },
+    {
+      "value": "born_in_chaos_v1:killer_rabbit_ears_helmet",
+      "weight": 563.0,
+      "quality": 2.6091151237487793
+    },
+    {
+      "value": "born_in_chaos_v1:lord_pumpkinheads_hat_helmet",
+      "weight": 200.0,
+      "quality": 3.6835060119628906
+    },
+    {
+      "value": "born_in_chaos_v1:missionary_hat_helmet",
+      "weight": 317.0,
+      "quality": 3.159276247024536
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet",
+      "weight": 211.0,
+      "quality": 3.617433547973633
+    },
+    {
+      "value": "born_in_chaos_v1:spiny_shell_armor_helmet",
+      "weight": 336.0,
+      "quality": 3.0966126918792725
+    },
+    {
+      "value": "born_in_chaos_v1:spiritual_guide_sombrero_helmet",
+      "weight": 319.0,
+      "quality": 3.15084171295166
+    },
+    {
+      "value": "brewery:brewfest_hat",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "brewery:brewfest_hat_red",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "candlelight:cooking_hat",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "candlelight:flower_crown",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "candlelight:necktie",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "cataclysm:aptrgangr_head",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "cataclysm:bone_reptile_helmet",
+      "weight": 102.0,
+      "quality": 4.6012983322143555
+    },
+    {
+      "value": "cataclysm:cursium_helmet",
+      "weight": 118.0,
+      "quality": 4.388998031616211
+    },
+    {
+      "value": "cataclysm:draugr_head",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "cataclysm:ignitium_helmet",
+      "weight": 91.0,
+      "quality": 4.78741455078125
+    },
+    {
+      "value": "cataclysm:kobolediator_skull",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "cataclysm:monstrous_helm",
+      "weight": 232.0,
+      "quality": 3.5051469802856445
+    },
+    {
+      "value": "celestisynth:lunar_stone_helmet",
+      "weight": 205.0,
+      "quality": 3.652975082397461
+    },
+    {
+      "value": "celestisynth:solar_crystal_helmet",
+      "weight": 515.0,
+      "quality": 2.687222480773926
+    },
+    {
+      "value": "create:cardboard_helmet",
+      "weight": 1898.0,
+      "quality": 1.740065336227417
+    },
+    {
+      "value": "create:copper_diving_helmet",
+      "weight": 773.0,
+      "quality": 2.3471500873565674
+    },
+    {
+      "value": "create:goggles",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "create:netherite_diving_helmet",
+      "weight": 272.0,
+      "quality": 3.3213067054748535
+    },
+    {
+      "value": "createnuclear:default_anti_radiation_helmet",
+      "weight": 657.0,
+      "quality": 2.4771885871887207
+    },
+    {
+      "value": "epicfight:stray_hat",
+      "weight": 2380.0,
+      "quality": 1.6136064529418945
+    },
+    {
+      "value": "friendsandfoes:wildfire_crown",
+      "weight": 316.0,
+      "quality": 3.162632942199707
+    },
+    {
+      "value": "herbalbrews:top_hat",
+      "weight": 2644.0,
+      "quality": 1.557919979095459
+    },
+    {
+      "value": "herbalbrews:witch_hat",
+      "weight": 2644.0,
+      "quality": 1.557919979095459
+    },
+    {
+      "value": "hybrid_aquatic:blue_hatxolotl",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:brown_hatxolotl",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:cyan_hatxolotl",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:diving_helmet",
+      "weight": 676.0,
+      "quality": 2.454575777053833
+    },
+    {
+      "value": "hybrid_aquatic:glowing_diving_helmet",
+      "weight": 676.0,
+      "quality": 2.454575777053833
+    },
+    {
+      "value": "hybrid_aquatic:gold_hatxolotl",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:manglerfish_lure",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:moon_jellyfish_hat",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:nautilus_helmet",
+      "weight": 603.0,
+      "quality": 2.5497336387634277
+    },
+    {
+      "value": "hybrid_aquatic:pink_hatxolotl",
+      "weight": 1087.0,
+      "quality": 2.0951521396636963
+    },
+    {
+      "value": "hybrid_aquatic:reinforced_diving_helmet",
+      "weight": 230.0,
+      "quality": 3.515221357345581
+    },
+    {
+      "value": "kaleidoscope_cookery:straw_hat",
+      "weight": 206.0,
+      "quality": 3.64430832862854
+    },
+    {
+      "value": "kaleidoscope_cookery:straw_hat_flower",
+      "weight": 206.0,
+      "quality": 3.64430832862854
+    },
+    {
+      "value": "meadow:fur_helmet",
+      "weight": 380.0,
+      "quality": 2.9741528034210205
+    },
+    {
+      "value": "vinery:straw_hat",
+      "weight": 1568.0,
+      "quality": 1.8544137477874756
+    },
+    {
+      "value": "wildernature:stylin_purple_hat",
+      "weight": 4675.0,
+      "quality": 1.288435697555542
+    }
+  ]
+}

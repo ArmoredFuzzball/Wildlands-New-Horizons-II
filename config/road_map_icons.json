@@ -8,7 +8,7 @@
     "structory:outcast_villager_*": "minecraft:item/emerald",
     "trek:*villager_castle": "minecraft:item/golden_helmet",
     "trek:*villager_fortress": "minecraft:item/golden_helmet",
-    "*village*": "default",
+    "*village*": "road_tiers:item/villager_face",
     "explorify:dark_forest_settlement": "minecraft:item/dark_oak_door",
 
     "*pillager_outpost*": "minecraft:item/crossbow_standby",

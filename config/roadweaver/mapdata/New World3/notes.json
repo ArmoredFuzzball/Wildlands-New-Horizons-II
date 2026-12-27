@@ -1,0 +1,12 @@
+{
+  "aliases": {
+    "minecraft:overworld|0,0,0": "Spawn",
+    "minecraft:overworld|640,0,48": "Willowhelm Outpost",
+    "minecraft:overworld|-1616,0,-928": "Queen\u0027s Reach Village",
+    "minecraft:overworld|-928,0,-720": "Violetcross Village",
+    "minecraft:overworld|-496,0,32": "Westhaven Village",
+    "minecraft:overworld|-704,0,-832": "Sunken Marches Outpost",
+    "minecraft:overworld|-1344,0,-688": "Thaliarass Camp"
+  },
+  "notes": {}
+}

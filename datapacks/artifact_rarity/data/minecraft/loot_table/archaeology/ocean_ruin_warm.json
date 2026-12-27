@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:archaeology",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "value": "artifacts:inject/archaeology/ocean_ruin_warm",
+     "weight": 47
+    },
+    {
+     "type": "minecraft:loot_table",
+     "value": "artifact_rarity:archaeology/ocean_ruin_warm",
+     "weight": 953
+    }
+   ]
+  }
+ ],
+ "random_sequence": "minecraft:archaeology/ocean_ruin_warm"
+}

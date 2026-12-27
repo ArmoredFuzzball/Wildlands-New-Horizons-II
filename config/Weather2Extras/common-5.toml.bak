@@ -13,6 +13,9 @@
 	# Default: 2.0
 	# Range: 0.25 ~ 12.0
 	stormsPerRegion = 2.0
+	#Uses better values for the settings of Weather2 that are still as it comes: storms four times as often, one in four of them with a tornado instead of
+	#most of them, more clouds, and no aiming at players. Anything you have changed in Weather2's own files stays as you set it.
+	betterWeather2Settings = true
 
 [stations]
 	#How many separate areas around weather stations keep having weather while nobody is near.

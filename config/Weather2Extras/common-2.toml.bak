@@ -177,6 +177,18 @@
 
 [stormBattery]
 	#How much Forge Energy one lightning strike puts into a Storm Battery, which holds 1,000,000.
-	# Default: 500000
+	# Default: 125000
 	# Range: 1000 ~ 8000000
-	energyPerStrike = 500000
+	fePerStrike = 125000
+	#A strike into a battery that is full already blows it up and starts fires around it, unless a Grounding Rod is connected. No other blocks break.
+	batteriesOverload = true
+	#Copper Conductor Rods without a Thermal Diffuser glow after a strike and burn out at the next one if it comes soon.
+	conductorsBurnOut = true
+
+[powerGrid]
+	#Strong wind, ice and lightning bring down the power lines, transformers, cell towers and fiber of this add-on. Machines of other mods never break, and reactors never lose their power.
+	stormsBreakLines = true
+	#How long one power line or fiber may be, in blocks.
+	# Default: 40
+	# Range: 8 ~ 128
+	longestLine = 40

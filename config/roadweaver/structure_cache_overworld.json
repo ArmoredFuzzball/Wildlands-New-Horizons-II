@@ -1456,6 +1456,81 @@
       "isVanilla": false
     },
     {
+      "id": "structory:abandoned_camp",
+      "displayName": "Abandoned Camp",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:abandoned_chapel",
+      "displayName": "Abandoned Chapel",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:boat",
+      "displayName": "Boat",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:dense_forest_ruin",
+      "displayName": "Dense Forest Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:firetower",
+      "displayName": "Firetower",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:graveyard",
+      "displayName": "Graveyard",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:jungle_ruin",
+      "displayName": "Jungle Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:northern_ruin",
+      "displayName": "Northern Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:old_manor",
+      "displayName": "Old Manor",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:outcast_villager_desert",
+      "displayName": "Outcast Villager Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:outcast_villager_grassy",
+      "displayName": "Outcast Villager Grassy",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:ruin_grassy",
+      "displayName": "Ruin Grassy",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:swamp_ruin",
+      "displayName": "Swamp Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:taiga_ruin_surface",
+      "displayName": "Taiga Ruin Surface",
+      "isVanilla": false
+    },
+    {
+      "id": "structory:taiga_ruin_underground",
+      "displayName": "Taiga Ruin Underground",
+      "isVanilla": false
+    },
+    {
       "id": "supplementaries:galleon",
       "displayName": "Galleon",
       "isVanilla": false
@@ -2969,6 +3044,27 @@
         "trek:village/snowy",
         "trek:village/swamp_vanilla",
         "trek:village/taiga"
+      ]
+    },
+    {
+      "tagId": "structory:all_structory_structures",
+      "displayName": "#All Structory Structures",
+      "structureIds": [
+        "structory:abandoned_camp",
+        "structory:abandoned_chapel",
+        "structory:boat",
+        "structory:dense_forest_ruin",
+        "structory:firetower",
+        "structory:graveyard",
+        "structory:jungle_ruin",
+        "structory:northern_ruin",
+        "structory:old_manor",
+        "structory:outcast_villager_desert",
+        "structory:outcast_villager_grassy",
+        "structory:ruin_grassy",
+        "structory:swamp_ruin",
+        "structory:taiga_ruin_surface",
+        "structory:taiga_ruin_underground"
       ]
     },
     {

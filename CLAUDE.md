@@ -81,7 +81,11 @@ A structure can be in up to four places. Keep them in step when adding or removi
 
 | File | Setting |
 |---|---|
-| `config/fml.toml` | `maxThreads = 1` (default -1). Loads mods one at a time, because of a race in Moonlight (`BlockSetInternalImpl.getOrAddQueue`) that crashed 2 of 8 launches on 2026-12-24. Moonlight 3.9.9 still has that code, but the race needs several mods registering Every Compat modules at once, and Every Compat was removed on 2026-12-26. Keep the limit if Every Compat ever comes back |
+| `config/fml.toml` | `maxThreads = -1` (the default), on trial since 2026-12-27. It was 1 because of a race in Moonlight (`BlockSetInternalImpl.getOrAddQueue`) that crashed 2 of 8 launches on 2026-12-24. Moonlight 3.9.9 still has that code, but the race needs several mods registering Every Compat modules at once, and Every Compat was removed on 2026-12-26. Set it back to 1 if a crash names `getOrAddQueue` or if Every Compat comes back |
+| `config/epicfight-common.toml` | `initialMode = 0`: players start in vanilla mode and opt in with the "Toggle EpicFight/Vanilla Mode" key (Delete). Keep `canSwitchPlayerMode = true`. Mobs keep Epic Fight's animations and attacks for everyone, by the user's choice |
+| `config/create_connected-common.toml` | `copycats = false` under `[feature_categories]`, which overrides the individual copycat toggles |
+| `config/resourcepackoverrides.json` | Locks the resource pack order (see Resource packs) |
+| `config/BBEConfig.json` | `optimize.sign` = `false`. Better Block Entities bakes signs into the terrain while Amendments draws its own swinging hanging signs, so with it on a static copy stays behind the moving one |
 | `config/supplementaries-common.toml` | Cages and jars accept all mobs, including babies |
 | `config/improvedmobs/` | No stealing, no difficulty scaling or its display, endermen and zombified piglins stay neutral |
 | `config/item_obliterator.json5` | Removes the watering can and the infinite foods |
@@ -91,6 +95,16 @@ A structure can be in up to four places. Keep them in step when adding or removi
 | `config/via_romana.json` | `"visualworkbench:"` in `block_string_blacklist`. Without it, creating a world crashes with "Target block tags ... not empty" |
 
 `config/alexscaves_biome_generation/*.json` has adjusted continentalness ranges: the five land cave biomes start at 0.05 (defaults 0.4 to 0.6), and `abyssal_chasm` is moved to -0.38 to -0.25 (default -0.95 to -0.65). This accounts for Tectonic's world height and deep oceans: with the default values practically no Alex's Caves biomes could spawn. Keep these values while Tectonic is installed. They are needed as well as `caves_bridge`.
+
+## Resource packs
+
+`config/resourcepackoverrides.json` enables the 18 packs and locks their order. When a pack is added, removed or its file is renamed, change it in both `default_packs` and the `locked` group.
+
+`resourcepacks/Epic Fight Eyes.zip` is our own pack. Keep it above Fresh Animations and Fresh Moves.
+
+- Fresh Animations paints faces without eyes and adds the eyes as moving model parts. Epic Fight draws its own models for the mobs it patches, so their eyes went missing. The pack paints the eyes back onto those textures. Hoglin and zoglin are left out on purpose.
+- The textures are **generated copies** of Fresh Animations' own. Rebuild them if an update changes those.
+- It also holds the village map icon `road_tiers:item/villager_face`, used by `config/road_map_icons.json`. Without the pack, villages show a missing texture on the map.
 
 ## Server deployment
 
@@ -105,8 +119,10 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 - **Do not update the Kaleidoscope mods one at a time.** Cookery 1.7.0, End 1.1.4, Lib 1.4.0 and Compat 2.9.7-Patch.2 are held back as a set. End 1.1.5 loads after Cookery, and Cookery 1.8.0 then crashes on `kaleidoscope_end:dragon_egg_shell`. Compat 2.9.7 also crashes with Cookery 1.8.0; Compat 2.10.0 fixes that part. Wait for an End version newer than 1.1.5, then update all four together. An `fml.toml` dependency override does not help: it creates a dependency cycle.
 - Modrinth's "the updated filename belongs to another content item" comes from a leftover record of a file that used to be in the profile.
 - Weather2 2.8.7 logs hundreds of `CoroUtilColor.getColors` errors, because CoroUtil 1.3.8 lacks that method. Client-side only; leaf particles are lost. Not fixed.
-- Kaleidoscope Texture Expansion 2.8.0 has nine malformed recipes. Harmless.
 - Loot table errors at startup (mostly `dndecor`) and recipe errors for absent mods are harmless.
+- Distant Horizons logs "Failed to create cached rough sampler" once per launch, because C2ME's density function compiler rejects its cache. The rough pass over new distant terrain is slower; nothing else is affected. Setting `useDensityFunctionCompiler` to `false` in `config/c2me.toml` should avoid it, but gives up C2ME's speed-up for normal chunks. Left alone on purpose.
+- Celestisynth 1.3.9's `WintereisSpikesFeature` searches downwards for ground with no lower limit. Distant Horizons stops it at a million blocks and logs "Feature placement", which is harmless. In normal chunks bedrock should stop it. If the game hangs while generating cold biomes, suspect this first.
+- RoadWeaver logs `计算待生成路径指纹失败` because a terrain formula cannot be encoded. Only the precomputed route of unbuilt roads is not saved, and it is worked out again when needed. Finished roads and the list of planned roads are saved. Left alone on purpose.
 
 ## Reading crashes
 
@@ -131,6 +147,7 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 | `172488556004\scratchpad\tiers\t\` | Client checks: applies the mixins to the real RoadWeaver classes without starting the game. Main class `ht.Main`, classpath `cp4.txt` plus Cloth Config, needs `-Dstate=<172488556004 scratchpad>\state.json`. 151 checks passed at 1.9.1. It does not cover `VillageSignMixin` |
 | `646203325928\scratchpad\full\` | Dedicated server copy of the pack without client-only mods. Its `mods`, `config` and `datapacks` are copies: sync them before testing |
 | `646203325928\scratchpad\sv\run.sh` | Starts that server on a **new world each time**, runs a survey and stops by itself. Output is `full\run.txt`; look for `Done (` and `SURVEY`. Create empty files `full\nameonly` and `full\colour` first for the short sign survey (about 3 to 5 minutes) |
+| `180466342642\scratchpad\` | Build files for `Epic Fight Eyes.zip`: `pack/` is its contents, `js/build.js` generates the eye textures. Run `js/icon.js` after it, since `build.js` does not make the map icon |
 
 - `full\mods\survey.jar` is a test-only mod. Never copy it into the pack.
 - If the setup is gone, any dedicated NeoForge server with the pack's mods, after `serverify.sh`, does the same job. Partial mod sets have given wrong results for both loot and structure prediction.
@@ -147,6 +164,7 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 - **Alex's Caves** replaces about 15% of suspicious sand and gravel finds with a cave tablet, on top of the archaeology tables.
 - **Relics** rolls once per chest against a chance built into the mod (33%), so `relic_rarity` scales that roll instead of changing its config.
 - **Dependency overrides** in `fml.toml`: `-mod` only relaxes the version requirement. It does not remove load ordering.
+- **Epic Fight's `initialMode`** applies only when a player first joins a world, and each world stores its own copy of the setting. The 7 worlds that existed on 2026-12-27 need `/gamerule initialMode 0`, and players who already joined them must switch themselves.
 
 ## Not yet confirmed in the real game
 
@@ -156,6 +174,9 @@ Tested by script or config check only, so look here first if something seems off
 - The Road Tiers settings tab added in 1.9.0. The game starts and loads a world with 1.9.0, but nobody has reported seeing the tab.
 - Food removal, trim effects, Improved Mobs changes, and the final artifact and relic rarity.
 - Signs at `minecraft:mansion`, `structory:dense_forest_ruin` and the ten small stops added last.
+- Epic Fight starting in vanilla mode, and copycats being off.
+- The village map icon with eyes. The eyes on the mobs themselves are confirmed.
+- `maxThreads = -1`: one clean launch so far. About 10 would be convincing.
 
 ## Leftovers
 

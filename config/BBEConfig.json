@@ -18,7 +18,7 @@
     },
     {
       "option": "optimize.sign",
-      "value": true
+      "value": false
     },
     {
       "option": "optimize.decoratedpot",
@@ -69,8 +69,8 @@
       "value": 1
     },
     {
-      "option": "misc.christmas_chest",
-      "value": false
+      "option": "misc.christmas_chest_mode",
+      "value": 0
     },
     {
       "option": "misc.sign_text_distance",

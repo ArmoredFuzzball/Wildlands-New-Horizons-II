@@ -216,3 +216,11 @@
 	# Default: 0.6
 	# Range: 0.0 ~ 2.0
 	roastedChickenSaturation = 0.6
+	#Hunger points restored by Mozzarella. 2 points = 1 drumstick.
+	# Default: 3
+	# Range: 0 ~ 20
+	mozzarellaNutrition = 3
+	#Saturation given by Mozzarella, multiplied with its hunger points.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	mozzarellaSaturation = 0.4

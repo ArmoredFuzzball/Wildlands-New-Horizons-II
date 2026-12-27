@@ -35,7 +35,7 @@
 
 #Sprinklers and the timber well.
 [Water]
-	#Radius in blocks that a water sprinkler keeps watered.
+	#Radius in blocks that a water sprinkler keeps watered. High pressure reaches 1.5 times as far, up to 16 blocks.
 	# Default: 8
 	# Range: 1 ~ 16
 	waterSprinklerRange = 8
@@ -136,6 +136,8 @@
 	showScarecrowInfo = true
 	#Info tooltips only show while wearing Dungarees.
 	needDungarees = false
+	#Shows an info tooltip when looking at food on the stove.
+	showStoveInfo = true
 
 #Fine-tuning of the food effects.
 [Effects]

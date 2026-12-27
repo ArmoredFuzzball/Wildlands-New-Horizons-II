@@ -1,0 +1,28 @@
+{
+  "_help": "Roads between two 'major' stops are paved, directly or through one minor stop. Every other road is a natural path without lights. Entries can be structure IDs, #tags, or wildcards ending in :* or /*. 'never_major' wins over 'major'. 'lamp_chance' is the share of paved roads that get lampposts, from 0 to 1. Set 'pave_through_minor_stops' to false to pave only direct major-to-major roads. 'hide_undiscovered' shows a stop on the map as Undiscovered Location until you have been within 'discover_distance' blocks of it. Restart the game after editing.",
+  "lamp_chance": 0.5,
+  "pave_through_minor_stops": true,
+  "hide_undiscovered": true,
+  "discover_distance": 64,
+  "major": [
+    "#minecraft:village",
+    "nova_structures:village_birch",
+    "nova_structures:village_jungle",
+    "nova_structures:village_swamp",
+    "ribbits:ribbit_village",
+    "terralith:fortified_village",
+    "terralith:fortified_desert_village",
+    "explorify:dark_forest_settlement",
+    "trek:overworld/rare/castle",
+    "trek:overworld/rare/villager_castle",
+    "trek:overworld/rare/villager_fortress",
+    "trek:overworld/rare/wooden_manor",
+    "trek:overworld/rare/pillager_mansion",
+    "minecraft:mansion",
+    "nova_structures:illager_manor",
+    "terralith:mage_complex"
+  ],
+  "never_major": [
+    "towns_and_towers:exclusives/village_wandering_trader_camp"
+  ]
+}

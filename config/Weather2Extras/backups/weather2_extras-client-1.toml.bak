@@ -1,0 +1,16 @@
+#Draw shelf clouds, supercells and thunderheads. Turn off if they slow your game down.
+stormClouds = true
+#Lightning lights up storm clouds from inside, best seen at night. Also off when the game's own Hide Lightning Flashes is on.
+cloudFlicker = true
+#This add-on's own thunder, rain, wind, tornado and siren sounds. Off = the sounds of Weather2 and the game.
+#How loud they are follows the game's Weather slider.
+stormSounds = true
+#Rain and hail sound different on glass, metal, water, leaves, wool, lava and amethyst, and play note blocks and bells.
+#Turn this off if you use another mod that does the same, such as Cool Rain. Needs stormSounds.
+rainOnBlocks = true
+#TVs and weather radios play real Emergency Alert System tones for warnings. Turn this off for plain beeps when you stream or upload video:
+#in the US those tones may not be broadcast outside of a real emergency.
+easTones = true
+#Branching lightning, lightning between clouds, and the colors that lightning has in rain, snow and dust. Off = the usual bolts.
+#With the game's own Hide Lightning Flashes on, bolts light up once and fade, without flickering.
+realisticLightning = true

@@ -1,0 +1,63 @@
+[fronts]
+	#Moving pressure systems and fronts in the overworld. Off = plain Weather2 weather.
+	enabled = true
+	#Storms form along fronts instead of at random. This does not make more storms: the rate still comes from
+	#Server_Storm_Deadly_TimeBetweenInTicks in Weather2/Storm.toml. Tornado chances also stay in Storm.toml.
+	frontsControlStorms = true
+	#How fast new pressure systems move. 1 = a new low roughly every 25 to 30 minutes.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	speed = 1.0
+
+[stations]
+	#How many separate areas around weather stations keep having weather while nobody is near.
+	#Stations within 2500 blocks of each other share one. Beyond this many, a station waits until a player comes by.
+	# Default: 12
+	# Range: 0 ~ 64
+	areas = 12
+
+[tornadoDamage]
+	#Grass, plants and trees grow back after a tornado. Player builds never do.
+	landHeals = true
+	#How long it takes until everything is back, in minutes of play.
+	# Default: 60
+	# Range: 1 ~ 10000
+	healMinutes = 60
+	#How far a storm anchor protects in each direction, in blocks.
+	# Default: 32
+	# Range: 4 ~ 256
+	anchorReach = 32
+
+[winter]
+	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
+	#storm budget as thunderstorms, so this does not make more storms. Also replaces Weather2's own random snowstorms.
+	enabled = true
+	#Being outside in a blizzard slowly frosts you over and slows you down. Leather armor, a fire or a roof prevents it.
+	blizzardsChill = true
+	#Ground with ice on it after an ice storm is slippery, unless you sneak.
+	iceIsSlippery = true
+
+[fog]
+	#Fog on some mornings. It is thickest low down and thins out higher up.
+	enabled = true
+
+[heatWaves]
+	#Now and then hot, dry, quiet weather settles in for one or two days.
+	enabled = true
+	#Standing in the midday sun during a heat wave makes you hungry a bit faster.
+	makesHungry = true
+	#Crops in the open grow more slowly during a heat wave, and farmland far from water dries out.
+	slowsCrops = true
+
+[seasons]
+	#Spring, summer, fall and winter. They change the temperature, when storms and tornadoes are most likely, and how the
+	#land looks. Over a whole year there are as many storms and tornadoes as without them.
+	enabled = true
+	#How many in-game days each season lasts. Time only passes while somebody is playing.
+	# Default: 10
+	# Range: 1 ~ 1000
+	daysPerSeason = 10
+	#In winter, places that normally get rain turn white and their lakes and rivers freeze. It all melts in spring.
+	winterOnTheGround = true
+	#About one hurricane a year, in late summer or fall.
+	hurricanes = true

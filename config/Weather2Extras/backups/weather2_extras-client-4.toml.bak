@@ -1,0 +1,2 @@
+#Draw shelf clouds, supercells and thunderheads. Turn off if they slow your game down.
+stormClouds = true

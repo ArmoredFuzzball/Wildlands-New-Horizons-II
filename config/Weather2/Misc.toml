@@ -43,11 +43,11 @@
 	#Minimum percent of cloud coverage, supports negative for extended cloudless sky coverage
 	# Default: 0.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	Cloud_Coverage_Min_Percent = 0.0
+	Cloud_Coverage_Min_Percent = 50.0
 	#Maximum percent of cloud coverage, supports over 100% for extended full cloud sky coverage
 	# Default: 100.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	Cloud_Coverage_Max_Percent = 100.0
+	Cloud_Coverage_Max_Percent = 125.0
 	#-
 	# Default: 256.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308

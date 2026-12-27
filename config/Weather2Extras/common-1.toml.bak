@@ -1,0 +1,160 @@
+[fronts]
+	#Moving pressure systems and fronts in the overworld. Off = plain Weather2 weather.
+	enabled = true
+	#Storms form along fronts instead of at random. How often comes from Server_Storm_Deadly_TimeBetweenInTicks
+	#in Weather2/Storm.toml and from stormsPerRegion below. Tornado chances also stay in Storm.toml.
+	frontsControlStorms = true
+	#How fast new pressure systems move. 1 = a new low roughly every 25 to 30 minutes.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	speed = 1.0
+	#Storms form anywhere in a region about 4000 blocks across around players, and most of them miss. This is how many times
+	#as many there are in it as Weather2 would send at a single place. Players far apart each have a region of their own.
+	# Default: 2.0
+	# Range: 0.25 ~ 12.0
+	stormsPerRegion = 2.0
+
+[stations]
+	#How many separate areas around weather stations keep having weather while nobody is near.
+	#Stations within 2500 blocks of each other share one. Beyond this many, a station waits until a player comes by.
+	# Default: 12
+	# Range: 0 ~ 64
+	areas = 12
+
+[tornadoDamage]
+	#Grass, plants and trees grow back after a tornado or a hurricane. Player builds never do.
+	landHeals = true
+	#How far a storm anchor protects in each direction, in blocks.
+	# Default: 32
+	# Range: 4 ~ 256
+	anchorReach = 32
+	#An F4 also breaks brick, cobblestone, sandstone and stone slabs and stairs, and an F5 also stone brick, worked stone, concrete and copper.
+	#Chests, machines, reactors, obsidian, solid metal, reinforced blocks and everything near a Storm Anchor always stay.
+	violentOnesBreakStone = true
+	#An F4 strips the turf off the ground, and an F5 digs it up a block or two deep. It comes back like the plants do.
+	violentOnesScourTheGround = true
+	#The most of those blocks they may break in one tick (there are 20 in a second). Lower this if an F5 slows the server down.
+	# Default: 90
+	# Range: 1 ~ 1000
+	mostBlocksPerTick = 90
+	#How long it takes until everything is back, in hours of play. A tree that is completely gone comes back as a sapling.
+	# Default: 8.0
+	# Range: 0.02 ~ 1000.0
+	recoverHours = 8.0
+
+[winter]
+	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
+	#storm budget as thunderstorms, so this does not make more storms. Also replaces Weather2's own random snowstorms.
+	enabled = true
+	#Being outside in a blizzard slowly frosts you over and slows you down. A campfire or another fire close by, a roof or leather armor prevents it.
+	blizzardsChill = true
+	#Ground with ice on it after an ice storm is slippery, unless you sneak.
+	iceIsSlippery = true
+	#Whoever is frosted over completely in a blizzard gets hurt by the cold until they warm up.
+	blizzardColdHurts = true
+
+[fog]
+	#Fog on some mornings. It is thickest low down and thins out higher up.
+	enabled = true
+
+[heatWaves]
+	#Now and then hot, dry, quiet weather settles in for one or two days.
+	enabled = true
+	#Standing in the midday sun during a heat wave makes you hungry a bit faster.
+	makesHungry = true
+	#Crops in the open grow more slowly during a heat wave, and farmland far from water dries out.
+	slowsCrops = true
+
+[seasons]
+	#Spring, summer, fall and winter. They change the temperature, when storms and tornadoes are most likely, and how the
+	#land looks. Over a whole year there are as many storms and tornadoes as without them.
+	enabled = true
+	#How many in-game days each season lasts. Time only passes while somebody is playing.
+	# Default: 10
+	# Range: 1 ~ 1000
+	daysPerSeason = 10
+	#In winter, lakes and rivers freeze in places that normally get rain, and snow that winter weather has left there stays. It all melts in spring.
+	winterOnTheGround = true
+	#About one hurricane a year, in late summer or fall.
+	hurricanes = true
+
+[hail]
+	#Hail stays on the ground in white patches for a few minutes. It never changes the blocks it lies on.
+	staysOnGround = true
+	#Hail of an inch or more hurts whoever is out in it. Anything overhead keeps it off, armor and helmets help.
+	bigHailHurts = true
+	#How much it hurts. 1 = about half a heart for an inch, and three and a half for the very biggest.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damage = 1.0
+	#Whether hail can kill animals, pets and villagers, or only hurt them.
+	killsAnimals = false
+	#Hail of an inch and a half or more breaks glass and windows in the open. Reinforced glass and everything near a Storm Anchor is safe.
+	bigHailBreaksGlass = true
+
+[hurricaneDamage]
+	#Hurricanes break things, from leaves in a tropical storm to wooden houses in a Category 5. Stone, brick, metal, storage and
+	#everything near a storm anchor is safe. Nature grows back, builds do not.
+	hurricanesBreakBlocks = true
+	#The most blocks they may break in one tick (there are 20 in a second). Lower this if a hurricane slows the server down.
+	# Default: 24
+	# Range: 1 ~ 400
+	mostBlocksPerTick = 24
+	#Hurricane wind pushes players, animals, monsters and items around, lifts them in a Category 4 and throws them in a Category 5.
+	#Behind walls and under a roof they are safe.
+	hurricanesThrow = true
+
+[flyingDebris]
+	#Hurricanes and tornadoes throw branches, boards and rubble at everybody who is outside close by. Walls and shields stop them.
+	debrisHurts = true
+	#How much it hurts. 1 = one to six hit points for each piece without armor, out of 20, and up to three a second from what is too small to dodge.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damage = 1.0
+	#Also at animals, pets, monsters and villagers. A Storm Anchor only protects blocks.
+	debrisHurtsMobs = true
+
+[tornadoWind]
+	#Tornadoes blow players towards them, whirl them round the funnel and throw them out again. Under a roof and behind walls they are safe.
+	#Off = Weather2's own way of pulling players in.
+	tornadoesThrowPlayers = true
+
+[lightning]
+	#Lightning that hits the ground usually sets it on fire. Rain puts it out after a while. Lightning rods and storm anchors prevent it, and so does the game rule doFireTick.
+	lightningStartsFires = true
+
+[sirens]
+	#How long a storm siren runs after somebody sounds it from a weather computer, in minutes. It can be stopped earlier.
+	# Default: 3
+	# Range: 1 ~ 60
+	minutes = 3
+	#How likely a storm siren is to malfunction when it goes off, in percent. It then wails out of tune until it stops, and is fine the next time.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	malfunctionPercent = 4.0
+
+[sandstorms]
+	#Walls of dust that cross deserts and badlands. They take the place of Weather2's own sandstorms.
+	enabled = true
+	#How often one comes past, roughly, in minutes that somebody spends in or near a desert. Others miss by a good way.
+	# Default: 90
+	# Range: 5 ~ 10000
+	everyMinutes = 90
+	#Blowing sand slowly hurts players who are caught in the open, but never kills them. Walls, roofs and water help, and a helmet halves it.
+	sandHurts = true
+	#Sand piles up against walls. It blows away again after a while.
+	sandPilesUp = true
+	#How many minutes sand that has piled up stays.
+	# Default: 30
+	# Range: 1 ~ 10000
+	sandPilesStayMinutes = 30
+
+[radarDomes]
+	#Radome Panels slowly oxidize, which shortens the range of radars that use the dome. A Scrub Brush and Hydrophobic Coating undo it.
+	panelsOxidize = true
+
+[stormBattery]
+	#How much Forge Energy one lightning strike puts into a Storm Battery, which holds 1,000,000.
+	# Default: 500000
+	# Range: 1000 ~ 8000000
+	energyPerStrike = 500000

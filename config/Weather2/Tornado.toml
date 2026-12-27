@@ -35,7 +35,7 @@
 	# Range: > -2147483648
 	Storm_Tornado_maxBlocksGrabbedPerTick = 5
 	#Make tornados initial heading aimed towards closest player
-	Storm_Tornado_aimAtPlayerOnSpawn = true
+	Storm_Tornado_aimAtPlayerOnSpawn = false
 	#Accuracy of tornado aimed at player
 	# Default: 5
 	# Range: > -2147483648

@@ -35,7 +35,7 @@
 	#-
 	# Default: 3
 	# Range: > -2147483648
-	Storm_Rain_WaterSpendRate = 3
+	Storm_Rain_WaterSpendRate = 1
 	#-
 	# Default: 15
 	# Range: > -2147483648
@@ -43,7 +43,7 @@
 	#-
 	# Default: 100
 	# Range: > -2147483648
-	Storm_Rain_WaterBuildUpOddsTo1FromNothing = 100
+	Storm_Rain_WaterBuildUpOddsTo1FromNothing = 20
 	#-
 	# Default: 30
 	# Range: > -2147483648
@@ -63,15 +63,15 @@
 	#-
 	# Default: 90
 	# Range: > -2147483648
-	Storm_PercentChanceOf_HighWind = 90
+	Storm_PercentChanceOf_HighWind = 74
 	#-
 	# Default: 80
 	# Range: > -2147483648
-	Storm_PercentChanceOf_Hail = 80
+	Storm_PercentChanceOf_Hail = 49
 	#-
 	# Default: 70
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F0_Tornado = 70
+	Storm_PercentChanceOf_F0_Tornado = 24
 	#-
 	# Default: 70
 	# Range: > -2147483648
@@ -79,7 +79,7 @@
 	#-
 	# Default: 50
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F1_Tornado = 50
+	Storm_PercentChanceOf_F1_Tornado = 15
 	#-
 	# Default: 50
 	# Range: > -2147483648
@@ -87,7 +87,7 @@
 	#-
 	# Default: 40
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F2_Tornado = 40
+	Storm_PercentChanceOf_F2_Tornado = 9
 	#-
 	# Default: 40
 	# Range: > -2147483648
@@ -95,7 +95,7 @@
 	#-
 	# Default: 30
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F3_Tornado = 30
+	Storm_PercentChanceOf_F3_Tornado = 5
 	#-
 	# Default: 30
 	# Range: > -2147483648
@@ -103,7 +103,7 @@
 	#-
 	# Default: 20
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F4_Tornado = 20
+	Storm_PercentChanceOf_F4_Tornado = 3
 	#-
 	# Default: 20
 	# Range: > -2147483648
@@ -111,7 +111,7 @@
 	#-
 	# Default: 10
 	# Range: > -2147483648
-	Storm_PercentChanceOf_F5_Tornado = 10
+	Storm_PercentChanceOf_F5_Tornado = 1
 	#Also known as full blown hurricane
 	# Default: 10
 	# Range: > -2147483648
@@ -137,7 +137,7 @@
 	#Used if Server_Storm_Deadly_UseGlobalRate is on, replaces use of Player_Storm_Deadly_TimeBetweenInTicks
 	# Default: 72000
 	# Range: > -2147483648
-	Server_Storm_Deadly_TimeBetweenInTicks = 72000
+	Server_Storm_Deadly_TimeBetweenInTicks = 18000
 	#For areas without the right mix of hot and cold biomes
 	# Default: 1200
 	# Range: > -2147483648
@@ -189,7 +189,7 @@
 	#-
 	# Default: 150
 	# Range: > -2147483648
-	Storm_Rain_OddsTo1 = 150
+	Storm_Rain_OddsTo1 = 30
 	#How often in ticks, a rainstorm updates its list of entities under the rainstorm to extinguish. Extinguishes entities under rainclouds when globalOvercast is off. Set to 0 or less to disable
 	# Default: 200
 	# Range: > -2147483648

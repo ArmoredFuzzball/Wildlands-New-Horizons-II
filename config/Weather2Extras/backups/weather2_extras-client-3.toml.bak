@@ -1,0 +1,4 @@
+#Draw shelf clouds, supercells and thunderheads. Turn off if they slow your game down.
+stormClouds = true
+#Lightning lights up storm clouds from inside, best seen at night. Also off when the game's own Hide Lightning Flashes is on.
+cloudFlicker = true

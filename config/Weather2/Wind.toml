@@ -19,7 +19,7 @@
 	#-
 	# Default: 4000
 	# Range: > -2147483648
-	lowWindOddsTo1 = 4000
+	lowWindOddsTo1 = 6000
 	#-
 	# Default: 2400
 	# Range: > -2147483648
@@ -31,7 +31,7 @@
 	#-
 	# Default: 8000
 	# Range: > -2147483648
-	highWindOddsTo1 = 8000
+	highWindOddsTo1 = 6000
 	#-
 	# Default: 1.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308

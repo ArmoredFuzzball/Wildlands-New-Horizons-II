@@ -1,0 +1,51 @@
+{
+  "schema_version": "2",
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "vanilla",
+    "fabric",
+    "mod_resources",
+    "continuity:default",
+    "mod/meadow:resourcepacks/connectedtexturesupport",
+    "file/Os' Colorful Grasses (Tall).zip",
+    "file/Enchantment Outlines.zip",
+    "file/Better-Leaves-9.6.zip",
+    "mod/meadow:resourcepacks/betterleaves",
+    "vinery:bushy_leaves",
+    "file/Simple Grass Flowers v2.0.0.zip",
+    "file/enchant icons 1.21 v1.3.zip",
+    "moonlight:merged_pack",
+    "generated/fragmentum_layer",
+    "file/FreshAnimations_v1.11.3_1.20+.zip",
+    "file/FA+All_Extensions-v1.10.3.zip",
+    "file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+    "file/Epic Fight Eyes.zip"
+  ],
+  "pack_overrides": {
+    "locked": [
+      "vanilla",
+      "fabric",
+      "mod_resources",
+      "continuity:default",
+      "mod/meadow:resourcepacks/connectedtexturesupport",
+      "file/Os' Colorful Grasses (Tall).zip",
+      "file/Enchantment Outlines.zip",
+      "file/Better-Leaves-9.6.zip",
+      "mod/meadow:resourcepacks/betterleaves",
+      "vinery:bushy_leaves",
+      "file/Simple Grass Flowers v2.0.0.zip",
+      "file/enchant icons 1.21 v1.3.zip",
+      "moonlight:merged_pack",
+      "generated/fragmentum_layer",
+      "file/FreshAnimations_v1.11.3_1.20+.zip",
+      "file/FA+All_Extensions-v1.10.3.zip",
+      "file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+      "file/Epic Fight Eyes.zip"
+    ],
+    "$$locked": {
+      "default_position": "BOTTOM",
+      "fixed_position": true,
+      "required": true
+    }
+  }
+}

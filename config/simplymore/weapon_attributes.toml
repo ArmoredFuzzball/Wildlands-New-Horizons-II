@@ -34,8 +34,8 @@ deerhorns_attack_speed = -1.9
 
 [uniqueWeaponsDamage]
 greatslither_damage_modifier = 5
-moltenflare_damage_modifier = 7
-grandfrost_damage_modifier = 8
+moltenflare_damage_modifier = 10
+grandfrost_damage_modifier = 11
 glimmerstep_damage_modifier = 3
 thebloodharvester_damage_modifier = 2
 jesterpenetrate_damage_modifier = 0

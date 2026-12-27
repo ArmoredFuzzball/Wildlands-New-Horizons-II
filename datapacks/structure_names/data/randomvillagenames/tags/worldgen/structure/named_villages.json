@@ -1,0 +1,769 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "cataclysm:abandoned_village",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_occupied_village",
+   "required": false
+  },
+  {
+   "id": "explorify:dark_forest_settlement",
+   "required": false
+  },
+  {
+   "id": "explorify:farmstead",
+   "required": false
+  },
+  {
+   "id": "nova_structures:ruin_town",
+   "required": false
+  },
+  {
+   "id": "nova_structures:village_birch",
+   "required": false
+  },
+  {
+   "id": "nova_structures:village_jungle",
+   "required": false
+  },
+  {
+   "id": "nova_structures:village_swamp",
+   "required": false
+  },
+  {
+   "id": "ribbits:ribbit_village",
+   "required": false
+  },
+  {
+   "id": "terralith:fortified_desert_village",
+   "required": false
+  },
+  {
+   "id": "terralith:fortified_village",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_classic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_iberian",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_mediterranean",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_nilotic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_rustic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_swedish",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_tudor",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/village_wandering_trader_camp",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_badlands",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_beach",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_birch_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_flower_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_grove",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_meadow",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_old_growth_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_savanna_plateau",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_slopes",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_swamp",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_wooded_badlands",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/igloo_village",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/castle",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/villager_castle",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/villager_fortress",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/villager_island",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/wooden_manor",
+   "required": false
+  },
+  {
+   "id": "trek:village/cherry",
+   "required": false
+  },
+  {
+   "id": "trek:village/desert",
+   "required": false
+  },
+  {
+   "id": "trek:village/plains",
+   "required": false
+  },
+  {
+   "id": "trek:village/savanna",
+   "required": false
+  },
+  {
+   "id": "trek:village/snowy",
+   "required": false
+  },
+  {
+   "id": "trek:village/swamp_vanilla",
+   "required": false
+  },
+  {
+   "id": "trek:village/taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost_dark_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost_mangrove",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost_swamp",
+   "required": false
+  },
+  {
+   "id": "nova_structures:badlands_miner_outpost",
+   "required": false
+  },
+  {
+   "id": "nova_structures:stray_fort",
+   "required": false
+  },
+  {
+   "id": "terralith:desert_outpost",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_classic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_iberian",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_mediterranean",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_nilotic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_oriental",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_rustic",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_swedish",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:exclusives/pillager_outpost_tudor",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_birch_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_desert",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_grove",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_old_growth_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_savanna_plateau",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_snowy_plains",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_snowy_slopes",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_swamp",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_wooded_badlands",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/desert_outpost",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/ice_fort",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/jungle_outpost",
+   "required": false
+  },
+  {
+   "id": "nova_structures:illager_manor",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/abandoned_castle_pillager",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/pillager_mansion",
+   "required": false
+  },
+  {
+   "id": "betterarcheology:mesa_ruins",
+   "required": false
+  },
+  {
+   "id": "betterarcheology:mott",
+   "required": false
+  },
+  {
+   "id": "betterarcheology:stonehenge_grassy",
+   "required": false
+  },
+  {
+   "id": "betterarcheology:temple_jungle",
+   "required": false
+  },
+  {
+   "id": "betterdeserttemples:desert_temple",
+   "required": false
+  },
+  {
+   "id": "betterjungletemples:jungle_temple",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:dark_tower_forest",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:dark_tower_plain",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:dark_tower_taiga",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_spire",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:cursed_pyramid",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_site",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:frosted_prison",
+   "required": false
+  },
+  {
+   "id": "nova_structures:desert_ruins",
+   "required": false
+  },
+  {
+   "id": "nova_structures:jungle_ruins",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_big_remnant",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_big_remnant_2",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_big_remnant_3",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_birch_graveyard",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_graveyard",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_school_remnant",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_taiga_castle",
+   "required": false
+  },
+  {
+   "id": "structory:graveyard",
+   "required": false
+  },
+  {
+   "id": "structory:northern_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:old_manor",
+   "required": false
+  },
+  {
+   "id": "structory:ruin_grassy",
+   "required": false
+  },
+  {
+   "id": "structory:swamp_ruin",
+   "required": false
+  },
+  {
+   "id": "terralith:mage_complex",
+   "required": false
+  },
+  {
+   "id": "terralith:mage_tower",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/haunted_house",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/ruine_cabane",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/square_tower",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/stonehedge",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/tower_of_ice",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/maya",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/rare/pyramide_of_anubis",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_spruce",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_acacia",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_snowy",
+   "required": false
+  },
+  {
+   "id": "nova_structures:lone_citadel",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_swamp",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_desert",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_mangrove",
+   "required": false
+  },
+  {
+   "id": "nova_structures:toxic_lair",
+   "required": false
+  },
+  {
+   "id": "nova_structures:witch_villa",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_dark_oak",
+   "required": false
+  },
+  {
+   "id": "explorify:tavern",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_jungle",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_oak",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_birch",
+   "required": false
+  },
+  {
+   "id": "nova_structures:tavern_cherry",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_badlands",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_beach",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_flower_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_meadow",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_savanna",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_snowy_beach",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:pillager_outpost_snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "nova_structures:remnant_classic_village",
+   "required": false
+  },
+  {
+   "id": "explorify:badlands_pyramid",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_savanna",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:observation_tower_forest",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_dark_oak",
+   "required": false
+  },
+  {
+   "id": "nova_structures:shrine_tower",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/tour",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/ruine_tour",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_swamp",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/mangrove_watchtower",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_birch",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/tour_desert",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/savanna",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_jungle",
+   "required": false
+  },
+  {
+   "id": "structory:firetower",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:observation_tower_plains",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_mangrove",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_cherry",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_taiga",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/taiga",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/witch_tower",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/plains",
+   "required": false
+  },
+  {
+   "id": "trek:overworld/medium/tower",
+   "required": false
+  },
+  {
+   "id": "nova_structures:firewatch_tower_forest",
+   "required": false
+  },
+  {
+   "id": "structory:outcast_villager_grassy",
+   "required": false
+  },
+  {
+   "id": "structory:outcast_villager_desert",
+   "required": false
+  },
+  {
+   "id": "structory:jungle_ruin",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_plains",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_savanna",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_taiga",
+   "required": false
+  },
+  {
+   "id": "nova_structures:illager_camp",
+   "required": false
+  },
+  {
+   "id": "structory:abandoned_chapel",
+   "required": false
+  },
+  {
+   "id": "nova_structures:bunker",
+   "required": false
+  },
+  {
+   "id": "meadow:chapel",
+   "required": false
+  },
+  {
+   "id": "minecraft:mansion",
+   "required": false
+  },
+  {
+   "id": "structory:dense_forest_ruin",
+   "required": false
+  },
+  {
+   "id": "bakery:bakery",
+   "required": false
+  },
+  {
+   "id": "brewery:brewfest_tent",
+   "required": false
+  },
+  {
+   "id": "meadow:chalet",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:farm",
+   "required": false
+  },
+  {
+   "id": "terralith:valley_lodge",
+   "required": false
+  },
+  {
+   "id": "terralith:glacial_hut",
+   "required": false
+  },
+  {
+   "id": "terralith:spire",
+   "required": false
+  },
+  {
+   "id": "structory:taiga_ruin_underground",
+   "required": false
+  },
+  {
+   "id": "nova_structures:creeping_crypt",
+   "required": false
+  }
+ ]
+}

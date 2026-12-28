@@ -49,12 +49,16 @@
 	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
 	#storm budget as thunderstorms, so this does not make more storms. Also replaces Weather2's own random snowstorms.
 	enabled = true
-	#Being outside in a blizzard slowly frosts you over and slows you down. A campfire or another fire close by, a roof or leather armor prevents it.
+	#Being outside in a blizzard or a snow squall frosts you over and slows you down. A campfire or another fire close by, a roof or leather armor prevents it.
 	blizzardsChill = true
 	#Ground with ice on it after an ice storm is slippery, unless you sneak.
 	iceIsSlippery = true
-	#Whoever is frosted over completely in a blizzard gets hurt by the cold until they warm up.
+	#Whoever is frosted over completely gets hurt by the cold until they warm up.
 	blizzardColdHurts = true
+	#How many seconds out in a blizzard or a snow squall it takes until somebody is frosted over completely and the cold starts to hurt.
+	# Default: 20
+	# Range: 5 ~ 600
+	secondsUntilFrozen = 20
 
 [fog]
 	#Fog on some mornings. It is thickest low down and thins out higher up.

@@ -16,3 +16,5 @@ easTones = true
 realisticLightning = true
 #Draw ropes, cones, stovepipes, wedges and multiple-vortex tornadoes with a debris cloud. Off = Weather2's own funnel.
 tornadoShapes = true
+#Sheets of heavy rain fade out softly. Off = as Weather2 draws them.
+softRainSheets = true

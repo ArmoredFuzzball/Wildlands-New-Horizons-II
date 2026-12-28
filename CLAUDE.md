@@ -19,7 +19,7 @@ Minecraft 1.21.1 NeoForge modpack (about 360 mods), run from a Modrinth App prof
 
 The Java sources are inside each jar under `source/`.
 
-### RoadWeaver: Uncharted, `mods/roadweaver_uncharted-2.3.2.jar`
+### RoadWeaver: Uncharted, `mods/roadweaver_uncharted-2.3.4.jar`
 
 Called "Road Tiers" before 2.2.0 (2026-12-28). Only the visible name changed: mod list, settings tab ("Uncharted"), log lines ("[Uncharted]") and jar name. The mod ID `road_tiers`, package `nhfix.roadtiers`, `.cache/road_tiers/` and the saved player data keep the old name on purpose, because renaming them would lose explored maps. Since 2.3.0 our config files are in `config/roadweaver_uncharted/`. They were `config/road_tiers.json` (2.2.1: `config/roadweaver_uncharted.json`) and `config/road_map_icons.json`; the mod moves old files by itself at startup, unless the new one is already there (`ConfigFiles`).
 
@@ -29,13 +29,13 @@ Add-on for RoadWeaver (required), with optional hooks into Areas and Random Vill
 
 - Paves roads between "major" stops, directly or through exactly one minor stop. Other roads are natural paths. Half of paved roads get lamps.
 - Replaces RoadWeaver's structure prediction with Minecraft's own selection logic (`ExactPredictor`), so stops are not missed or misnamed.
-- Draws map icons per structure. Shows undiscovered stops as "Undiscovered Location" until a player has been within 64 blocks. This applies to operators too, unless they turn on "Operators See Whole Map" (`operators_see_all`, off by default). It is a per-client setting on the Uncharted tab of RoadWeaver's settings screen.
+- Draws map icons per structure. Since 2.3.4 the village icon `road_tiers:item/villager_face` is in the jar, and an icon whose texture is missing falls back to RoadWeaver's own instead of a purple-black checkerboard. RoadWeaver's own villager face has no eyes while Fresh Animations is on, so ours stays. Shows undiscovered stops as "Undiscovered Location" until a player has been within 64 blocks. This applies to operators too, unless they turn on "Operators See Whole Map" (`operators_see_all`, off by default). It is a per-client setting on the Uncharted tab of RoadWeaver's settings screen.
 - Labels a map stop with its Areas name on first arrival.
 - Adds the structure type and a colour to new name signs ("Marshgrove Village"), and supports signs above y 256.
 - Puts a "Crossroads" sign where roads lead but the structure failed to generate.
 - Buries a "Spawn" sign below the `roadweaver:spawn_cabin` stop, which is the world spawn. The name is its entry in `structure_types`.
 
-**Personal map** (added in 2.0.0; 2.3.2 installed on 2026-12-28; server and clients should have the same version. `backups/` holds 1.10.0, 2.0.0, 2.1.0 and 2.1.1 as `road_tiers-*.jar`, and 2.2.0 to 2.3.1):
+**Personal map** (added in 2.0.0; 2.3.4 installed on 2026-12-28; server and clients should have the same version. `backups/` holds 1.10.0, 2.0.0, 2.1.0 and 2.1.1 as `road_tiers-*.jar`, and 2.2.0 to 2.3.4):
 
 - Each player's map shows only the background within `map_reveal_distance` (128) blocks of chunks they have been in. A road is shown whole once any part of it is in there, with the stops at its ends. `map_stops_ahead` is how many undiscovered stops in a row are shown: 2, by the user's choice (it was 1 before 2.1.1). `personal_map: false` turns it all off. The keys go in `settings.json`; without them the defaults apply. Each client reads its own copy, so changing it on the server does nothing for players.
 - `Explored` works out the area from the visited chunks the server already stores per player, `PersonalMap` filters the roads and stops and draws the background. This also applies in singleplayer. Coordinate searches no longer bring up stops that are off the map.
@@ -44,7 +44,7 @@ Add-on for RoadWeaver (required), with optional hooks into Areas and Random Vill
 - `operators_see_all` also lifts this limit. Its switch was called "Operators See All Stops" before 2.0.0.
 - It only hides things on the client: the server still sends full images of any area the player has partly explored, and all roads in view. Because only roads in view are sent, `Explored` remembers how many steps ahead each stop is.
 - Copies move to `.cache/road_tiers/explored/`. The first start deletes `.cache/road_tiers/map/`, 1.10.0's copies. The server's own images are never touched.
-- Finished roads carry no stop names, so they are matched to a connection by their ends (within 160 blocks).
+- Finished roads carry no stop names, so they are matched to a connection by their ends (within 160 blocks), or since 2.3.3 through the road they join if RoadWeaver cut them off there.
 - Tested with a small server, two players at once, returning players, and 1.10.0 mixed with 2.0.0 both ways (an old client still sees everything). The user reported on 2026-12-28 that 2.1.1 seems to work in the pack. Not tested: planned but unbuilt roads in a real world (script check only).
 
 **Map background on servers** (added in 1.10.0; the server and clients need the same jar):
@@ -132,7 +132,7 @@ A structure can be in up to four places. Keep them in step when adding or removi
 
 - Fresh Animations paints faces without eyes and adds the eyes as moving model parts. Epic Fight draws its own models for the mobs it patches, so their eyes went missing. The pack paints the eyes back onto those textures. Hoglin and zoglin are left out on purpose.
 - The textures are **generated copies** of Fresh Animations' own. Rebuild them if an update changes those.
-- It also holds the village map icon `road_tiers:item/villager_face`, used by `config/roadweaver_uncharted/map_icons.json`. Without the pack, villages show a missing texture on the map.
+- It also holds a copy of the village map icon, which is not needed since Uncharted 2.3.4 has it in the jar. The pack can be disabled together with Epic Fight.
 
 ## Server deployment
 
@@ -144,7 +144,7 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 
 ## Known issues
 
-- **Do not update the Kaleidoscope mods one at a time.** Cookery 1.7.0, End 1.1.4, Lib 1.4.0 and Compat 2.9.7-Patch.2 are held back as a set. End 1.1.5 loads after Cookery, and Cookery 1.8.0 then crashes on `kaleidoscope_end:dragon_egg_shell`. Compat 2.9.7 also crashes with Cookery 1.8.0; Compat 2.10.0 fixes that part. Wait for an End version newer than 1.1.5, then update all four together. An `fml.toml` dependency override does not help: it creates a dependency cycle.
+- **Do not update the Kaleidoscope mods one at a time.** Since 2026-12-28 the set is Cookery 1.8.0, End 1.1.4, Compat 2.10.0 (beta) and our own copy of Lib 1.4.1, `kaleidoscope_lib-1.4.1-neoforge-mc1.21.1-loadorder.jar`. Its only change: in `neoforge.mods.toml`, the `ordering` of the `kaleidoscope_cookery` dependency is `NONE` instead of `AFTER`. The original Lib 1.4.1 loads after Cookery while End 1.1.4 needs Lib first and loads before Cookery, which is a dependency cycle, so the game does not start. Do not replace it with the original. Compat 2.9.7 and Lib 1.4.0 crash with Cookery 1.8.0. End 1.1.5 loads after Cookery, which then crashes on `kaleidoscope_end:dragon_egg_shell`; it is no longer on Modrinth. Once an End version newer than 1.1.5 works with the original Lib, drop our copy. Tested only as a dedicated server (starts, no new errors), not yet in the client or by cooking. To go back: Cookery 1.7.0, Lib 1.4.0 and Compat 2.9.7-Patch.2 are in `backups/`.
 - **Do not add ServerCore back while C2ME is installed.** ServerCore 1.5.19 with C2ME 0.4.0-alpha.0.124 loses block updates: doors open by half, and crops harvested by one player still show for others. C2ME records changes in loaded but inactive chunks; ServerCore skips those chunks and still clears its send list, so that chunk section stays stuck. C2ME contains a workaround (`notickvd.mixin.servercore`) but does not list it in `c2me-notickvd.mixins.json`, so it never loads. ServerCore has no setting for it. Removed on 2026-12-27, which the user confirmed fixed the server. The alternative is the Java argument `-Dcom.ishland.c2me.notickvd.disable=true`, tested only on a small server without players.
 - Modrinth's "the updated filename belongs to another content item" comes from a leftover record of a file that used to be in the profile.
 - Weather2 2.8.7 logs hundreds of `CoroUtilColor.getColors` errors, because CoroUtil 1.3.8 lacks that method. Client-side only; leaf particles are lost. Not fixed.
@@ -163,8 +163,8 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 The source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\RoadWeaver-Uncharted` since 2026-12-28 (own git repository, not part of this one). Change the mod there, not in the old build folders or the `source/` copy inside the jar. Its README explains the layout.
 
 1. Raise `mod_version` in `gradle.properties`, and update the description in `neoforge.mods.toml` if features changed.
-2. `./gradlew build` makes `build/libs/roadweaver_uncharted-<version>.jar` and runs the 221 checks; a failed check fails the build. The first 2.3.2 build had the same code as the installed jar.
-3. Test on a separate server and client before installing. Remove the old jar when adding the new one, and keep a copy in `backups/`.
+2. `./gradlew build` makes `build/libs/roadweaver_uncharted-<version>.jar` and runs the 242 checks; a failed check fails the build. 2.3.3 matches and draws roads that RoadWeaver cut off where they join another road. That fix is only in the client part.
+3. Run `./gradlew e2e`: it tests with a real server and hidden clients (game closed, 7 GB of memory free). The project's `CLAUDE.md` lists what it covers. Then install: Remove the old jar when adding the new one, and keep a copy in `backups/`.
 
 ## Test setup (temporary files, may be gone)
 
@@ -175,7 +175,7 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 | `172488556004\scratchpad\tiers\` | Old build folder (1.10.0): `src/`, `out/` (jar contents), `cp2.txt` (compile classpath; add Areas, Random Village Names and Cloth Config) |
 | `172488556004\scratchpad\tiers\t\` | Client checks: applies the mixins to the real RoadWeaver classes without starting the game. Main class `ht.Main`, classpath `cp4.txt` plus Cloth Config, needs `-Dstate=<172488556004 scratchpad>\state.json`. Run it from `tiers\` with the argument `t/dump`. 151 checks passed at 1.10.0. It does not cover `VillageSignMixin` |
 | `494356835364\scratchpad\build\` | Old Uncharted build folder, replaced by the Gradle project. It was newer than `tiers\`: `src/`, `final9/out/` (jar contents; `final2/` to `final8/` are older versions), `cpfull.txt` (complete compile classpath), `t/` (client checks, 221 passed; use `final9/out` in place of `out` in the classpath) |
-| `494356835364\scratchpad\e2e\` | Small server plus real clients. `node run5.js` (new players), `run4.js` (returning players), `mixA.js` and `mixB.js` (1.10.0 mixed with 2.0.0), `run8.js` (1, 2 and 3 stops ahead, compared with a separate count), `run15.js` (the settings tab, and a picture of the mod list). About a minute each |
+| `494356835364\scratchpad\e2e\` | Replaced by `gradlew e2e` in the Uncharted project. Small server plus real clients. `node run5.js` (new players), `run4.js` (returning players), `mixA.js` and `mixB.js` (1.10.0 mixed with 2.0.0), `run8.js` (1, 2 and 3 stops ahead, compared with a separate count), `run15.js` (the settings tab, and a picture of the mod list). About a minute each |
 | `646203325928\scratchpad\full\` | Dedicated server copy of the pack without client-only mods. Its `mods`, `config` and `datapacks` are copies: sync them before testing |
 | `646203325928\scratchpad\sv\run.sh` | Starts that server on a **new world each time**, runs a survey and stops by itself. Output is `full\run.txt`; look for `Done (` and `SURVEY`. Create empty files `full\nameonly` and `full\colour` first for the short sign survey (about 3 to 5 minutes) |
 | `180466342642\scratchpad\` | Build files for `Epic Fight Eyes.zip`: `pack/` is its contents, `js/build.js` generates the eye textures. Run `js/icon.js` after it, since `build.js` does not make the map icon |

@@ -129,6 +129,21 @@
             // Whether Create mechanical arm teapot compatibility is enabled
             "teapot_enabled": true
         },
+        // Weighted ejector related settings
+        "ejector": {
+            // Whether weighted ejectors interact with woks
+            "pot_enabled": true,
+            // Whether weighted ejectors interact with stockpots
+            "stockpot_enabled": true,
+            // Whether weighted ejectors interact with steamers
+            "steamer_enabled": true,
+            // Whether weighted ejectors interact with millstones
+            "millstone_enabled": true,
+            // Whether weighted ejectors interact with shawarma spits
+            "shawarma_spit_enabled": true,
+            // Whether weighted ejectors interact with teapots
+            "teapot_enabled": true
+        },
         // Contraption interaction related settings
         "contraption": {
             // Whether to enable pot contraption interaction
@@ -169,11 +184,77 @@
         // Whether Quark sickle harvest fix is enabled
         "sickle_harvest_fix_enabled": true
     },
+    "thirst": {
+        // Whether Thirst mod compatibility is enabled
+        "compat_enabled": true,
+        /*
+         * Hydration restored by tea items
+         * Type: Integer
+         */
+        "tea_hydration": 3,
+        /*
+         * Quenched value provided by tea items
+         * Type: Integer
+         */
+        "tea_quenched": 5,
+        /*
+         * Hydration restored by drink items
+         * Type: Integer
+         */
+        "drink_hydration": 2,
+        /*
+         * Quenched value provided by drink items
+         * Type: Integer
+         */
+        "drink_quenched": 4,
+        /*
+         * Hydration restored by cocktail items
+         * Type: Integer
+         */
+        "cocktail_hydration": 1,
+        /*
+         * Quenched value provided by cocktail items
+         * Type: Integer
+         */
+        "cocktail_quenched": 3
+    },
+    "legendary_survival": {
+        // Whether Legendary Survival Overhaul compatibility is enabled
+        "compat_enabled": true,
+        /*
+         * Hydration restored by tea items
+         * Type: Integer
+         */
+        "tea_hydration": 5,
+        /*
+         * Saturation provided by tea items
+         * Type: Float
+         */
+        "tea_saturation": 3.0,
+        /*
+         * Hydration restored by drink items
+         * Type: Integer
+         */
+        "drink_hydration": 4,
+        /*
+         * Saturation provided by drink items
+         * Type: Float
+         */
+        "drink_saturation": 2.0,
+        /*
+         * Hydration restored by cocktail items
+         * Type: Integer
+         */
+        "cocktail_hydration": 3,
+        /*
+         * Saturation provided by cocktail items
+         * Type: Float
+         */
+        "cocktail_saturation": 2.0
+    },
     "other": {
         // Whether JEI compatibility is enabled
         "jei_compat_enabled": true,
-        // Whether Thirst mod compatibility is enabled
-        "thirst_compat_enabled": true,
         // Whether to suppress tag file loading error logs
         "suppress_tag_load_errors": false
     }

@@ -1,4 +1,4 @@
 serverify.sh text eol=lf
 # Keep CRLF exactly as committed: cmd.exe needs it, also when players download the file directly.
-install-or-update.bat -text
-install-or-update.sh text eol=lf
+updater-win.bat -text
+updater-linux.sh text eol=lf

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # New Horizons II - installer and updater for Linux
 # Put this file in the profile folder, open a terminal there and run:
-#     bash install-or-update.sh
-# Run it again to update. The Windows version is install-or-update.bat; keep the two in step.
+#     bash updater-linux.sh
+# Run it again to update. The Windows version is updater-win.bat; keep the two in step.
 
 # ---- Settings ---------------------------------------------------------------
 REPO='https://github.com/ArmoredFuzzball/Wildlands-New-Horizons-II.git'

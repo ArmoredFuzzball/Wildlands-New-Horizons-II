@@ -17,14 +17,17 @@ run_git() {
         fail "Git could not finish (git $1). Check your internet connection and free disk space, then run this again."
 }
 
+# confirm QUESTION [no]: with "no", just pressing Enter means no.
 confirm() {
-    local answer
+    local answer hint='[y/n]'
+    if [ "${2:-}" = no ]; then hint='[y/N]'; fi
     while true; do
-        printf '%s [y/n]: ' "$1"
+        printf '%s %s: ' "$1" "$hint"
         read -r answer || { echo; return 1; }
         case "$answer" in
             [Yy]|[Yy][Ee][Ss]) return 0 ;;
             [Nn]|[Nn][Oo])     return 1 ;;
+            '') if [ "${2:-}" = no ]; then return 1; fi ;;
         esac
     done
 }
@@ -93,8 +96,8 @@ main() {
     if $update && [ -e "$options" ]; then
         if ! "$GIT" -C "$ROOT" -c safe.directory='*' -c core.autocrlf=false \
                 diff --quiet --ignore-space-at-eol refs/nh/latest -- options.txt; then
-            say "Your options.txt (video, sound, controls and other game settings) differs from the pack's version." 33
-            confirm "Overwrite YOUR options.txt with the pack's version?" || keep=true
+            say "Your options.txt (video, sound, keybinds and other game settings) differs from the pack's version." 33
+            confirm "Overwrite YOUR options.txt with the pack's version?" no || keep=true
         fi
     fi
 

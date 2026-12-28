@@ -28,10 +28,12 @@ function Invoke-Git {
     if ($LASTEXITCODE -ne 0) { throw "Git could not finish (git $($args[0]), code $LASTEXITCODE). Check your internet connection and free disk space, then run this again." }
 }
 
-function Confirm-Yes($question) {
+function Confirm-Yes($question, [switch]$DefaultNo) {
+    $hint = if ($DefaultNo) { '[y/N]' } else { '[y/n]' }
     while ($true) {
-        $answer = Read-Host "$question [y/n]"
+        $answer = Read-Host "$question $hint"
         if ($null -eq $answer) { return $false }
+        if ($DefaultNo -and $answer.Trim() -eq '') { return $false }
         if ($answer -match '^\s*(y|yes)\s*$') { return $true }
         if ($answer -match '^\s*(n|no)\s*$')  { return $false }
     }
@@ -115,8 +117,8 @@ try {
     if ($isUpdate -and (Test-Path -LiteralPath $Options)) {
         & $Git -C $Root -c safe.directory=* -c core.autocrlf=false diff --quiet --ignore-space-at-eol refs/nh/latest -- options.txt
         if ($LASTEXITCODE -ne 0) {
-            Say 'Your options.txt (video, sound, controls and other game settings) differs from the pack''s version.' 'Yellow'
-            $keep = -not (Confirm-Yes 'Overwrite YOUR options.txt with the pack''s version?')
+            Say 'Your options.txt (video, sound, keybinds and other game settings) differs from the pack''s version.' 'Yellow'
+            $keep = -not (Confirm-Yes 'Overwrite YOUR options.txt with the pack''s version?' -DefaultNo)
         }
     }
 

@@ -133,7 +133,6 @@ key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
 key_supplementaries.keybind.quiver:key.keyboard.v
-key_key.corpse.death_history:key.keyboard.unknown
 key_accessories.key.open_accessories_screen:key.keyboard.unknown
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
@@ -174,11 +173,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
@@ -335,7 +334,7 @@ key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.coopmoves.grab:key.keyboard.r
 key_key.coopmoves.throw:key.keyboard.t
 key_key.coopmoves.shield:key.keyboard.v
-key_key.coopmoves.highfive:key.keyboard.h
+key_key.coopmoves.highfive:key.keyboard.j
 key_key.coopmoves.dap:key.keyboard.g
 key_key.special_ability:key.keyboard.g
 key_key.jade.config:key.keyboard.keypad.0
@@ -401,7 +400,7 @@ key_create.keyinfo.rotate_menu:key.keyboard.unknown
 key_create.keyinfo.shift_modifier:key.keyboard.left.shift
 key_create.keyinfo.ctrl_modifier:key.keyboard.left.control
 key_create.keyinfo.alt_modifier:key.keyboard.left.alt
-key_key.roadweaver.open_map:key.keyboard.j
+key_key.roadweaver.open_map:key.keyboard.h
 key_key.roadweaver.debug_raw_paths:key.keyboard.unknown
 key_key.firstperson.toggle:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown

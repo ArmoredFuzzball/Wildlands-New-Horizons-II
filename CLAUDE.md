@@ -19,9 +19,9 @@ Minecraft 1.21.1 NeoForge modpack (about 360 mods), run from a Modrinth App prof
 
 The Java sources are inside each jar under `source/`.
 
-### `mods/road_tiers-1.9.1.jar`
+### `mods/road_tiers-1.10.0.jar`
 
-Add-on for RoadWeaver (required), with optional hooks into Areas and Random Village Names. It has 13 mixins: 12 into RoadWeaver, 1 into Random Village Names, none into Minecraft.
+Add-on for RoadWeaver (required), with optional hooks into Areas and Random Village Names. It has 14 mixins: 13 into RoadWeaver, 1 into Random Village Names, none into Minecraft.
 
 - Paves roads between "major" stops, directly or through exactly one minor stop. Other roads are natural paths. Half of paved roads get lamps.
 - Replaces RoadWeaver's structure prediction with Minecraft's own selection logic (`ExactPredictor`), so stops are not missed or misnamed.
@@ -30,6 +30,13 @@ Add-on for RoadWeaver (required), with optional hooks into Areas and Random Vill
 - Adds the structure type and a colour to new name signs ("Marshgrove Village"), and supports signs above y 256.
 - Puts a "Crossroads" sign where roads lead but the structure failed to generate.
 - Buries a "Spawn" sign below the `roadweaver:spawn_cabin` stop, which is the world spawn. The name is its entry in `structure_types`.
+
+**Map background on servers** (added in 1.10.0, installed in this pack on 2026-12-27; the server needs the same jar):
+
+- It shows the map background on dedicated servers. RoadWeaver saves it as PNG images in `<world>/data/roadweaver/map/` and its map only reads them from disk, so on a server the background is empty. No config fixes that.
+- `MapTileSync` (server) sends the images in view, about 320 KB per second per player, only to players who may open the map. `RemoteTiles` (client) keeps copies in `.cache/road_tiers/map/` and checks them every 10 seconds while the map is open. `MapBackgroundMixin` draws them.
+- Areas RoadWeaver has not sampled stay empty, and "Sample Current View" still works only in singleplayer.
+- Tested with a separate small server and client: images identical, changed and deleted images followed, access refused without permission, and 1.9.1 and 1.10.0 can connect to each other. Not tested with the full pack or in singleplayer.
 
 Config: `config/road_tiers.json` (rules, `structure_types`, `type_colors`; the `_help` key explains each) and `config/road_map_icons.json` (first matching pattern wins). Restart after editing.
 
@@ -54,7 +61,7 @@ The Global Packs mod loads everything in `datapacks/` into every world. Folders 
 | `bundle_bridge` | Makes Easy Shulker Boxes leave bundles to Vanilla Backport, which fixes bundle scrolling |
 
 - `iron_ingot_rarity` and the archaeology tables hold **generated copies** of other mods' loot tables. After those mods change their loot, the copies are stale and need regenerating.
-- Sparse Structures (`spreadFactor: 2`) doubles structure spacing on top of any datapack value.
+- Sparse Structures (`spreadFactor: 2.31`, the mansion entry too) multiplies structure spacing on top of any datapack value. The number of structures falls with its square: 2.31 gives about 25% fewer than the earlier 2, by the user's choice on 2026-12-27. Spacings are rounded down to whole chunks. Changing it moves every structure not generated yet, so in existing worlds roads already planned can lead to nothing (Road Tiers names those "Crossroads").
 
 ## Loot rarity: read before tuning
 
@@ -122,6 +129,7 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 ## Known issues
 
 - **Do not update the Kaleidoscope mods one at a time.** Cookery 1.7.0, End 1.1.4, Lib 1.4.0 and Compat 2.9.7-Patch.2 are held back as a set. End 1.1.5 loads after Cookery, and Cookery 1.8.0 then crashes on `kaleidoscope_end:dragon_egg_shell`. Compat 2.9.7 also crashes with Cookery 1.8.0; Compat 2.10.0 fixes that part. Wait for an End version newer than 1.1.5, then update all four together. An `fml.toml` dependency override does not help: it creates a dependency cycle.
+- **Do not add ServerCore back while C2ME is installed.** ServerCore 1.5.19 with C2ME 0.4.0-alpha.0.124 loses block updates: doors open by half, and crops harvested by one player still show for others. C2ME records changes in loaded but inactive chunks; ServerCore skips those chunks and still clears its send list, so that chunk section stays stuck. C2ME contains a workaround (`notickvd.mixin.servercore`) but does not list it in `c2me-notickvd.mixins.json`, so it never loads. ServerCore has no setting for it. Removed on 2026-12-27, which the user confirmed fixed the server. The alternative is the Java argument `-Dcom.ishland.c2me.notickvd.disable=true`, tested only on a small server without players.
 - Modrinth's "the updated filename belongs to another content item" comes from a leftover record of a file that used to be in the profile.
 - Weather2 2.8.7 logs hundreds of `CoroUtilColor.getColors` errors, because CoroUtil 1.3.8 lacks that method. Client-side only; leaf particles are lost. Not fixed.
 - Loot table errors at startup (mostly `dndecor`) and recipe errors for absent mods are harmless.
@@ -149,7 +157,7 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 | Path | What it is |
 |---|---|
 | `172488556004\scratchpad\tiers\` | Road Tiers build folder: `src/`, `out/` (jar contents), `cp2.txt` (compile classpath; add Areas, Random Village Names and Cloth Config) |
-| `172488556004\scratchpad\tiers\t\` | Client checks: applies the mixins to the real RoadWeaver classes without starting the game. Main class `ht.Main`, classpath `cp4.txt` plus Cloth Config, needs `-Dstate=<172488556004 scratchpad>\state.json`. 151 checks passed at 1.9.1. It does not cover `VillageSignMixin` |
+| `172488556004\scratchpad\tiers\t\` | Client checks: applies the mixins to the real RoadWeaver classes without starting the game. Main class `ht.Main`, classpath `cp4.txt` plus Cloth Config, needs `-Dstate=<172488556004 scratchpad>\state.json`. Run it from `tiers\` with the argument `t/dump`. 151 checks passed at 1.10.0. It does not cover `VillageSignMixin` |
 | `646203325928\scratchpad\full\` | Dedicated server copy of the pack without client-only mods. Its `mods`, `config` and `datapacks` are copies: sync them before testing |
 | `646203325928\scratchpad\sv\run.sh` | Starts that server on a **new world each time**, runs a survey and stops by itself. Output is `full\run.txt`; look for `Done (` and `SURVEY`. Create empty files `full\nameonly` and `full\colour` first for the short sign survey (about 3 to 5 minutes) |
 | `180466342642\scratchpad\` | Build files for `Epic Fight Eyes.zip`: `pack/` is its contents, `js/build.js` generates the eye textures. Run `js/icon.js` after it, since `build.js` does not make the map icon |
@@ -175,6 +183,7 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 
 Tested by script or config check only, so look here first if something seems off:
 
+- The map background on the dedicated server (Road Tiers 1.10.0), with the full pack.
 - The "Spawn" area sign and map label added in 1.9.1.
 - The Road Tiers settings tab added in 1.9.0. The game starts and loads a world with 1.9.0, but nobody has reported seeing the tab.
 - Food removal, trim effects, Improved Mobs changes, and the final artifact and relic rarity.

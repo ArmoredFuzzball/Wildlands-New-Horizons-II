@@ -98,12 +98,12 @@ A structure can be in up to four places. Keep them in step when adding or removi
 
 ## Resource packs
 
-`config/resourcepackoverrides.json` enables 21 packs for new players, in the order of `default_packs`. The groups `base` (3) and `required` (14) can't be turned off. When a required pack is added, removed or its file is renamed, change `default_packs`, its group and the `resourcePacks` line in `options.txt`, which ships with the pack.
+`config/resourcepackoverrides.json` enables 22 packs for new players, in the order of `default_packs`. The groups `base` (3) and `required` (15) can't be turned off. When a required pack is added, removed or its file is renamed, change `default_packs`, its group and the `resourcePacks` line in `options.txt`, which ships with the pack.
 
 - **Optional packs** are only in `default_packs`: they start on, and players can turn them off. These are Enchantment Outlines and the three bushy leaves packs (`file/Better-Leaves-9.6.zip`, `mod/meadow:resourcepacks/betterleaves`, `vinery:bushy_leaves`).
 - **Never set `fixed_position` to true.** Minecraft does not save fixed packs in `options.txt`. After a player changes any pack, the next start re-adds them mostly alphabetically, which puts Epic Fight Eyes below Fresh Animations and removes the eyes. Without it the order is saved, but players can reorder packs.
 - `default_packs` is used only when `options.txt` has no pack selection yet, or after a failed reload.
-- Order that matters: Epic Fight Eyes above Fresh Animations and its extensions; then Icons, Immersive Interfaces and Immersive Interfaces Modded on top.
+- Order that matters: Epic Fight Eyes above Fresh Animations and its extensions; then Icons, Immersive Interfaces, Immersive Interfaces Modded and Immersive Interfaces Addon on top.
 
 `resourcepacks/Epic Fight Eyes.zip` is our own pack. Keep it above Fresh Animations and Fresh Moves.
 

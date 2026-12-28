@@ -20,6 +20,7 @@
 /XaeroWaypoints_BACKUP*/
 command_history.txt
 ponders_watched_azimuth.json
+servers.dat_old
 usercache.json
 usernamecache.json
 # Per-world and per-server files that mods keep inside config

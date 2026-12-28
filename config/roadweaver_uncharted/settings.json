@@ -5,7 +5,7 @@
   "hide_undiscovered": true,
   "discover_distance": 64,
   "personal_map": true,
-  "map_reveal_distance": 128,
+  "map_reveal_distance": 192,
   "map_stops_ahead": 2,
   "operators_see_all": false,
   "name_stops": true,

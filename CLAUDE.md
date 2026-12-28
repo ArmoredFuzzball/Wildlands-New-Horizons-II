@@ -19,7 +19,7 @@ Minecraft 1.21.1 NeoForge modpack (about 360 mods), run from a Modrinth App prof
 
 The Java sources are inside each jar under `source/`.
 
-### RoadWeaver: Uncharted, `mods/roadweaver_uncharted-2.3.4.jar`
+### RoadWeaver: Uncharted, `mods/roadweaver_uncharted-2.3.5.jar`
 
 Called "Road Tiers" before 2.2.0 (2026-12-28). Only the visible name changed: mod list, settings tab ("Uncharted"), log lines ("[Uncharted]") and jar name. The mod ID `road_tiers`, package `nhfix.roadtiers`, `.cache/road_tiers/` and the saved player data keep the old name on purpose, because renaming them would lose explored maps. Since 2.3.0 our config files are in `config/roadweaver_uncharted/`. They were `config/road_tiers.json` (2.2.1: `config/roadweaver_uncharted.json`) and `config/road_map_icons.json`; the mod moves old files by itself at startup, unless the new one is already there (`ConfigFiles`).
 
@@ -35,9 +35,9 @@ Add-on for RoadWeaver (required), with optional hooks into Areas and Random Vill
 - Puts a "Crossroads" sign where roads lead but the structure failed to generate.
 - Buries a "Spawn" sign below the `roadweaver:spawn_cabin` stop, which is the world spawn. The name is its entry in `structure_types`.
 
-**Personal map** (added in 2.0.0; 2.3.4 installed on 2026-12-28; server and clients should have the same version. `backups/` holds 1.10.0, 2.0.0, 2.1.0 and 2.1.1 as `road_tiers-*.jar`, and 2.2.0 to 2.3.4):
+**Personal map** (added in 2.0.0; 2.3.5 installed on 2026-12-28; server and clients should have the same version. `backups/` holds 1.10.0, 2.0.0, 2.1.0 and 2.1.1 as `road_tiers-*.jar`, and 2.2.0 to 2.3.5):
 
-- Each player's map shows only the background within `map_reveal_distance` (128) blocks of chunks they have been in. A road is shown whole once any part of it is in there, with the stops at its ends. `map_stops_ahead` is how many undiscovered stops in a row are shown: 2, by the user's choice (it was 1 before 2.1.1). `personal_map: false` turns it all off. The keys go in `settings.json`; without them the defaults apply. Each client reads its own copy, so changing it on the server does nothing for players.
+- Each player's map shows only the background within `map_reveal_distance` (192, by the user's choice; 128 before 2.3.5) blocks of chunks they have been in. A road is shown whole once any part of it is in there, with the stops at its ends. `map_stops_ahead` is how many undiscovered stops in a row are shown: 2, by the user's choice (it was 1 before 2.1.1). `personal_map: false` turns it all off. The keys go in `settings.json`; without them the defaults apply. Each client reads its own copy, so changing it on the server does nothing for players.
 - `Explored` works out the area from the visited chunks the server already stores per player, `PersonalMap` filters the roads and stops and draws the background. This also applies in singleplayer. Coordinate searches no longer bring up stops that are off the map.
 - 2.1.0 adds the three map settings to the Uncharted tab, applied without a restart and saved to that player's own file. Any player can change them there, so anyone can turn their own limit off. Every setting was tested in a real client on a small server.
 - Personal Map off shows all of the map, but unvisited stops stay question marks. "Operators See Whole Map" also names those stops, and only works for operators.

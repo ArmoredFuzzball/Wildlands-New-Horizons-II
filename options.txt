@@ -174,11 +174,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
@@ -267,7 +267,7 @@ key_key.epicfight.attack:key.mouse.left
 key_key.epicfight.weapon_innate_skill:key.mouse.left
 key_key.epicfight.mover_skill:key.keyboard.space
 key_key.epicfight.switch_mode:key.keyboard.delete
-key_key.epicfight.lock_on:key.keyboard.g
+key_key.epicfight.lock_on:key.keyboard.unknown
 key_key.epicfight.lock_on_shift_left:key.keyboard.left
 key_key.epicfight.lock_on_shift_right:key.keyboard.right
 key_key.epicfight.lock_on_shift_freely:key.mouse.middle
@@ -332,7 +332,6 @@ key_key.simplyswords.mainhand_ability:key.keyboard.unknown
 key_key.simplyswords.offhand_ability:key.keyboard.unknown
 key_key.simplytooltips.cycle_tab:key.keyboard.unknown
 key_key.simplytooltips.capture_gif:key.keyboard.unknown
-key_cos.key.opencosarmorinventory:key.keyboard.unknown
 key_key.coopmoves.grab:key.keyboard.r
 key_key.coopmoves.throw:key.keyboard.t
 key_key.coopmoves.shield:key.keyboard.v
@@ -407,9 +406,9 @@ key_key.roadweaver.debug_raw_paths:key.keyboard.unknown
 key_key.firstperson.toggle:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 soundCategory_master:0.6059602649006622
-soundCategory_music:0.60
+soundCategory_music:0.6
 soundCategory_record:1.0
-soundCategory_weather:1.0
+soundCategory_weather:0.7059859154929577
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0

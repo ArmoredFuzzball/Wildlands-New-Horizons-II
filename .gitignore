@@ -22,3 +22,8 @@ command_history.txt
 ponders_watched_azimuth.json
 usercache.json
 usernamecache.json
+# Per-world and per-server files that mods keep inside config
+/config/inventoryprofilesnext/*/
+!/config/inventoryprofilesnext/integrationHints/
+/config/jei/world/
+/config/roadweaver/mapdata/

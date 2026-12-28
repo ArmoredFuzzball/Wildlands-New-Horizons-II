@@ -84,7 +84,7 @@ A structure can be in up to four places. Keep them in step when adding or removi
 | `config/fml.toml` | `maxThreads = -1` (the default), on trial since 2026-12-27. It was 1 because of a race in Moonlight (`BlockSetInternalImpl.getOrAddQueue`) that crashed 2 of 8 launches on 2026-12-24. Moonlight 3.9.9 still has that code, but the race needs several mods registering Every Compat modules at once, and Every Compat was removed on 2026-12-26. Set it back to 1 if a crash names `getOrAddQueue` or if Every Compat comes back |
 | `config/epicfight-common.toml` | `initialMode = 0`: players start in vanilla mode and opt in with the "Toggle EpicFight/Vanilla Mode" key (Delete). Keep `canSwitchPlayerMode = true`. Mobs keep Epic Fight's animations and attacks for everyone, by the user's choice |
 | `config/create_connected-common.toml` | `copycats = false` under `[feature_categories]`, which overrides the individual copycat toggles |
-| `config/resourcepackoverrides.json` | Locks the resource pack order (see Resource packs) |
+| `config/resourcepackoverrides.json` | Makes most resource packs required and sets their starting order (see Resource packs) |
 | `config/BBEConfig.json` | `optimize.sign` = `false`. Better Block Entities bakes signs into the terrain while Amendments draws its own swinging hanging signs, so with it on a static copy stays behind the moving one |
 | `config/supplementaries-common.toml` | Cages and jars accept all mobs, including babies |
 | `config/improvedmobs/` | No stealing, no difficulty scaling or its display, endermen and zombified piglins stay neutral |
@@ -98,7 +98,12 @@ A structure can be in up to four places. Keep them in step when adding or removi
 
 ## Resource packs
 
-`config/resourcepackoverrides.json` enables the 18 packs and locks their order. When a pack is added, removed or its file is renamed, change it in both `default_packs` and the `locked` group.
+`config/resourcepackoverrides.json` enables 21 packs for new players, in the order of `default_packs`. The groups `base` (3) and `required` (14) can't be turned off. When a required pack is added, removed or its file is renamed, change `default_packs`, its group and the `resourcePacks` line in `options.txt`, which ships with the pack.
+
+- **Optional packs** are only in `default_packs`: they start on, and players can turn them off. These are Enchantment Outlines and the three bushy leaves packs (`file/Better-Leaves-9.6.zip`, `mod/meadow:resourcepacks/betterleaves`, `vinery:bushy_leaves`).
+- **Never set `fixed_position` to true.** Minecraft does not save fixed packs in `options.txt`. After a player changes any pack, the next start re-adds them mostly alphabetically, which puts Epic Fight Eyes below Fresh Animations and removes the eyes. Without it the order is saved, but players can reorder packs.
+- `default_packs` is used only when `options.txt` has no pack selection yet, or after a failed reload.
+- Order that matters: Epic Fight Eyes above Fresh Animations and its extensions; then Icons, Immersive Interfaces and Immersive Interfaces Modded on top.
 
 `resourcepacks/Epic Fight Eyes.zip` is our own pack. Keep it above Fresh Animations and Fresh Moves.
 

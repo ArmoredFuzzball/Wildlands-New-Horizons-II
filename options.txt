@@ -50,7 +50,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","continuity:default","mod/meadow:resourcepacks/connectedtexturesupport","file/Os\u0027 Colorful Grasses (Tall).zip","file/Enchantment Outlines.zip","file/Better-Leaves-9.6.zip","mod/meadow:resourcepacks/betterleaves","vinery:bushy_leaves","file/Simple Grass Flowers v2.0.0.zip","file/enchant icons 1.21 v1.3.zip","moonlight:merged_pack","generated/fragmentum_layer","file/FreshAnimations_v1.11.3_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Epic Fight Eyes.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","continuity:default","mod/meadow:resourcepacks/connectedtexturesupport","file/Os\u0027 Colorful Grasses (Tall).zip","file/Enchantment Outlines.zip","file/Better-Leaves-9.6.zip","mod/meadow:resourcepacks/betterleaves","vinery:bushy_leaves","file/Simple Grass Flowers v2.0.0.zip","file/enchant icons 1.21 v1.3.zip","moonlight:merged_pack","generated/fragmentum_layer","file/FreshAnimations_v1.11.3_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Epic Fight Eyes.zip","file/Icons v.1.14.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -174,11 +174,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y

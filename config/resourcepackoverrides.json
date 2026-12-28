@@ -19,20 +19,26 @@
     "file/FreshAnimations_v1.11.3_1.20+.zip",
     "file/FA+All_Extensions-v1.10.3.zip",
     "file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
-    "file/Epic Fight Eyes.zip"
+    "file/Epic Fight Eyes.zip",
+    "file/Icons v.1.14.zip",
+    "file/\u00a76Immersive\u00a78_\u00a76Interfaces\u00a78.zip",
+    "file/\u00a76Immersive_Interfaces_Modded.zip"
   ],
   "pack_overrides": {
-    "locked": [
+    "base": [
       "vanilla",
       "fabric",
-      "mod_resources",
+      "mod_resources"
+    ],
+    "$$base": {
+      "default_position": "BOTTOM",
+      "fixed_position": false,
+      "required": true
+    },
+    "required": [
       "continuity:default",
       "mod/meadow:resourcepacks/connectedtexturesupport",
       "file/Os' Colorful Grasses (Tall).zip",
-      "file/Enchantment Outlines.zip",
-      "file/Better-Leaves-9.6.zip",
-      "mod/meadow:resourcepacks/betterleaves",
-      "vinery:bushy_leaves",
       "file/Simple Grass Flowers v2.0.0.zip",
       "file/enchant icons 1.21 v1.3.zip",
       "moonlight:merged_pack",
@@ -40,11 +46,14 @@
       "file/FreshAnimations_v1.11.3_1.20+.zip",
       "file/FA+All_Extensions-v1.10.3.zip",
       "file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
-      "file/Epic Fight Eyes.zip"
+      "file/Epic Fight Eyes.zip",
+      "file/Icons v.1.14.zip",
+      "file/\u00a76Immersive\u00a78_\u00a76Interfaces\u00a78.zip",
+      "file/\u00a76Immersive_Interfaces_Modded.zip"
     ],
-    "$$locked": {
-      "default_position": "BOTTOM",
-      "fixed_position": true,
+    "$$required": {
+      "default_position": "TOP",
+      "fixed_position": false,
       "required": true
     }
   }

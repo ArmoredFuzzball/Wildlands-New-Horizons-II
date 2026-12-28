@@ -4,6 +4,7 @@
 /crash-reports/
 /data/
 !datapacks/*
+/debug/
 /Distant_Horizons_server_data/
 /downloads/
 /dynamic-data-pack-cache/
@@ -13,6 +14,7 @@
 /mods/reactivemusic*
 /particular_cache/
 /saves/
+/schematics/
 /screenshots/
 /streamsreflowing/
 /vinurl/

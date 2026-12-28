@@ -61,7 +61,7 @@ The Global Packs mod loads everything in `datapacks/` into every world. Folders 
 | `bundle_bridge` | Makes Easy Shulker Boxes leave bundles to Vanilla Backport, which fixes bundle scrolling |
 
 - `iron_ingot_rarity` and the archaeology tables hold **generated copies** of other mods' loot tables. After those mods change their loot, the copies are stale and need regenerating.
-- Sparse Structures (`spreadFactor: 2.31`, the mansion entry too) multiplies structure spacing on top of any datapack value. The number of structures falls with its square: 2.31 gives about 25% fewer than the earlier 2, by the user's choice on 2026-12-27. Spacings are rounded down to whole chunks. Changing it moves every structure not generated yet, so in existing worlds roads already planned can lead to nothing (Road Tiers names those "Crossroads").
+- Sparse Structures (`spreadFactor: 2.5`, no separate mansion entry) multiplies structure spacing on top of any datapack value. The number of structures falls with its square: 2.5 gives about 36% fewer than the earlier 2, by the user's choice on 2026-12-27. Spacings are rounded down to whole chunks. Changing it moves every structure not generated yet, so in existing worlds roads already planned can lead to nothing (Road Tiers names those "Crossroads").
 
 ## Loot rarity: read before tuning
 

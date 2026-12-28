@@ -31,12 +31,12 @@ Add-on for RoadWeaver (required), with optional hooks into Areas and Random Vill
 - Puts a "Crossroads" sign where roads lead but the structure failed to generate.
 - Buries a "Spawn" sign below the `roadweaver:spawn_cabin` stop, which is the world spawn. The name is its entry in `structure_types`.
 
-**Map background on servers** (added in 1.10.0, installed in this pack on 2026-12-27; the server needs the same jar):
+**Map background on servers** (added in 1.10.0; the server and clients need the same jar):
 
 - It shows the map background on dedicated servers. RoadWeaver saves it as PNG images in `<world>/data/roadweaver/map/` and its map only reads them from disk, so on a server the background is empty. No config fixes that.
 - `MapTileSync` (server) sends the images in view, about 320 KB per second per player, only to players who may open the map. `RemoteTiles` (client) keeps copies in `.cache/road_tiers/map/` and checks them every 10 seconds while the map is open. `MapBackgroundMixin` draws them.
 - Areas RoadWeaver has not sampled stay empty, and "Sample Current View" still works only in singleplayer.
-- Tested with a separate small server and client: images identical, changed and deleted images followed, access refused without permission, and 1.9.1 and 1.10.0 can connect to each other. Not tested with the full pack or in singleplayer.
+- Tested with a separate small server and client: images identical, changed and deleted images followed, access refused without permission, and 1.9.1 and 1.10.0 can connect to each other. The user confirmed it on the real server with the full pack. Singleplayer not tested with 1.10.0.
 
 Config: `config/road_tiers.json` (rules, `structure_types`, `type_colors`; the `_help` key explains each) and `config/road_map_icons.json` (first matching pattern wins). Restart after editing.
 
@@ -96,7 +96,7 @@ A structure can be in up to four places. Keep them in step when adding or removi
 | `config/supplementaries-common.toml` | Cages and jars accept all mobs, including babies |
 | `config/improvedmobs/` | No stealing, no difficulty scaling or its display, endermen and zombified piglins stay neutral |
 | `config/item_obliterator.json5` | Removes the watering can and the infinite foods |
-| `config/trimseffects-config2.json` | One trimmed armour piece gives its effect: diamond level 1, netherite level 2, other materials nothing |
+| `config/trimseffects-config2.json` | One trimmed armour piece gives its effect: diamond level 1, netherite level 2, other materials nothing. The raiser trim gives night vision instead of the default saturation, which was too strong |
 | `config/morerelics-common.toml` | Loot chances at a quarter of default |
 | `terralith.json`, `alexscaves-general.toml`, `lmft.json`, `streamsreflowing.properties` | Login messages off |
 | `config/via_romana.json` | `"visualworkbench:"` in `block_string_blacklist`. Without it, creating a world crashes with "Target block tags ... not empty" |
@@ -183,7 +183,6 @@ These live under `%LOCALAPPDATA%\Temp\claude\s\`. A Windows cleanup can delete t
 
 Tested by script or config check only, so look here first if something seems off:
 
-- The map background on the dedicated server (Road Tiers 1.10.0), with the full pack.
 - The "Spawn" area sign and map label added in 1.9.1.
 - The Road Tiers settings tab added in 1.9.0. The game starts and loads a world with 1.9.0, but nobody has reported seeing the tab.
 - Food removal, trim effects, Improved Mobs changes, and the final artifact and relic rarity.

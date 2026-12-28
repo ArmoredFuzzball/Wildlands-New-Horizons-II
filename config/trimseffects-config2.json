@@ -46,7 +46,7 @@
     "wayfinder": ["slow_falling"],
     "shaper": ["luck"],
     "silence": ["health_boost"],
-    "raiser": ["saturation"],
+    "raiser": ["night_vision"],
     "host": ["glowing"],
     "flow": ["jump_boost"],
     "bolt": ["dolphins_grace"]

@@ -98,11 +98,6 @@
   "jadeaddons.lootr": {
     "info": true
   },
-  "toms_storage": {
-    "inventory_hopper": true,
-    "inventory_config": true,
-    "inventory_connector": true
-  },
   "kaleidoscope_cookery": {
     "chopping_board": true,
     "shawarma_spit": true,
@@ -117,7 +112,7 @@
   "kaleidoscope_tavern": {
     "barrel": true
   },
-  "corpse": {
-    "corpse": true
+  "gravestone": {
+    "grave": true
   }
 }

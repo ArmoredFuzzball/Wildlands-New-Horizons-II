@@ -121,14 +121,14 @@ A structure can be in up to four places. Keep them in step when adding or removi
 
 ## Resource packs
 
-`config/resourcepackoverrides.json` enables 22 packs for new players, in the order of `default_packs`. The groups `base` (3) and `required` (15) can't be turned off. When a required pack is added, removed or its file is renamed, change `default_packs`, its group and the `resourcePacks` line in `options.txt`, which ships with the pack.
+`config/resourcepackoverrides.json` enables 21 packs for new players, in the order of `default_packs`. The groups `base` (3) and `required` (11) can't be turned off. When a required pack is added, removed or its file is renamed, change `default_packs`, its group and the `resourcePacks` line in `options.txt`, which ships with the pack.
 
-- **Optional packs** are only in `default_packs`: they start on, and players can turn them off. These are Enchantment Outlines and the three bushy leaves packs (`file/Better-Leaves-9.6.zip`, `mod/meadow:resourcepacks/betterleaves`, `vinery:bushy_leaves`).
-- **Never set `fixed_position` to true.** Minecraft does not save fixed packs in `options.txt`. After a player changes any pack, the next start re-adds them mostly alphabetically, which puts Epic Fight Eyes below Fresh Animations and removes the eyes. Without it the order is saved, but players can reorder packs.
+- **Optional packs** are only in `default_packs`: they start on, and players can turn them off. These are Enchantment Outlines, the three bushy leaves packs (`file/Better-Leaves-9.6.zip`, `mod/meadow:resourcepacks/betterleaves`, `vinery:bushy_leaves`), and since 2026-12-28 the three Immersive Interfaces packs (main, Modded, Addon), which belong together.
+- **Never set `fixed_position` to true.** Minecraft does not save fixed packs in `options.txt`. After a player changes any pack, the next start re-adds them mostly alphabetically, which breaks the order below. Without it the order is saved, but players can reorder packs.
 - `default_packs` is used only when `options.txt` has no pack selection yet, or after a failed reload.
-- Order that matters: Epic Fight Eyes above Fresh Animations and its extensions; then Icons, Immersive Interfaces, Immersive Interfaces Modded and Immersive Interfaces Addon on top.
+- Order that matters: Icons, Immersive Interfaces, Immersive Interfaces Modded and Immersive Interfaces Addon on top, in that order.
 
-`resourcepacks/Epic Fight Eyes.zip` is our own pack. Keep it above Fresh Animations and Fresh Moves.
+`Epic Fight Eyes.zip` is our own pack, removed on 2026-12-28 while Epic Fight is off, by the user's choice. Get it back with `git show 6d5e904:"resourcepacks/Epic Fight Eyes.zip"` if Epic Fight returns, add it to `default_packs`, the `required` group and `options.txt`, and keep it above Fresh Animations and Fresh Moves.
 
 - Fresh Animations paints faces without eyes and adds the eyes as moving model parts. Epic Fight draws its own models for the mobs it patches, so their eyes went missing. The pack paints the eyes back onto those textures. Hoglin and zoglin are left out on purpose.
 - The textures are **generated copies** of Fresh Animations' own. Rebuild them if an update changes those.

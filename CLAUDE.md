@@ -17,7 +17,7 @@ Minecraft 1.21.1 NeoForge modpack (about 360 mods), run from a Modrinth App prof
 
 ## Custom mods (no public source; keep them)
 
-The Java sources are inside each jar under `source/`.
+Caves Bridge has its Java source inside the jar under `source/`. RoadWeaver: Uncharted has its own project (see Rebuilding RoadWeaver: Uncharted); its jars up to 2.3.4, and `backups/roadweaver_uncharted-2.3.5-with-source.jar`, still hold a copy.
 
 ### RoadWeaver: Uncharted, `mods/roadweaver_uncharted-2.3.5.jar`
 
@@ -160,7 +160,7 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 
 ## Rebuilding RoadWeaver: Uncharted
 
-The source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\RoadWeaver-Uncharted` since 2026-12-28 (own git repository, not part of this one). Change the mod there, not in the old build folders or the `source/` copy inside the jar. Its README explains the layout.
+The source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\RoadWeaver-Uncharted` since 2026-12-28 (own git repository, not part of this one). Change the mod there, not in the old build folders or the `source/` copy inside older jars. Its README explains the layout.
 
 1. Raise `mod_version` in `gradle.properties`, and update the description in `neoforge.mods.toml` if features changed.
 2. `./gradlew build` makes `build/libs/roadweaver_uncharted-<version>.jar` and runs the 242 checks; a failed check fails the build. 2.3.3 matches and draws roads that RoadWeaver cut off where they join another road. That fix is only in the client part.

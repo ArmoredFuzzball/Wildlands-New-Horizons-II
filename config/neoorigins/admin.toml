@@ -12,9 +12,9 @@ debug_hud = false
 #Layers in which each origin can be claimed by only one player on the server.
 #List the layer IDs that should enforce uniqueness; layers not listed are unaffected.
 #Once a player picks an origin in a listed layer, no one else can pick that same
-#origin there. Claims are released only by /neoorigins unlock, an Orb of Origin
-#re-pick, or /neoorigins reset. Operators in creative mode (and /neoorigins set)
-#bypass the lock and take over the claim.
+#origin there. Changing or clearing the selection releases the old claim.
+#Creative operators can inspect claimed entries. The picker and automatic
+#assignment respect ownership. Use /neoorigins set to transfer a claim.
 #Format: list of layer IDs. Example: ["neoorigins:origin"]
 unique_origin_layers = []
 

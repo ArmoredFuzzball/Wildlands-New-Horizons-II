@@ -24,11 +24,9 @@
 	#card wall has no room for descriptions, so a card opens onto them.
 	#Allowed Values: TWO_PANEL, GRID, CAROUSEL
 	picker_layout = "TWO_PANEL"
-	#Show the in-game Origin Editor button on the origin info screen for
-	#ALL players, not just those in Creative mode. The editor is a
-	#pack-authoring tool that is creative-only by default to keep it out
-	#of survival players' way. Enable this if you author origins in
-	#survival or want testers to reach the editor without /gamemode.
+	#Show Edit on the origin info screen outside Creative mode.
+	#Use it to change selections, test toggle powers or resize resource bars.
+	#The separate Origin Creator and Mob Origin Creator require server permission.
 	show_origin_editor = false
 	#Initial sort order for the origin selection / info screens, used
 	#until you cycle the on-screen sort button (your cycled choice still

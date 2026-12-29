@@ -112,6 +112,7 @@ A structure can be in up to four places. Keep them in step when adding or removi
 | `config/supplementaries-common.toml` | Cages and jars accept all mobs, including babies |
 | `config/improvedmobs/` | No stealing, no difficulty scaling or its display, endermen and zombified piglins stay neutral |
 | `config/item_obliterator.json5` | Removes the watering can and the infinite foods |
+| `config/fallingtree.json` | `maxSize = 275` logs (was 100), by the user's choice on 2026-12-28, and `maxScanSize = 1000` (was 500), also by the user's choice. Larger trees are not felled |
 | `config/trimseffects-config2.json` | One trimmed armour piece gives its effect: diamond level 1, netherite level 2, other materials nothing. Effects are ordered by trim rarity, strongest on the rarest (silence: resistance, down to eye: glowing). Saturation is left out on purpose: too strong |
 | `config/morerelics-common.toml` | Loot chances at a quarter of default |
 | `terralith.json`, `alexscaves-general.toml`, `lmft.json`, `streamsreflowing.properties` | Login messages off |

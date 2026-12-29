@@ -173,11 +173,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
@@ -389,10 +389,10 @@ key_key.roadweaver.open_map:key.keyboard.h
 key_key.roadweaver.debug_raw_paths:key.keyboard.unknown
 key_key.firstperson.toggle:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
-soundCategory_master:0.5041390728476821
-soundCategory_music:0.6073943661971831
+soundCategory_master:0.6034768211920529
+soundCategory_music:0.8080985915492958
 soundCategory_record:1.0
-soundCategory_weather:0.7059859154929577
+soundCategory_weather:0.8098591549295775
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0

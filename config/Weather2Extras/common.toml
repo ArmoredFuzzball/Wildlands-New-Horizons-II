@@ -99,7 +99,7 @@
 	seasonLengthInDays = 14
 
 [hail]
-	#Hail stays on the ground in white patches for a few minutes. It never changes the blocks it lies on.
+	#Hail stays on the ground in white patches, and is gone within ten seconds once no more is falling. It never changes the blocks it lies on.
 	staysOnGround = true
 	#Hail of an inch or more hurts whoever is out in it. Anything overhead keeps it off, armor and helmets help.
 	bigHailHurts = true
@@ -194,6 +194,8 @@
 	# Default: 40
 	# Range: 8 ~ 128
 	longestLine = 40
+	#Ice and strong wind knock out Satellite Dishes until somebody fixes them. A heater close by keeps the ice off, and a Storm Anchor keeps the wind from turning them.
+	stormsBreakDishes = true
 
 [forecastModels]
 	#Data satellites feed two forecast models, which show future radar and soundings for any place on weather computers and TVs.

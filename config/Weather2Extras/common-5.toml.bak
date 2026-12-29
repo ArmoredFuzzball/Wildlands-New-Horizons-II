@@ -59,6 +59,17 @@
 	# Default: 20
 	# Range: 5 ~ 600
 	secondsUntilFrozen = 20
+	#Now and then in winter bitterly cold air settles in for a day or two. Lakes and the sea near the shore freeze over, and whoever is outside without shelter,
+	#a fire or leather armor slowly frosts over.
+	arcticBlasts = true
+	#Crops in the open stop growing during an arctic blast.
+	arcticStopsCrops = true
+	#Big winter storms that follow the coast. They are some of the big lows, so this does not make more storms.
+	noreasters = true
+	#The weight of the ice in a severe ice storm brings down branches of wild trees. They grow back.
+	iceBreaksBranches = true
+	#Snow slides down steep mountains, mostly after heavy snow. It breaks plants and small trees, which grow back, but never anything that was built.
+	avalanches = true
 
 [fog]
 	#Fog on some mornings. It is thickest low down and thins out higher up.

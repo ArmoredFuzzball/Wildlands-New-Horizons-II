@@ -2,23 +2,37 @@
 # The settings are in 'config/durabilitytooltip-common.toml'. Modpacks change defaults with 'defaultconfigs/durabilitytooltip-common.toml'.
 # Papyrus uses this file to tell which values were left at their default. See '!README.txt' in 'config/papyrus/defaults'.
 
-[Client]
-    tooltipStyle = "NUMBERS"
+[appearance]
+    style = "numbers"
 
-    showTooltipHint = true
+    barLength = 10
 
-    addEmptyLine = false
+    showLabel = true
 
-    tooltipColorStyle = "VARYING"
+    emptyLine = false
 
-    baseTooltipColor = "GRAY"
+    replaceAdvancedLine = false
 
-    onlyVanillaTools = false
+[colors]
+    valueColor = "by_durability"
+
+    textColor = "#AAAAAA"
+
+    fixedColor = "#FFAA00"
+
+    goodColor = "#55FF55"
+
+    wornColor = "#FFAA00"
+
+    almostBrokenColor = "#FF5555"
+
+    wornBetween = { min = 10, max = 40 }
+
+[items]
+    onlyVanillaItems = false
 
     showWhenFull = true
 
     showWhenBroken = true
 
-    replaceAdvancedTooltip = false
-
-    blackListedMods = "tconstruct,supplementaries"
+    items = ["!", "@tconstruct", "@supplementaries"]

@@ -25,7 +25,15 @@
 		"value": false
 	},
 	"enableRedstoneOpening": {
-		"//": "Whether buttons, levers and pressure plates also open the partner doors of the door they power.",
+		"//": "Whether a door powered by redstone also opens its partner doors.",
+		"value": true
+	},
+	"enableIndirectRedstoneOpening": {
+		"//": "Whether redstone other than buttons, levers and pressure plates, such as dust and repeaters, also opens the partner doors. Requires 'enableRedstoneOpening'.",
+		"value": true
+	},
+	"enableVillagerOpening": {
+		"//": "Whether villagers and other mobs that use doors also open the partner doors.",
 		"value": true
 	},
 	"doorBlockBlacklist": {

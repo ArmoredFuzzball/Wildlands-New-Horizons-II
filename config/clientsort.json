@@ -43,7 +43,7 @@
     "thirdButtonOp": "MATCH_TRANSFER",
     "fourthButtonOp": "TRANSFER",
     "layoutOffset": {
-      "x": -4,
+      "x": 4,
       "y": 0
     },
     "classPolicies": {

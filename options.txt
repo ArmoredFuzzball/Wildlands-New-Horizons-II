@@ -124,6 +124,7 @@ key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_key.dungeonconfig.open:key.keyboard.k
+key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
 key_key.accessorify.use_spyglass:key.keyboard.c
 key_key.accessorify.open_widget:key.keyboard.x
 key_key.accessorify.open_ender_chest:key.keyboard.v
@@ -174,11 +175,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
@@ -213,6 +214,12 @@ key_key.freecam.tripodReset:key.keyboard.unknown
 key_key.freecam.configGui:key.keyboard.unknown
 key_talkingheads.keybinding.modToggle:key.keyboard.unknown
 key_talkingheads.keybinding.config:key.keyboard.home
+key_key.clientsort.edit:key.keyboard.unknown
+key_key.clientsort.cancelAuto:key.keyboard.unknown
+key_key.clientsort.op.sort:key.mouse.middle
+key_key.clientsort.op.stackFill:key.keyboard.unknown
+key_key.clientsort.op.matchTransfer:key.keyboard.unknown
+key_key.clientsort.op.transfer:key.keyboard.unknown
 key_key.jetpack.toggle_active.description:key.keyboard.g
 key_key.jetpack.toggle_hover.description:key.keyboard.h
 key_key.jetpack.activate_elytra.description:key.keyboard.unknown

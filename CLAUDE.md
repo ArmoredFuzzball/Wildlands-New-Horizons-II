@@ -90,6 +90,15 @@ Lets Alex's Caves biomes generate when Lithostitched biome injectors (such as Hy
 - Two mixins into Create, and it draws with Immersive Paintings' own renderer, so **an update of either can break it**. Test before updating (currently 6.0.10 and 0.8.3), and change the jar names in its `gradle.properties` when those files are renamed.
 - Tested in a small client on two bearings, a standing and a moving train, also with Steam 'n' Rails, Create: Connected, the main graphics mods and the pack's shaders. A small dedicated server starts with it. Not tested: the full pack, and a player on a server.
 
+### `mods/despawn-simulation-distance-1.2.0+neoforge.1.21.1.jar`
+
+"Despawn Simulation Distance (NeoForge port)", our port of the Fabric mod by DarkCows (CC0; the original calls a method that 1.21.1 does not have), installed on 2026-12-29. Only the server needs it, or the client in singleplayer. With a simulation distance below 8, mobs freeze before they reach the 128 blocks at which they despawn, and keep filling the mob cap. This despawns them once they are horizontally farther from the nearest player than the simulation distance (times 16 blocks). At 8 or more it changes nothing. Its source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\Despawn-Simulation-Distance` (not a git repository yet); its README covers how it works and testing.
+
+- One mixin into Minecraft's own despawn check, no config. The game's own discard still runs, so Amendments drops picked up items, and still keeps such mobs for 10 minutes first.
+- **Limit with C2ME:** it runs no despawn checks in chunks outside the simulation distance. Mobs left behind by walking or sprinting away despawn; mobs left behind by a teleport can stay frozen and count toward the mob cap.
+- Let Me Despawn does not replace it: that mod decides which mobs may despawn, not how far away.
+- Tested on a small server with a simulated player, also with Let Me Despawn, Amendments, Naturalist, Lithium and C2ME. Not tested: the full pack, and a real player.
+
 ## Datapacks
 
 The Global Packs mod loads everything in `datapacks/` into every world. Folders and zips both load, so do not keep both forms of one pack.

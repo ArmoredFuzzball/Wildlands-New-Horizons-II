@@ -87,14 +87,14 @@
 	#Spring, summer, fall and winter. They change the temperature, when storms and tornadoes are most likely, and how the
 	#land looks. Over a whole year there are as many storms and tornadoes as without them.
 	enabled = true
-	#How many in-game days each season lasts. Time only passes while somebody is playing.
-	# Default: 10
-	# Range: 1 ~ 1000
-	daysPerSeason = 10
 	#In winter, lakes and rivers freeze in places that normally get rain, and snow that winter weather has left there stays. It all melts in spring.
 	winterOnTheGround = true
 	#About one hurricane a year, in late summer or fall.
 	hurricanes = true
+	#How many in-game days each season lasts. Time only passes while somebody is playing.
+	# Default: 14
+	# Range: 1 ~ 1000
+	seasonLengthInDays = 14
 
 [hail]
 	#Hail stays on the ground in white patches for a few minutes. It never changes the blocks it lies on.

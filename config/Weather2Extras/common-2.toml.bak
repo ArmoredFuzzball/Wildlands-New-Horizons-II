@@ -49,7 +49,7 @@
 	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
 	#storm budget as thunderstorms, so this does not make more storms. Also replaces Weather2's own random snowstorms.
 	enabled = true
-	#Being outside in a blizzard or a snow squall frosts you over and slows you down. A campfire or another fire close by, a roof or leather armor prevents it.
+	#Being outside in a blizzard or a snow squall frosts you over and slows you down. A campfire or another fire close by or a roof prevents it. Leather armor helps some, and a parka with all that goes with it a lot.
 	blizzardsChill = true
 	#Ground with ice on it after an ice storm is slippery, unless you sneak.
 	iceIsSlippery = true
@@ -60,7 +60,7 @@
 	# Range: 5 ~ 600
 	secondsUntilFrozen = 20
 	#Now and then in winter bitterly cold air settles in for a day or two. Lakes and the sea near the shore freeze over, and whoever is outside without shelter,
-	#a fire or leather armor slowly frosts over.
+	#a fire or warm clothes slowly frosts over.
 	arcticBlasts = true
 	#Crops in the open stop growing during an arctic blast.
 	arcticStopsCrops = true
@@ -70,6 +70,8 @@
 	iceBreaksBranches = true
 	#Snow slides down steep mountains, mostly after heavy snow. It breaks plants and small trees, which grow back, but never anything that was built.
 	avalanches = true
+	#Blizzards pile snow up against walls and doors, up to about a block and a half high. It can be dug away by hand and melts later like all the other snow.
+	snowDrifts = true
 
 [fog]
 	#Fog on some mornings. It is thickest low down and thins out higher up.
@@ -192,3 +194,42 @@
 	# Default: 40
 	# Range: 8 ~ 128
 	longestLine = 40
+
+[forecastModels]
+	#Data satellites feed two forecast models, which show future radar and soundings for any place on weather computers and TVs.
+	enabled = true
+	#How far off they get. 1 = very good for the next few minutes, still good in an hour, and now and then a run that is badly wrong. 0 = always right, as long as players stay where they are.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	errors = 1.0
+
+[wildfires]
+	#In a heat wave a wildfire may break out somewhere in the land around. It spreads with the wind until it runs out of things to burn, somebody puts it out or it rains.
+	#Burnt land grows back like after a tornado. Storm anchors keep it away, and so does the game rule doFireTick.
+	enabled = true
+	#How likely that is in each heat wave, in percent.
+	# Default: 40.0
+	# Range: 0.0 ~ 100.0
+	percentPerHeatWave = 40.0
+	#How large one may get, in patches of 4 by 4 blocks. 1400 is about 150 by 150 blocks.
+	# Default: 1400
+	# Range: 50 ~ 20000
+	largest = 1400
+	#Whether wildfires and fire tornadoes also burn down what is built of wood and wool. Storage and machines are always safe.
+	burnsBuilds = true
+	#Tornadoes that cross a fire or lava carry flames for a while, and a big wildfire can bring up a small tornado of its own.
+	fireTornadoes = true
+	#How likely that is for a big wildfire, in percent.
+	# Default: 35
+	# Range: 0 ~ 100
+	percentPerBigFire = 35
+
+[solarStorms]
+	#Now and then a flare on the sun brings auroras, about an hour of play later. Radios and satellites have gaps while it lasts.
+	enabled = true
+	#How many there are in a year of four seasons, on average.
+	# Default: 3.0
+	# Range: 0.1 ~ 100.0
+	perYear = 3.0
+	#They can burn out transformers of this add-on that have power on them. Machines of other mods and reactors are never affected.
+	blowsTransformers = true

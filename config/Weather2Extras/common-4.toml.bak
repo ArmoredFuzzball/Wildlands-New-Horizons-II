@@ -78,7 +78,7 @@
 [heatWaves]
 	#Now and then hot, dry, quiet weather settles in for one or two days.
 	enabled = true
-	#Standing in the midday sun during a heat wave makes you hungry a bit faster.
+	#After ten seconds in the midday sun of a heat wave you get hungry, and after a minute more so. Shade and water help.
 	makesHungry = true
 	#Crops in the open grow more slowly during a heat wave, and farmland far from water dries out.
 	slowsCrops = true

@@ -18,3 +18,5 @@ realisticLightning = true
 tornadoShapes = true
 #Sheets of heavy rain fade out softly. Off = as Weather2 draws them.
 softRainSheets = true
+#Draw the auroras of storms from the sun. They are worked out for every point of the sky, so turn this off if they slow your game down.
+auroras = true

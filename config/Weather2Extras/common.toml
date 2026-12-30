@@ -1,21 +1,50 @@
 [fronts]
-	#Moving pressure systems and fronts in the overworld. Off = plain Weather2 weather.
+	#Moving pressure systems and fronts in the overworld. Off = the game's own weather, without storms, tornadoes and everything else.
 	enabled = true
-	#Storms form along fronts instead of at random. How often comes from Server_Storm_Deadly_TimeBetweenInTicks
-	#in Weather2/Storm.toml and from stormsPerRegion below. Tornado chances also stay in Storm.toml.
+	#Storms form along fronts instead of just anywhere. How often comes from ticksBetweenStorms above and from stormsPerRegion below.
 	frontsControlStorms = true
 	#How fast new pressure systems move. 1 = a new low roughly every 25 to 30 minutes.
 	# Default: 1.0
 	# Range: 0.25 ~ 4.0
 	speed = 1.0
 	#Storms form anywhere in a region about 4000 blocks across around players, and most of them miss. This is how many times
-	#as many there are in it as Weather2 would send at a single place. Players far apart each have a region of their own.
+	#as many there are in it as would come past a single place. Players far apart each have a region of their own.
 	# Default: 2.0
 	# Range: 0.25 ~ 12.0
 	stormsPerRegion = 2.0
-	#Uses better values for the settings of Weather2 that are still as it comes: storms four times as often, one in four of them with a tornado instead of
-	#most of them, more clouds, and no aiming at players. Anything you have changed in Weather2's own files stays as you set it.
-	betterWeather2Settings = true
+	#How strong storms get, in percent. Each number counts from the top: 24 for an F0 means that 24 of 100 storms bring a tornado of some kind, and 1 for an F5 that one of them does.
+	# Default: 74
+	# Range: 0 ~ 100
+	strongWind = 74
+	# Default: 49
+	# Range: 0 ~ 100
+	hail = 49
+	# Default: 24
+	# Range: -1 ~ 100
+	tornadoF0 = 24
+	# Default: 15
+	# Range: -1 ~ 100
+	tornadoF1 = 15
+	# Default: 9
+	# Range: -1 ~ 100
+	tornadoF2 = 9
+	# Default: 5
+	# Range: -1 ~ 100
+	tornadoF3 = 5
+	# Default: 3
+	# Range: -1 ~ 100
+	tornadoF4 = 3
+	# Default: 1
+	# Range: -1 ~ 100
+	tornadoF5 = 1
+	#How long it takes, at the least, from one storm to the next in a region, in ticks. There are 20 in a second.
+	# Default: 18000
+	# Range: 200 ~ 10000000
+	ticksBetweenStorms = 18000
+	#Every tick a storm has one chance in so many of a bolt that comes down. Stronger storms have a few more.
+	# Default: 200
+	# Range: 100 ~ 100000
+	lightningOneIn = 200
 
 [stations]
 	#How many separate areas around weather stations keep having weather while nobody is near.
@@ -47,7 +76,7 @@
 
 [winter]
 	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
-	#storm budget as thunderstorms, so this does not make more storms. Also replaces Weather2's own random snowstorms.
+	#storm budget as thunderstorms, so this does not make more storms.
 	enabled = true
 	#Being outside in a blizzard or a snow squall frosts you over and slows you down. A campfire or another fire close by or a roof prevents it. Leather armor helps some, and a parka with all that goes with it a lot.
 	blizzardsChill = true
@@ -142,8 +171,16 @@
 
 [tornadoWind]
 	#Tornadoes blow players towards them, whirl them round the funnel and throw them out again. Under a roof and behind walls they are safe.
-	#Off = Weather2's own way of pulling players in.
+	#Off = they are only dragged in and lifted, like everything else.
 	tornadoesThrowPlayers = true
+	#What tornadoes take with them.
+	takesBlocks = true
+	takesPlayers = true
+	takesAnimals = true
+	takesVillagers = true
+	takesMonsters = true
+	#Things that lie on the ground.
+	takesItems = false
 
 [lightning]
 	#Lightning that hits the ground usually sets it on fire. Rain puts it out after a while. Lightning rods and storm anchors prevent it, and so does the game rule doFireTick.
@@ -160,7 +197,7 @@
 	malfunctionPercent = 4.0
 
 [sandstorms]
-	#Walls of dust that cross deserts and badlands. They take the place of Weather2's own sandstorms.
+	#Walls of dust that cross deserts and badlands.
 	enabled = true
 	#How often one comes past, roughly, in minutes that somebody spends in or near a desert. Others miss by a good way.
 	# Default: 90
@@ -190,7 +227,7 @@
 	conductorsBurnOut = true
 
 [powerGrid]
-	#Strong wind, ice and lightning bring down the power lines, transformers, cell towers and fiber of this add-on. Machines of other mods never break, and reactors never lose their power.
+	#Strong wind, ice and lightning bring down the power lines, transformers, cell towers and fiber of this mod. Machines of other mods never break, and reactors never lose their power.
 	stormsBreakLines = true
 	#How long one power line or fiber may be, in blocks.
 	# Default: 40
@@ -235,7 +272,7 @@
 	# Default: 3.0
 	# Range: 0.1 ~ 100.0
 	perYear = 3.0
-	#They can burn out transformers of this add-on that have power on them. Machines of other mods and reactors are never affected.
+	#They can burn out transformers of this mod that have power on them. Machines of other mods and reactors are never affected.
 	blowsTransformers = true
 
 [farAwayLand]

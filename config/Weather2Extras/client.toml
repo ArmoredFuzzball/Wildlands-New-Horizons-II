@@ -2,7 +2,7 @@
 stormClouds = true
 #Lightning lights up storm clouds from inside, best seen at night. Also off when the game's own Hide Lightning Flashes is on.
 cloudFlicker = true
-#This add-on's own thunder, rain, wind, tornado and siren sounds. Off = the sounds of Weather2 and the game.
+#Thunder, rain, wind and tornado sounds of this mod. Off = the game's own.
 #How loud they are follows the game's Weather slider.
 stormSounds = true
 #Rain and hail sound different on glass, metal, water, leaves, wool, lava and amethyst, and play note blocks and bells.
@@ -14,17 +14,19 @@ easTones = true
 #Branching lightning, lightning between clouds, and the colors that lightning has in rain, snow and dust. Off = the usual bolts.
 #With the game's own Hide Lightning Flashes on, bolts light up once and fade, without flickering.
 realisticLightning = true
-#Draw ropes, cones, stovepipes, wedges and multiple-vortex tornadoes with a debris cloud. Off = Weather2's own funnel.
+#Draw ropes, cones, stovepipes, wedges and multiple-vortex tornadoes with a debris cloud. Off = every one is a plain cone.
 tornadoShapes = true
-#Sheets of heavy rain fade out softly. Off = as Weather2 draws them.
+#Draw sheets of heavy rain that blow past.
 softRainSheets = true
 #Draw the auroras of storms from the sun. They are worked out for every point of the sky, so turn this off if they slow your game down.
 auroras = true
-#This add-on's own raindrops, splashes, snowflakes, small hail, blowing sand, tumbleweeds and leaves. Off = those of Weather2.
+#Raindrops, splashes, snowflakes, small hail, blowing sand, tumbleweeds and leaves, one by one. Off = the game's own rain and snow.
 ownParticles = true
+#Draw the little white clouds of a fair day, where the satellite pictures show them. Shader packs have clouds of their own, so with one of those they are left out.
+fairWeatherClouds = true
 
 #How loud each kind of weather is, in percent: 0 = off, 100 = as it was made, 200 = twice as loud, for what is not already as loud as the game allows.
-#Easier to set in the game: Mods, Weather2 Extras, Config, or the button in Options, Music & Sounds. The game's own sliders still count.
+#Easier to set in the game: Mods, Howling Skies, Config, or the button in Options, Music & Sounds. The game's own sliders still count.
 [volumes]
 	#Rain, on every kind of roof and ground, and drops falling from the trees after it.
 	# Default: 100

@@ -90,6 +90,17 @@ Lets Alex's Caves biomes generate when Lithostitched biome injectors (such as Hy
 - Two mixins into Create, and it draws with Immersive Paintings' own renderer, so **an update of either can break it**. Test before updating (currently 6.0.10 and 0.8.3), and change the jar names in its `gradle.properties` when those files are renamed.
 - Tested in a small client on two bearings, a standing and a moving train, also with Steam 'n' Rails, Create: Connected, the main graphics mods and the pack's shaders. A small dedicated server starts with it. Not tested: the full pack, and a player on a server.
 
+### `mods/create_moving_doors-1.1.0.jar`
+
+"Create: Moving Doors and Shutters", our add-on, installed on 2026-12-30. Server and clients both need it. The sliding doors of Let's Do Hearth and Timber (barn, hayloft, stable) and the Let's Do shutters (Furniture, Meadow) work on Create's trains and contraptions, also while they move. Its source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\Create-Moving-Doors` (not a git repository yet); its README covers how it works and testing (`gradlew e2e`).
+
+- A click opens the whole shutter column, by the user's choice; sneaking moves only one. It replaced the datapack `moving_shutters`, which opened them one at a time. Another Furniture's shutters have their own Create support and are left alone.
+- Since 1.1.0 sliding doors and normal hinged doors can also stand on a narrow block that reaches the top of its space along the door: copycat half panels, layers and panels, and Steam 'n' Rails headstocks (not upside-down ones). Placed from outside, the door turns to sit flush above it. This part also patches Minecraft's own door class. 1.0.0 is in `backups/`.
+- Without it, a sliding door falls apart and drops as an item when a train is assembled. Doors can't be reinforced or recoloured while riding.
+- Trains with sliding doors that were assembled before it was installed must be taken apart and assembled again once.
+- Mixins into Create, the three sliding doors and Minecraft's door, so **an update of Create, Hearth and Timber or Foundation can break it**. Test before updating (currently 6.0.10, 1.0.7 and 1.1.5), and change the jar names in its `gradle.properties` when those files are renamed.
+- Tested in a small client on a bearing, a standing and a moving train, also with Steam 'n' Rails, Create: Connected, Threaded Trains, Moving Paintings, Sodium and Iris. A small dedicated server starts with it. Not tested: the full pack, and a player on a server.
+
 ### `mods/despawn-simulation-distance-1.2.0+neoforge.1.21.1.jar`
 
 "Despawn Simulation Distance (NeoForge port)", our port of the Fabric mod by DarkCows (CC0; the original calls a method that 1.21.1 does not have), installed on 2026-12-29. Only the server needs it, or the client in singleplayer. With a simulation distance below 8, mobs freeze before they reach the 128 blocks at which they despawn, and keep filling the mob cap. This despawns them once they are horizontally farther from the nearest player than the simulation distance (times 16 blocks). At 8 or more it changes nothing. Its source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\Despawn-Simulation-Distance` (not a git repository yet); its README covers how it works and testing.
@@ -179,7 +190,7 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 
 - Add new client-only mods to its list.
 - Never add SimplyTooltips: it is marked client-only, but Simply More needs it on the server.
-- RoadWeaver: Uncharted, Caves Bridge, Create: Train Whistles, Create: Moving Fluid Hatch, Create: Moving Paintings, Areas and Random Village Names stay on the server. Server and clients need matching `datapacks/` and `config/`.
+- RoadWeaver: Uncharted, Caves Bridge, Create: Train Whistles, Create: Moving Fluid Hatch, Create: Moving Paintings, Create: Moving Doors and Shutters, Areas and Random Village Names stay on the server. Server and clients need matching `datapacks/` and `config/`.
 
 ## Known issues
 

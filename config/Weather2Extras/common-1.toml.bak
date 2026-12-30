@@ -127,6 +127,8 @@
 	aircraftFeelStorms = true
 	#Tornadoes and hurricanes damage aircraft that somebody is flying, with their wind and with the debris in it.
 	stormsDamageAircraft = true
+	#Airplanes of Immersive Aircraft roll more easily on asphalt than on grass, so a runway gets them off the ground sooner.
+	runwaysHelpAircraft = true
 
 [flyingDebris]
 	#Hurricanes and tornadoes throw branches, boards and rubble at everybody who is outside close by. Walls and shields stop them.
@@ -235,3 +237,12 @@
 	perYear = 3.0
 	#They can burn out transformers of this add-on that have power on them. Machines of other mods and reactors are never affected.
 	blowsTransformers = true
+
+[farAwayLand]
+	#Tornadoes and hurricanes also do their damage where nobody is near, by loading the land under them for a moment. It heals there as well. Only land that
+	#somebody has already been to. Off = only land that is loaded anyway.
+	stormsReachFarAwayLand = true
+	#The most chunks they may keep loaded at once. An F5 takes about 120. Lower this if storms far away slow the server down.
+	# Default: 256
+	# Range: 0 ~ 2000
+	mostChunks = 256

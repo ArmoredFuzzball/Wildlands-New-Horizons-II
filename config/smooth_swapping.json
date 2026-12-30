@@ -1,0 +1,16 @@
+{
+  "modEnabledToggle": true,
+  "animationMode": "FIXED_DURATION",
+  "animationSpeed": 100,
+  "animateCursorClicks": true,
+  "animationCurve": [
+    [
+      0.38,
+      0.11
+    ],
+    [
+      0.62,
+      0.83
+    ]
+  ]
+}

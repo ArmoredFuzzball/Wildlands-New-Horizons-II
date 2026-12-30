@@ -20,3 +20,57 @@ tornadoShapes = true
 softRainSheets = true
 #Draw the auroras of storms from the sun. They are worked out for every point of the sky, so turn this off if they slow your game down.
 auroras = true
+#This add-on's own raindrops, splashes, snowflakes, small hail, blowing sand, tumbleweeds and leaves. Off = those of Weather2.
+ownParticles = true
+
+#How loud each kind of weather is, in percent: 0 = off, 100 = as it was made, 200 = twice as loud, for what is not already as loud as the game allows.
+#Easier to set in the game: Mods, Weather2 Extras, Config, or the button in Options, Music & Sounds. The game's own sliders still count.
+[volumes]
+	#Rain, on every kind of roof and ground, and drops falling from the trees after it.
+	# Default: 100
+	# Range: 0 ~ 200
+	rain = 100
+	#Hail and sleet.
+	# Default: 100
+	# Range: 0 ~ 200
+	hail = 100
+	#Thunder and lightning strikes.
+	# Default: 100
+	# Range: 0 ~ 200
+	thunder = 100
+	#Wind, gales, blizzards and hurricanes.
+	# Default: 100
+	# Range: 0 ~ 200
+	wind = 100
+	#The roar of tornadoes and what they tear up.
+	# Default: 100
+	# Range: 0 ~ 200
+	tornadoes = 100
+	#Sandstorms.
+	# Default: 100
+	# Range: 0 ~ 200
+	sandstorms = 100
+	#Leaves that rustle in the wind.
+	# Default: 100
+	# Range: 0 ~ 200
+	leaves = 100
+	#Avalanches, and ice that cracks and comes down.
+	# Default: 100
+	# Range: 0 ~ 200
+	avalanchesAndIce = 100
+	#Every siren.
+	# Default: 100
+	# Range: 0 ~ 200
+	sirens = 100
+	#Alert tones and the voice on TVs and weather radios.
+	# Default: 100
+	# Range: 0 ~ 200
+	alerts = 100
+	#Transformers, generators, power lines, batteries and electric vehicles.
+	# Default: 100
+	# Range: 0 ~ 200
+	powerGrid = 100
+	#Rocket launches.
+	# Default: 100
+	# Range: 0 ~ 200
+	rockets = 100

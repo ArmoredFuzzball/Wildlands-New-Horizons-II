@@ -62,14 +62,15 @@ Config: `config/roadweaver_uncharted/settings.json` (rules, `structure_types`, `
 
 Lets Alex's Caves biomes generate when Lithostitched biome injectors (such as Hybrid Aquatic) wrap the overworld. Without it no Alex's Caves biome appears. It cannot be a datapack.
 
-### `mods/create_train_whistles-1.0.9.jar`
+### `mods/create_train_whistles-1.1.0.jar`
 
 "Create: Train Whistles", our Create add-on, installed on 2026-12-29. Server and clients both need it. Its source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\Create-Train-Whistles` (not a git repository yet); its README covers how it works, testing (`gradlew e2e`) and adding more whistles.
 
 - Adds the Dual Steam Whistle (`create_train_whistles:dual_whistle`): sounds two notes on a redstone signal, without a tank or boiler by the user's choice, and is the horn of a train it stands on.
 - Since 1.0.8 it is heard 128 blocks away, by the user's choice (Create's own whistle: 64), as long as the train is loaded for the player. An empty hand tunes it a semitone down, sneaking a semitone up; the wrench changes the octave. A train keeps the tuning its whistle had when it was assembled.
+- Since 1.1.0 it also has the Locomotive Dashboard (`create_train_whistles:locomotive_dashboard`): a panel with gauges and levers, shaped and placed like Create's copycat panel. Only for looks, by the user's choice.
 - Three mixins patch Create's train sounds, so **a Create update can break it**. Test before updating (currently 6.0.10). The project reads Create's jar from this `mods/` folder; change `create_jar` in its `gradle.properties` when that file is renamed.
-- Tested in a small client with a real train, also with Steam 'n' Rails, Create: Connected and Threaded Trains, and on a small dedicated server. The user tried 1.0.0 in the pack on 2026-12-29 and was happy with it. 1.0.1 and 1.0.2 only change colours: a shroud like Steam 'n' Rails' black locometal and brass whistles. 1.0.3 lines up the two whistles. 1.0.4 adds steam while it sounds as a train horn (Create makes none for its own whistle there). 1.0.5 starts that steam at the whistle instead of ahead of it on a moving train; tested only at about 4 blocks per second. 1.0.6 makes that steam non-solid, because Async Particles lets moving trains push solid particles blocks ahead; include that mod when testing particles on trains. The user confirmed on 2026-12-29 that the steam now trails correctly. 1.0.7 starts it a quarter block higher on trains, to clear the roof. Weather2's wind blows the steam sideways, also from a standing train; the user is fine with that. 1.0.9 plays the train horn on redstone too, by the user's choice, instead of Create's organ-like boiler whistle. 1.0.8 (range and tuning) and 1.0.9 are tested in the small client only. 1.0.0 to 1.0.8 are in `backups/`.
+- Tested in a small client with a real train, also with Steam 'n' Rails, Create: Connected and Threaded Trains, and on a small dedicated server. The user tried 1.0.0 in the pack on 2026-12-29 and was happy with it. 1.0.1 and 1.0.2 only change colours: a shroud like Steam 'n' Rails' black locometal and brass whistles. 1.0.3 lines up the two whistles. 1.0.4 adds steam while it sounds as a train horn (Create makes none for its own whistle there). 1.0.5 starts that steam at the whistle instead of ahead of it on a moving train; tested only at about 4 blocks per second. 1.0.6 makes that steam non-solid, because Async Particles lets moving trains push solid particles blocks ahead; include that mod when testing particles on trains. The user confirmed on 2026-12-29 that the steam now trails correctly. 1.0.7 starts it a quarter block higher on trains, to clear the roof. Weather2's wind blows the steam sideways, also from a standing train; the user is fine with that. 1.0.9 plays the train horn on redstone too, by the user's choice, instead of Create's organ-like boiler whistle. 1.0.8 (range and tuning), 1.0.9 and 1.1.0 (dashboard) are tested in the small client only. 1.0.0 to 1.0.9 are in `backups/`.
 
 ### `mods/create_moving_fluid_hatch-1.0.0.jar`
 
@@ -79,6 +80,15 @@ Lets Alex's Caves biomes generate when Lithostitched biome injectors (such as Hy
 - Trains assembled before it was installed must be taken apart and assembled again once.
 - **An update of Create or Dragons Plus can break it.** Test before updating (currently 6.0.10 and 1.11.10), and change the jar names in its `gradle.properties` when those files are renamed. Drop it if Dragons Plus adds this itself.
 - Tested in a small client on a bearing, a standing and a moving train, also with Steam 'n' Rails, Create: Connected and Threaded Trains, and on a small dedicated server. The user confirmed on 2026-12-29 that it fills buckets on a train in the full pack. Not tested: sneaking.
+
+### `mods/create_moving_paintings-1.0.0.jar`
+
+"Create: Moving Paintings", our add-on, installed on 2026-12-29. Server and clients both need it. Graffiti and paintings from Immersive Paintings stay on Create's trains and contraptions instead of falling off when they are assembled, and are back on the wall when they are taken apart. Its source is a Gradle project in `C:\Users\Armor\Documents\Development\Minecraft\Create-Moving-Paintings` (not a git repository yet); its README covers how it works and testing (`gradlew e2e`).
+
+- A painting goes along if the one block it was placed on is part of the contraption. It can't be clicked or broken while riding. Vanilla paintings and item frames are not included.
+- Before removing the mod, take trains with paintings apart, or those paintings are lost.
+- Two mixins into Create, and it draws with Immersive Paintings' own renderer, so **an update of either can break it**. Test before updating (currently 6.0.10 and 0.8.3), and change the jar names in its `gradle.properties` when those files are renamed.
+- Tested in a small client on two bearings, a standing and a moving train, also with Steam 'n' Rails, Create: Connected, the main graphics mods and the pack's shaders. A small dedicated server starts with it. Not tested: the full pack, and a player on a server.
 
 ## Datapacks
 
@@ -160,7 +170,7 @@ Copy the pack over, then run `bash serverify.sh` in the server folder (`--dry-ru
 
 - Add new client-only mods to its list.
 - Never add SimplyTooltips: it is marked client-only, but Simply More needs it on the server.
-- RoadWeaver: Uncharted, Caves Bridge, Create: Train Whistles, Create: Moving Fluid Hatch, Areas and Random Village Names stay on the server. Server and clients need matching `datapacks/` and `config/`.
+- RoadWeaver: Uncharted, Caves Bridge, Create: Train Whistles, Create: Moving Fluid Hatch, Create: Moving Paintings, Areas and Random Village Names stay on the server. Server and clients need matching `datapacks/` and `config/`.
 
 ## Known issues
 

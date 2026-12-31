@@ -30,3 +30,5 @@
 	favourite_mods = []
 	#Sort the mods screen from Z to A
 	mod_list_descending = false
+	#Side panel instead of centered view for converted configs
+	foreign_configs_side_panel = false

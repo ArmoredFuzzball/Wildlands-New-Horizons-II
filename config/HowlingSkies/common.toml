@@ -1,0 +1,295 @@
+[fronts]
+	#Moving pressure systems and fronts in the overworld. Off = the game's own weather, without storms, tornadoes and everything else.
+	enabled = true
+	#Storms form along fronts instead of just anywhere. How often comes from ticksBetweenStorms above and from stormsPerRegion below.
+	frontsControlStorms = true
+	#How fast new pressure systems move. 1 = a new low roughly every 25 to 30 minutes.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	speed = 1.0
+	#Storms form anywhere in a region about 4000 blocks across around players, and most of them miss. This is how many times
+	#as many there are in it as would come past a single place. Players far apart each have a region of their own.
+	# Default: 2.0
+	# Range: 0.25 ~ 12.0
+	stormsPerRegion = 2.0
+	#How strong storms get, in percent. Each number counts from the top: 24 for an F0 means that 24 of 100 storms bring a tornado of some kind, and 1 for an F5 that one of them does.
+	# Default: 74
+	# Range: 0 ~ 100
+	strongWind = 74
+	# Default: 49
+	# Range: 0 ~ 100
+	hail = 49
+	# Default: 24
+	# Range: -1 ~ 100
+	tornadoF0 = 24
+	# Default: 15
+	# Range: -1 ~ 100
+	tornadoF1 = 15
+	# Default: 9
+	# Range: -1 ~ 100
+	tornadoF2 = 9
+	# Default: 5
+	# Range: -1 ~ 100
+	tornadoF3 = 5
+	# Default: 3
+	# Range: -1 ~ 100
+	tornadoF4 = 3
+	# Default: 1
+	# Range: -1 ~ 100
+	tornadoF5 = 1
+	#How long it takes, at the least, from one storm to the next in a region, in ticks. There are 20 in a second.
+	# Default: 18000
+	# Range: 200 ~ 10000000
+	ticksBetweenStorms = 18000
+	#Every tick a storm has one chance in so many of a bolt that comes down. Stronger storms have a few more.
+	# Default: 200
+	# Range: 100 ~ 100000
+	lightningOneIn = 200
+	#Supercells can make another tornado after one has died, and try again after a funnel that never reached the ground.
+	tornadoesComeAgain = true
+	#Lightning goes for whoever flies inside the cloud of a supercell, in an aircraft or with an elytra. Nobody on the ground is ever a target.
+	lightningStrikesFlyers = true
+
+[stations]
+	#How many separate areas around weather stations keep having weather while nobody is near.
+	#Stations within 2500 blocks of each other share one. Beyond this many, a station waits until a player comes by.
+	# Default: 12
+	# Range: 0 ~ 64
+	areas = 12
+
+[tornadoDamage]
+	#Grass, plants and trees grow back after a tornado or a hurricane. Player builds never do.
+	landHeals = true
+	#How far a storm anchor protects in each direction, in blocks.
+	# Default: 32
+	# Range: 4 ~ 256
+	anchorReach = 32
+	#An F4 also breaks brick, cobblestone, sandstone and stone slabs and stairs, and an F5 also stone brick, worked stone, concrete and copper.
+	#Chests, machines, reactors, obsidian, solid metal, reinforced blocks and everything near a Storm Anchor always stay.
+	violentOnesBreakStone = true
+	#An F4 strips the turf off the ground, and an F5 digs it up a block or two deep. It comes back like the plants do.
+	violentOnesScourTheGround = true
+	#The most of those blocks they may break in one tick (there are 20 in a second). Lower this if an F5 slows the server down.
+	# Default: 90
+	# Range: 1 ~ 1000
+	mostBlocksPerTick = 90
+	#How long it takes until everything is back, in hours of play. A tree that is completely gone comes back as a sapling.
+	# Default: 8.0
+	# Range: 0.02 ~ 1000.0
+	recoverHours = 8.0
+	#How long a full charge of a storm anchor lasts, in hours that somebody is playing. Holding off a tornado or a hurricane uses it up faster. An Anchor Core fills it up again. 0 = it never runs out.
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	anchorHours = 8.0
+
+[winter]
+	#In snowy places most storms are blizzards and snow squalls, and in cold places some are ice storms. They use up the same
+	#storm budget as thunderstorms, so this does not make more storms.
+	enabled = true
+	#Being outside in a blizzard or a snow squall frosts you over and slows you down. A campfire or another fire close by or a roof prevents it. Leather armor helps some, and a parka with all that goes with it a lot.
+	blizzardsChill = true
+	#Ground with ice on it after an ice storm is slippery, unless you sneak.
+	iceIsSlippery = true
+	#Whoever is frosted over completely gets hurt by the cold until they warm up.
+	blizzardColdHurts = true
+	#How many seconds out in a blizzard or a snow squall it takes until somebody is frosted over completely and the cold starts to hurt.
+	# Default: 20
+	# Range: 5 ~ 600
+	secondsUntilFrozen = 20
+	#Now and then in winter bitterly cold air settles in for a day or two. Lakes and the sea near the shore freeze over, and whoever is outside without shelter,
+	#a fire or warm clothes slowly frosts over.
+	arcticBlasts = true
+	#Crops in the open stop growing during an arctic blast.
+	arcticStopsCrops = true
+	#Big winter storms that follow the coast. They are some of the big lows, so this does not make more storms.
+	noreasters = true
+	#The weight of the ice in a severe ice storm brings down branches of wild trees. They grow back.
+	iceBreaksBranches = true
+	#Snow slides down steep mountains, mostly after heavy snow. It breaks plants and small trees, which grow back, but never anything that was built.
+	avalanches = true
+	#Blizzards pile snow up against walls and doors, up to about a block and a half high. It can be dug away by hand and melts later like all the other snow.
+	snowDrifts = true
+	#Winter storms also in late spring, summer and early fall, but still only where there is always snow.
+	summerBlizzards = false
+
+[fog]
+	#Fog on some mornings. It is thickest low down and thins out higher up.
+	enabled = true
+
+[heatWaves]
+	#Now and then hot, dry, quiet weather settles in for one or two days.
+	enabled = true
+	#After ten seconds in the midday sun of a heat wave you get hungry, and after a minute more so. Shade and water help.
+	makesHungry = true
+	#Crops in the open grow more slowly during a heat wave, and farmland far from water dries out.
+	slowsCrops = true
+
+[seasons]
+	#Spring, summer, fall and winter. They change the temperature, when storms and tornadoes are most likely, and how the
+	#land looks. Over a whole year there are as many storms and tornadoes as without them.
+	enabled = true
+	#In winter, lakes and rivers freeze in places that normally get rain, and snow that winter weather has left there stays. It all melts in spring.
+	winterOnTheGround = true
+	#About one hurricane a year, in late summer or fall.
+	hurricanes = true
+	#How many in-game days each season lasts. Time only passes while somebody is playing.
+	# Default: 14
+	# Range: 1 ~ 1000
+	seasonLengthInDays = 14
+
+[hail]
+	#Hail stays on the ground in white patches, and is gone within ten seconds once no more is falling. It never changes the blocks it lies on.
+	staysOnGround = true
+	#Hail of an inch or more hurts whoever is out in it. Anything overhead keeps it off, armor and helmets help.
+	bigHailHurts = true
+	#How much it hurts. 1 = about half a heart for an inch, and three and a half for the very biggest.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damage = 1.0
+	#Whether hail can kill animals, pets and villagers, or only hurt them.
+	killsAnimals = false
+	#Hail of an inch and a half or more breaks glass and windows in the open. Reinforced glass and everything near a Storm Anchor is safe.
+	bigHailBreaksGlass = true
+
+[hurricaneDamage]
+	#Hurricanes break things, from leaves in a tropical storm to wooden houses in a Category 5. Stone, brick, metal, storage and
+	#everything near a storm anchor is safe. Nature grows back, builds do not.
+	hurricanesBreakBlocks = true
+	#The most blocks they may break in one tick (there are 20 in a second). Lower this if a hurricane slows the server down.
+	# Default: 24
+	# Range: 1 ~ 400
+	mostBlocksPerTick = 24
+	#Hurricane wind pushes players, animals, monsters and items around, lifts them in a Category 4 and throws them in a Category 5.
+	#Behind walls and under a roof they are safe.
+	hurricanesThrow = true
+	#Aircraft of Immersive Aircraft drift with the wind of hurricanes and tornadoes and are thrown about by gusts.
+	aircraftFeelStorms = true
+	#Tornadoes and hurricanes damage aircraft that somebody is flying, with their wind and with the debris in it.
+	stormsDamageAircraft = true
+	#Airplanes of Immersive Aircraft roll more easily on asphalt than on grass, so a runway gets them off the ground sooner.
+	runwaysHelpAircraft = true
+
+[flyingDebris]
+	#Hurricanes and tornadoes throw branches, boards and rubble at everybody who is outside close by. Walls and shields stop them.
+	debrisHurts = true
+	#How much it hurts. 1 = one to six hit points for each piece without armor, out of 20, and up to three a second from what is too small to dodge.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damage = 1.0
+	#Also at animals, pets, monsters and villagers. A Storm Anchor only protects blocks.
+	debrisHurtsMobs = true
+
+[tornadoWind]
+	#Tornadoes blow players towards them, whirl them round the funnel and throw them out again. Under a roof and behind walls they are safe.
+	#Off = they are only dragged in and lifted, like everything else.
+	tornadoesThrowPlayers = true
+	#What tornadoes take with them.
+	takesBlocks = true
+	takesPlayers = true
+	takesAnimals = true
+	takesVillagers = true
+	takesMonsters = true
+	#Things that lie on the ground.
+	takesItems = false
+
+[lightning]
+	#Lightning that hits the ground usually sets it on fire. Rain puts it out after a while. Lightning rods and storm anchors prevent it, and so does the game rule doFireTick.
+	lightningStartsFires = true
+
+[sirens]
+	#How long a storm siren runs after somebody sounds it from a weather computer, in minutes. It can be stopped earlier.
+	# Default: 3
+	# Range: 1 ~ 60
+	minutes = 3
+	#How likely a storm siren is to malfunction when it goes off, in percent. It then wails out of tune until it stops, and is fine the next time.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	malfunctionPercent = 4.0
+
+[sandstorms]
+	#Walls of dust that cross deserts and badlands.
+	enabled = true
+	#How often one comes past, roughly, in minutes that somebody spends in or near a desert. Others miss by a good way.
+	# Default: 90
+	# Range: 5 ~ 10000
+	everyMinutes = 90
+	#Blowing sand slowly hurts players who are caught in the open, but never kills them. Walls, roofs and water help, and a helmet halves it.
+	sandHurts = true
+	#Sand piles up against walls. It blows away again after a while.
+	sandPilesUp = true
+	#How many minutes sand that has piled up stays.
+	# Default: 30
+	# Range: 1 ~ 10000
+	sandPilesStayMinutes = 30
+
+[radarDomes]
+	#Radome Panels slowly oxidize, which shortens the range of radars that use the dome. A Scrub Brush and Hydrophobic Coating undo it.
+	panelsOxidize = true
+
+[stormBattery]
+	#How much Forge Energy one lightning strike puts into a Storm Battery, which holds 1,000,000.
+	# Default: 125000
+	# Range: 1000 ~ 8000000
+	fePerStrike = 125000
+	#A strike into a battery that is full already blows it up and starts fires around it, unless a Grounding Rod is connected. No other blocks break.
+	batteriesOverload = true
+	#Copper Conductor Rods without a Thermal Diffuser glow after a strike and burn out at the next one if it comes soon.
+	conductorsBurnOut = true
+
+[powerGrid]
+	#Strong wind, ice and lightning bring down the power lines, transformers, cell towers and fiber of this mod. Machines of other mods never break, and reactors never lose their power.
+	stormsBreakLines = true
+	#How long one power line or fiber may be, in blocks.
+	# Default: 40
+	# Range: 8 ~ 128
+	longestLine = 40
+	#Ice and strong wind knock out Satellite Dishes until somebody fixes them. A heater close by keeps the ice off, and a Storm Anchor keeps the wind from turning them.
+	stormsBreakDishes = true
+
+[forecastModels]
+	#Data satellites feed two forecast models, which show future radar and soundings for any place on weather computers and TVs.
+	enabled = true
+	#How far off they get. 1 = very good for the next few minutes, still good in an hour, and now and then a run that is badly wrong. 0 = always right, as long as players stay where they are.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	errors = 1.0
+
+[wildfires]
+	#In a heat wave a wildfire may break out somewhere in the land around. It spreads with the wind until it runs out of things to burn, somebody puts it out or it rains.
+	#Burnt land grows back like after a tornado. Storm anchors keep it away, and so does the game rule doFireTick.
+	enabled = true
+	#How likely that is in each heat wave, in percent.
+	# Default: 40.0
+	# Range: 0.0 ~ 100.0
+	percentPerHeatWave = 40.0
+	#How large one may get, in patches of 4 by 4 blocks. 1400 is about 150 by 150 blocks.
+	# Default: 1400
+	# Range: 50 ~ 20000
+	largest = 1400
+	#Whether wildfires and fire tornadoes also burn down what is built of wood and wool. Storage and machines are always safe.
+	burnsBuilds = true
+	#Tornadoes that cross a fire or lava carry flames for a while, and a big wildfire can bring up a small tornado of its own.
+	fireTornadoes = true
+	#How likely that is for a big wildfire, in percent.
+	# Default: 35
+	# Range: 0 ~ 100
+	percentPerBigFire = 35
+
+[solarStorms]
+	#Now and then a flare on the sun brings auroras, about an hour of play later. Radios and satellites have gaps while it lasts.
+	enabled = true
+	#How many there are in a year of four seasons, on average.
+	# Default: 3.0
+	# Range: 0.1 ~ 100.0
+	perYear = 3.0
+	#They can burn out transformers of this mod that have power on them. Machines of other mods and reactors are never affected.
+	blowsTransformers = true
+
+[farAwayLand]
+	#Tornadoes and hurricanes also do their damage where nobody is near, by loading the land under them for a moment. It heals there as well. Only land that
+	#somebody has already been to. Off = only land that is loaded anyway.
+	stormsReachFarAwayLand = true
+	#The most chunks they may keep loaded at once. An F5 takes about 120. Lower this if storms far away slow the server down.
+	# Default: 256
+	# Range: 0 ~ 2000
+	mostChunks = 256

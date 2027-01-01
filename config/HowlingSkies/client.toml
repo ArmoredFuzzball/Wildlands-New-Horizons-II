@@ -1,0 +1,94 @@
+#Draw shelf clouds, supercells and thunderheads. Turn off if they slow your game down.
+stormClouds = true
+#Lightning lights up storm clouds from inside, best seen at night. Also off when the game's own Hide Lightning Flashes is on.
+cloudFlicker = true
+#Thunder, rain, wind and tornado sounds of this mod. Off = the game's own.
+#How loud they are follows the game's Weather slider.
+stormSounds = true
+#Rain and hail sound different on glass, metal, water, leaves, wool, lava and amethyst, and play note blocks and bells.
+#Turn this off if you use another mod that does the same, such as Cool Rain. Needs stormSounds.
+rainOnBlocks = true
+#TVs and weather radios play real Emergency Alert System tones for warnings. Turn this off for plain beeps when you stream or upload video:
+#in the US those tones may not be broadcast outside of a real emergency.
+easTones = true
+#Branching lightning, lightning between clouds, and the colors that lightning has in rain, snow and dust. Off = the usual bolts.
+#With the game's own Hide Lightning Flashes on, bolts light up once and fade, without flickering.
+realisticLightning = true
+#Draw ropes, cones, stovepipes, wedges and multiple-vortex tornadoes with a debris cloud. Off = every one is a plain cone.
+tornadoShapes = true
+#Draw sheets of heavy rain that blow past.
+softRainSheets = true
+#Draw the auroras of storms from the sun. They are worked out for every point of the sky, so turn this off if they slow your game down.
+auroras = true
+#Raindrops, splashes, snowflakes, small hail, blowing sand, tumbleweeds and leaves, one by one. Off = the game's own rain and snow.
+ownParticles = true
+#Draw the little white clouds of a fair day, where the satellite pictures show them. Shader packs have clouds of their own, so with one of those they are left out.
+fairWeatherClouds = true
+#How far the wind carries rain sideways while it falls. 1 = as in reality, about 45 degrees in a strong wind and more in a hurricane. 0 = always straight down.
+# Default: 1.0
+# Range: 0.0 ~ 1.5
+rainInTheWind = 1.0
+#Rain runs down windows and walls.
+rainOnWindows = true
+#Mist rises from woods and meadows for a few minutes after rain.
+mistAfterRain = true
+#Draw them with shader packs as well. For when the clouds of the pack are switched off.
+fairWeatherCloudsWithShaderPacks = false
+#Draw the layers of cloud that go with the weather: ice clouds high up, a middle layer and low gray clouds. Off = only heaps and storms.
+cloudLayers = true
+#Draw them with shader packs as well, on top of the clouds that the pack makes itself.
+cloudLayersWithShaderPacks = true
+#Keep the blocky clouds of the game while the layers are drawn. They look the same in every weather and cut through the low clouds.
+keepBlockyClouds = false
+
+#How loud each kind of weather is, in percent: 0 = off, 100 = as it was made, 200 = twice as loud, for what is not already as loud as the game allows.
+#Easier to set in the game: Mods, Howling Skies, Config, or the button in Options, Music & Sounds. The game's own sliders still count.
+[volumes]
+	#Rain, on every kind of roof and ground, and drops falling from the trees after it.
+	# Default: 100
+	# Range: 0 ~ 200
+	rain = 100
+	#Hail and sleet.
+	# Default: 100
+	# Range: 0 ~ 200
+	hail = 100
+	#Thunder and lightning strikes.
+	# Default: 100
+	# Range: 0 ~ 200
+	thunder = 100
+	#Wind, gales, blizzards and hurricanes.
+	# Default: 100
+	# Range: 0 ~ 200
+	wind = 100
+	#The roar of tornadoes and what they tear up.
+	# Default: 100
+	# Range: 0 ~ 200
+	tornadoes = 100
+	#Sandstorms.
+	# Default: 100
+	# Range: 0 ~ 200
+	sandstorms = 100
+	#Leaves that rustle in the wind.
+	# Default: 100
+	# Range: 0 ~ 200
+	leaves = 100
+	#Avalanches, and ice that cracks and comes down.
+	# Default: 100
+	# Range: 0 ~ 200
+	avalanchesAndIce = 100
+	#Every siren.
+	# Default: 100
+	# Range: 0 ~ 200
+	sirens = 100
+	#Alert tones and the voice on TVs and weather radios.
+	# Default: 100
+	# Range: 0 ~ 200
+	alerts = 100
+	#Transformers, generators, power lines, batteries and electric vehicles.
+	# Default: 100
+	# Range: 0 ~ 200
+	powerGrid = 100
+	#Rocket launches.
+	# Default: 100
+	# Range: 0 ~ 200
+	rockets = 100
